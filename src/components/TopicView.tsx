@@ -1,8 +1,9 @@
+import { useState } from "react";
 import { Link } from "react-router";
 import { formatDate } from "../data/formatDate";
 import { localToday, neighbours } from "../data/loadTopics";
 import type { Topic, Tri } from "../data/schema";
-import { PlaceholderIllustration } from "../illustrations/Placeholder";
+import { MotifFigure, type Lean } from "../illustrations/MotifFigure";
 import { joinTri, useLangs } from "../state/LangContext";
 import { SideCard } from "./SideCard";
 import { TriText } from "./TriText";
@@ -24,6 +25,8 @@ export function TopicView({ topic }: { topic: Topic }) {
   const today = localToday();
   const { prev, next } = neighbours(topic.date, today);
   const kicker = topic.date === today ? TODAYS_DEBATE : DEBATE;
+  // Hovering a side card leans the illustration toward that side (the scales tip).
+  const [lean, setLean] = useState<Lean>(null);
 
   return (
     <>
@@ -38,13 +41,21 @@ export function TopicView({ topic }: { topic: Topic }) {
         </div>
         <aside className="flex flex-col justify-between gap-8 md:border-l md:border-cloud-dark/40 md:pl-10">
           <TriText tri={LEDE} variant="lede" />
-          <PlaceholderIllustration className="mx-auto w-48 text-slate-2 md:w-full md:max-w-64" />
+          <MotifFigure
+            key={topic.date}
+            topic={topic}
+            lean={lean}
+            className="mx-auto aspect-square w-52 text-slate-2 md:w-full md:max-w-72"
+          />
         </aside>
       </section>
 
       <section className="mt-20 grid gap-6 md:mt-24 md:grid-cols-2 md:gap-8">
-        <SideCard side={topic.pro} stance="pro" />
-        <SideCard side={topic.con} stance="con" />
+        {(["pro", "con"] as const).map((stance) => (
+          <div key={stance} onPointerEnter={() => setLean(stance)} onPointerLeave={() => setLean(null)}>
+            <SideCard side={topic[stance]} stance={stance} />
+          </div>
+        ))}
       </section>
 
       {(prev || next) && (

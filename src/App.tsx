@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router";
 import { Archive } from "./pages/Archive";
+import { DevIllustrations } from "./pages/DevIllustrations";
 import { NotFound } from "./pages/NotFound";
 import { Today } from "./pages/Today";
 import { TopicDetail } from "./pages/TopicDetail";
@@ -25,6 +26,7 @@ export function App() {
           <Route path="/" element={<Today />} />
           <Route path="/archive" element={<Archive />} />
           <Route path="/d/:date" element={<TopicDetail />} />
+          {import.meta.env.DEV && <Route path="/dev/illustrations" element={<DevIllustrations />} />}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

@@ -1,0 +1,119 @@
+/* Illustration motion — PLAN.md §10.5.
+   Slow, small, damped; nothing bounces; everything stops under reduced motion. */
+
+@property --tilt {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 0deg;
+}
+
+.illo {
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Line drawing: every stroke has pathLength=1 (set in MotifFigure). ── */
+.illo .draw {
+  stroke-dasharray: 1 1.1;
+  stroke-dashoffset: 1.05; /* slightly past 1 so round caps don't leave dots */
+}
+.illo[data-visible="true"] .draw {
+  animation: illo-draw 1600ms var(--ease-soft) forwards;
+}
+@keyframes illo-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Parts that move rotate around a point given in viewBox units. */
+.illo .part {
+  transform-box: view-box;
+  transition: rotate 1200ms var(--ease-soft);
+}
+
+/* ── Scales: tilts toward the hovered side card, sways on hover. ── */
+.illo .scales {
+  transition: --tilt 900ms var(--ease-soft);
+}
+.illo[data-lean="pro"] .scales {
+  --tilt: -7deg;
+}
+.illo[data-lean="con"] .scales {
+  --tilt: 7deg;
+}
+.illo[data-active="true"][data-lean=""] .scales {
+  animation: scales-sway 2600ms ease-in-out;
+}
+@keyframes scales-sway {
+  0% { --tilt: 0deg; }
+  22% { --tilt: -5deg; }
+  50% { --tilt: 3deg; }
+  76% { --tilt: -1.2deg; }
+  100% { --tilt: 0deg; }
+}
+.scales-beam {
+  transform-origin: 120px 64px;
+  rotate: var(--tilt);
+}
+/* Pans counter-rotate around the beam ends so they always hang straight. */
+.scales-pan-l {
+  transform-origin: 36px 64px;
+  rotate: calc(var(--tilt) * -1);
+}
+.scales-pan-r {
+  transform-origin: 204px 64px;
+  rotate: calc(var(--tilt) * -1);
+}
+.illo .scales-beam,
+.illo .scales-pan-l,
+.illo .scales-pan-r {
+  transition: none;
+}
+
+/* ── Ionic column: the volutes turn a little. ── */
+.column-volute-l {
+  transform-origin: 86px 66px;
+}
+.column-volute-r {
+  transform-origin: 154px 66px;
+}
+.illo[data-active="true"] .column-volute-l {
+  rotate: -28deg;
+}
+.illo[data-active="true"] .column-volute-r {
+  rotate: 28deg;
+}
+
+/* ── Astrolabe: the rete turns, the rule swings the other way. ── */
+.illo .astro-rete,
+.illo .astro-rule {
+  transform-origin: 120px 128px;
+  transition-duration: 1600ms;
+}
+.illo[data-active="true"] .astro-rete {
+  rotate: 40deg;
+}
+.illo[data-active="true"] .astro-rule {
+  rotate: -18deg;
+}
+
+/* ── Nautilus: the shell rolls slightly. ── */
+.nautilus-shell {
+  transform-origin: 120px 120px;
+}
+.illo[data-active="true"] .nautilus-shell {
+  rotate: -10deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .illo .draw {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+  .illo,
+  .illo * {
+    animation: none !important;
+    transition: none !important;
+    rotate: none !important;
+  }
+}

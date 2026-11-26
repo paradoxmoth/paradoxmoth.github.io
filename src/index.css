@@ -74,6 +74,30 @@
   }
 }
 
+/* Logo: each wing folds toward the body once on hover, the right one a beat later. */
+.moth-wing-l,
+.moth-wing-r {
+  transform-box: view-box;
+  transform-origin: 32px 30px;
+}
+.moth-link:hover .moth-wing-l {
+  animation: moth-flap 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.moth-link:hover .moth-wing-r {
+  animation: moth-flap 700ms cubic-bezier(0.22, 1, 0.36, 1) 160ms;
+}
+@keyframes moth-flap {
+  35% {
+    scale: 0.7 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .moth-link:hover .moth-wing-l,
+  .moth-link:hover .moth-wing-r {
+    animation: none;
+  }
+}
+
 /* Letter-spaced small capitals for labels, tags and kickers. */
 @utility label-caps {
   font-family: var(--font-serif);

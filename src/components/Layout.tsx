@@ -22,7 +22,7 @@ export function Layout({ children }: { children: ReactNode }) {
     <div className="flex min-h-screen flex-col bg-ivory text-slate">
       <header className="mx-auto w-full max-w-page px-4 md:px-8">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b-[3px] border-double border-stone py-6">
-          <Link to="/" className="flex items-center gap-3 no-underline">
+          <Link to="/" className="moth-link flex items-center gap-3 no-underline">
             <MothLogo className="h-9 w-9 text-slate" />
             <span className="font-display text-lg font-semibold tracking-wide">Paradox Moth</span>
           </Link>

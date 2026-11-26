@@ -16,8 +16,16 @@
         "kind": "literature",
         "originalLang": "other",
         "original": "Ipsa scientia potestas est.",
-        "text": { "en": "Knowledge itself is power.", "zh": "知识本身就是力量。", "de": "Wissen selbst ist Macht." },
-        "source": { "work": "Meditationes Sacrae", "creator": "Francis Bacon", "year": 1597 },
+        "text": {
+          "en": "Knowledge itself is power.",
+          "zh": "知识本身就是力量。",
+          "de": "Wissen selbst ist Macht."
+        },
+        "source": {
+          "work": "Meditationes Sacrae",
+          "creator": "Francis Bacon",
+          "year": 1597
+        },
         "publicDomain": true
       }
     ]
@@ -38,11 +46,21 @@
           "de": "Denn wo viel Weisheit ist, da ist viel Grämens; und wer viel lernt, der muß viel leiden."
         },
         "source": {
-          "work": "Ecclesiastes", "creator": "Bible", "locator": "1:18",
-          "translation": { "en": "KJV", "zh": "和合本", "de": "Luther 1912" }
+          "work": "Ecclesiastes",
+          "creator": "Bible",
+          "locator": "1:18",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
         },
         "publicDomain": true
       }
     ]
+  },
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
   }
 }

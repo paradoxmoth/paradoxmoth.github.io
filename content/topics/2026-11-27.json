@@ -24,7 +24,9 @@
           "work": "故乡 (My Old Home)",
           "creator": "鲁迅 Lu Xun",
           "year": 1921,
-          "translation": { "en": "Yang Xianyi & Gladys Yang" }
+          "translation": {
+            "en": "Yang Xianyi & Gladys Yang"
+          }
         },
         "publicDomain": true
       },
@@ -65,12 +67,20 @@
           "creator": "Johann Wolfgang von Goethe",
           "year": 1808,
           "locator": "Prolog im Himmel, V. 317",
-          "translation": { "en": "Bayard Taylor" }
+          "translation": {
+            "en": "Bayard Taylor"
+          }
         },
         "publicDomain": true
       }
     ]
   },
-  "tags": ["choice", "tradition"],
-  "motif": { "category": "philosophy", "id": "labyrinth" }
+  "tags": [
+    "choice",
+    "tradition"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
 }
