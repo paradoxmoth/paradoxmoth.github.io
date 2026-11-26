@@ -307,7 +307,7 @@ interface Topic {
 
 ### 自动部署工作流 `.github/workflows/deploy.yml`
 push 到 `main` 时触发，步骤：
-1. checkout → setup-node（Node 20）→ `npm ci`
+1. checkout → setup-node（Node 22；Node 20 已于 2026 年 4 月停止维护）→ `npm ci`
 2. `npm run validate`（失败就停止）
 3. `npm run build`
 4. `actions/upload-pages-artifact`（目录 `dist`）
