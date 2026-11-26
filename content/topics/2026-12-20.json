@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "question": {
+    "en": "Is careful planning the key to success?",
+    "zh": "周密的计划是成功的关键吗？",
+    "de": "Ist sorgfältige Planung der Schlüssel zum Erfolg?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Victory is decided before the battle, in the planning.",
+      "zh": "胜负在开战之前、在谋划之中就已决定。",
+      "de": "Der Sieg wird vor der Schlacht entschieden – in der Planung."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought. The general who loses a battle makes but few calculations beforehand.",
+          "zh": "夫未战而庙算胜者，得算多也；未战而庙算不胜者，得算少也。",
+          "de": "Der Feldherr, der siegt, stellt vor der Schlacht im Tempel viele Berechnungen an; der Feldherr, der verliert, stellt zuvor nur wenige an."
+        },
+        "source": {
+          "work": "孙子兵法 (The Art of War)",
+          "creator": "孙武 Sun Tzu",
+          "locator": "计篇",
+          "translation": {
+            "en": "Lionel Giles"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Even the best plans often go wrong.",
+      "zh": "再好的计划，也常常会出差错。",
+      "de": "Selbst die besten Pläne gehen oft schief."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The best laid schemes o' mice an' men / Gang aft agley.",
+          "zh": "老鼠和人最周密的计划，／也常常会出差错。",
+          "de": "Die besten Pläne von Mäusen und Menschen / gehen oft schief."
+        },
+        "source": {
+          "work": "To a Mouse",
+          "creator": "Robert Burns",
+          "year": 1785
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "planning",
+    "chance"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

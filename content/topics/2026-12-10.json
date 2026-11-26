@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-10",
+  "question": {
+    "en": "Can we truly know what others feel?",
+    "zh": "我们真的能知道别人的感受吗？",
+    "de": "Können wir wirklich wissen, was andere fühlen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We share one human nature, so we can understand each other.",
+      "zh": "我们有共同的人性，所以能够彼此理解。",
+      "de": "Wir teilen eine menschliche Natur, darum können wir einander verstehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Homo sum, humani nihil a me alienum puto.",
+        "text": {
+          "en": "I am human; I count nothing human foreign to me.",
+          "zh": "我是人，凡是人的事，我都不觉得与我无关。",
+          "de": "Ich bin ein Mensch; nichts Menschliches halte ich für mir fremd."
+        },
+        "source": {
+          "work": "Heauton Timorumenos",
+          "creator": "Terence",
+          "locator": "l. 77"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Every mind is closed to every other.",
+      "zh": "每个人的内心，对别人都是封闭的。",
+      "de": "Jeder Geist ist dem anderen verschlossen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Huizi said: 'You are not a fish — how do you know what fish enjoy?'",
+          "zh": "惠子曰：“子非鱼，安知鱼之乐？”",
+          "de": "Huizi sagte: „Du bist kein Fisch – woher weißt du, was die Fische freut?“"
+        },
+        "source": {
+          "work": "庄子 (Zhuangzi)",
+          "creator": "庄周 Zhuangzi",
+          "locator": "秋水"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "empathy",
+    "knowledge"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

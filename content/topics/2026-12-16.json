@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "question": {
+    "en": "Can we set out without knowing where we are going?",
+    "zh": "不知道目的地，也可以出发吗？",
+    "de": "Können wir aufbrechen, ohne zu wissen, wohin wir gehen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Take the first step; the way shows itself as you walk.",
+      "zh": "先迈出第一步，路会在脚下展开。",
+      "de": "Tu den ersten Schritt; der Weg zeigt sich im Gehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The journey of a thousand li commences with a single step.",
+          "zh": "千里之行，始于足下。",
+          "de": "Eine Reise von tausend Meilen beginnt mit einem einzigen Schritt."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第六十四章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Without a goal, no effort takes you anywhere.",
+      "zh": "没有目标，再多的努力也到不了任何地方。",
+      "de": "Ohne Ziel führt keine Mühe irgendwohin."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Ignoranti quem portum petat nullus suus ventus est.",
+        "text": {
+          "en": "If you do not know which harbour you are making for, no wind is the right wind.",
+          "zh": "如果不知道要驶向哪个港口，那么没有一阵风是顺风。",
+          "de": "Wer nicht weiß, welchen Hafen er ansteuert, für den ist kein Wind der richtige."
+        },
+        "source": {
+          "work": "Epistulae morales ad Lucilium",
+          "creator": "Seneca",
+          "locator": "Letter 71.3"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "goals",
+    "journey"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

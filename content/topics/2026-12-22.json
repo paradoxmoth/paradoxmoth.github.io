@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-22",
+  "question": {
+    "en": "Should we give in to temptation?",
+    "zh": "我们应该向诱惑屈服吗？",
+    "de": "Sollen wir der Versuchung nachgeben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Fighting a desire only makes it stronger.",
+      "zh": "越压抑欲望，欲望就越强烈。",
+      "de": "Wer gegen ein Verlangen kämpft, macht es nur stärker."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The only way to get rid of a temptation is to yield to it.",
+          "zh": "摆脱诱惑的唯一办法，就是向它屈服。",
+          "de": "Der einzige Weg, eine Versuchung loszuwerden, ist, ihr nachzugeben."
+        },
+        "source": {
+          "work": "The Picture of Dorian Gray",
+          "creator": "Oscar Wilde",
+          "year": 1890,
+          "locator": "Chapter 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Self-discipline is practised in every look and every word.",
+      "zh": "自律就体现在每一次看、每一句话里。",
+      "de": "Selbstbeherrschung übt man in jedem Blick und jedem Wort."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Look not at what is contrary to propriety; listen not to what is contrary to propriety; speak not what is contrary to propriety; make no movement which is contrary to propriety.",
+          "zh": "非礼勿视，非礼勿听，非礼勿言，非礼勿动。",
+          "de": "Was dem Anstand widerspricht, darauf schau nicht; was dem Anstand widerspricht, darauf hör nicht; was dem Anstand widerspricht, davon sprich nicht; was dem Anstand widerspricht, das tu nicht."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "颜渊 12.1",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "desire",
+    "discipline"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-03",
+  "question": {
+    "en": "Do we owe respect to tradition?",
+    "zh": "我们应当尊重传统吗？",
+    "de": "Schulden wir der Tradition Respekt?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Tradition ties us to those who came before and those who come after.",
+      "zh": "传统把我们和前人、后人连在一起。",
+      "de": "Tradition verbindet uns mit denen vor uns und denen nach uns."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "People will not look forward to posterity, who never look backward to their ancestors.",
+          "zh": "从不回顾祖先的人，也不会展望子孙后代。",
+          "de": "Wer nie auf seine Vorfahren zurückblickt, wird auch nicht an die Nachwelt denken."
+        },
+        "source": {
+          "work": "Reflections on the Revolution in France",
+          "creator": "Edmund Burke",
+          "year": 1790
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Being old does not make a custom right.",
+      "zh": "一个习俗由来已久，并不代表它是对的。",
+      "de": "Dass ein Brauch alt ist, macht ihn noch nicht richtig."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "It has always been like this — but does that make it right?",
+          "zh": "从来如此，便对么？",
+          "de": "So war es schon immer – aber ist es deshalb richtig?"
+        },
+        "source": {
+          "work": "狂人日记 (A Madman's Diary)",
+          "creator": "鲁迅 Lu Xun",
+          "year": 1918
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "tradition",
+    "change"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

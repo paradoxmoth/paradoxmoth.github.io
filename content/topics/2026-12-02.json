@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "question": {
+    "en": "Should we live for today rather than prepare for tomorrow?",
+    "zh": "我们应该活在当下，而不是为明天做准备吗？",
+    "de": "Sollen wir für heute leben, statt für morgen vorzusorgen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Tomorrow is never promised; today is all we really have.",
+      "zh": "明天从不保证会来，今天才是我们真正拥有的。",
+      "de": "Das Morgen ist nie versprochen; nur das Heute gehört uns wirklich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "carpe diem, quam minimum credula postero.",
+        "text": {
+          "en": "Seize the day, and put as little trust as you can in tomorrow.",
+          "zh": "把握今天，尽量少相信明天。",
+          "de": "Pflücke den Tag und vertraue so wenig wie möglich auf den morgigen."
+        },
+        "source": {
+          "work": "Odes",
+          "creator": "Horace",
+          "locator": "I.11"
+        },
+        "publicDomain": true
+      },
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "Carpe diem. Seize the day, boys. Make your lives extraordinary.",
+          "zh": "及时把握。抓住今天，孩子们。让你们的生命不同凡响。",
+          "de": "Carpe diem. Nutzt den Tag, Jungs. Macht euer Leben außergewöhnlich."
+        },
+        "source": {
+          "work": "Dead Poets Society",
+          "creator": "Peter Weir",
+          "year": 1989
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who think ahead are not caught out when hard times come.",
+      "zh": "未雨绸缪的人，难关来时才不会措手不及。",
+      "de": "Wer vorausdenkt, wird von schweren Zeiten nicht überrascht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "It is best to prepare for the days of necessity.",
+          "zh": "最好为匮乏的日子早做准备。",
+          "de": "Es ist am besten, für die Tage der Not vorzusorgen."
+        },
+        "source": {
+          "work": "The Ants and the Grasshopper (Aesop's Fables)",
+          "creator": "Aesop",
+          "translation": {
+            "en": "George Fyler Townsend"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "time",
+    "prudence"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-15",
+  "question": {
+    "en": "Should we trust the heart over the head?",
+    "zh": "我们应该相信内心，而不是头脑吗？",
+    "de": "Sollen wir dem Herzen mehr vertrauen als dem Kopf?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The heart knows things reason cannot prove.",
+      "zh": "内心知道一些理性证明不了的事。",
+      "de": "Das Herz weiß Dinge, die der Verstand nicht beweisen kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Le cœur a ses raisons que la raison ne connaît point.",
+        "text": {
+          "en": "The heart has its reasons, which reason does not know.",
+          "zh": "心有其理，是理性所不知道的。",
+          "de": "Das Herz hat seine Gründe, die der Verstand nicht kennt."
+        },
+        "source": {
+          "work": "Pensées",
+          "creator": "Blaise Pascal",
+          "year": 1670,
+          "locator": "Brunschvicg 277"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Thinking for yourself takes courage, and it is worth it.",
+      "zh": "独立思考需要勇气，而这份勇气值得。",
+      "de": "Selbst zu denken erfordert Mut – und es lohnt sich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "Sapere aude! Have the courage to use your own understanding! — that is the motto of enlightenment.",
+          "zh": "Sapere aude！要有勇气运用你自己的理智！——这就是启蒙的格言。",
+          "de": "Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung."
+        },
+        "source": {
+          "work": "Beantwortung der Frage: Was ist Aufklärung?",
+          "creator": "Immanuel Kant",
+          "year": 1784
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "reason",
+    "emotion"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

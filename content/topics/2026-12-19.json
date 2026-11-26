@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-19",
+  "question": {
+    "en": "Are we all just playing roles?",
+    "zh": "我们都只是在扮演角色吗？",
+    "de": "Spielen wir alle nur Rollen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Every life is a series of parts we play.",
+      "zh": "每个人的一生，都是一连串扮演的角色。",
+      "de": "Jedes Leben ist eine Folge von Rollen, die wir spielen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "All the world's a stage, / And all the men and women merely players.",
+          "zh": "全世界是一个舞台，所有的男男女女不过是一些演员。",
+          "de": "Die ganze Welt ist Bühne, / Und alle Fraun und Männer bloße Spieler."
+        },
+        "source": {
+          "work": "As You Like It",
+          "creator": "William Shakespeare",
+          "year": 1623,
+          "locator": "Act II, Scene 7",
+          "translation": {
+            "zh": "朱生豪",
+            "de": "Schlegel"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Beneath the roles there is a real self we can show.",
+      "zh": "在角色之下，有一个可以展示出来的真实自我。",
+      "de": "Unter den Rollen gibt es ein wahres Selbst, das wir zeigen können."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi.",
+        "text": {
+          "en": "I want to show my fellow men a man in all the truth of nature; and that man will be myself.",
+          "zh": "我要向我的同类展示一个完全真实的人，这个人就是我自己。",
+          "de": "Ich will meinesgleichen einen Menschen in der ganzen Wahrheit der Natur zeigen, und dieser Mensch werde ich selbst sein."
+        },
+        "source": {
+          "work": "Les Confessions",
+          "creator": "Jean-Jacques Rousseau",
+          "year": 1782,
+          "locator": "Livre I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "identity",
+    "authenticity"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

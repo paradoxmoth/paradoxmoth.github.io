@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "question": {
+    "en": "Is freedom worth more than comfort?",
+    "zh": "自由比安逸更有价值吗？",
+    "de": "Ist Freiheit mehr wert als Bequemlichkeit?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Better free and struggling than comfortable and ruled.",
+      "zh": "宁可自由而艰难，也不要安逸而受制于人。",
+      "de": "Lieber frei und im Kampf als bequem und beherrscht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Better to reign in Hell, than serve in Heav'n.",
+          "zh": "宁在地狱称王，不在天堂为奴。",
+          "de": "Besser in der Hölle herrschen, als im Himmel dienen."
+        },
+        "source": {
+          "work": "Paradise Lost",
+          "creator": "John Milton",
+          "year": 1667,
+          "locator": "Book I, l. 263"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Most people would trade freedom for bread and certainty.",
+      "zh": "大多数人愿意用自由去换面包和安稳。",
+      "de": "Die meisten würden ihre Freiheit gegen Brot und Sicherheit tauschen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "For nothing has ever been more insupportable for a man and a human society than freedom.",
+          "zh": "因为对于人和人类社会来说，从来没有什么比自由更难以忍受的了。",
+          "de": "Denn nichts war für den Menschen und die menschliche Gesellschaft jemals unerträglicher als die Freiheit."
+        },
+        "source": {
+          "work": "The Brothers Karamazov",
+          "creator": "Fyodor Dostoevsky",
+          "year": 1880,
+          "locator": "Book V, Ch. 5 (The Grand Inquisitor)",
+          "translation": {
+            "en": "Constance Garnett"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "freedom",
+    "security"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

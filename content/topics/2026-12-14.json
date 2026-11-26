@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "question": {
+    "en": "Should we do something just because we can?",
+    "zh": "我们能做到的事，就应该去做吗？",
+    "de": "Sollen wir etwas tun, nur weil wir es können?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Pushing the limits of the possible is how we learn.",
+      "zh": "不断突破可能的边界，人类才能进步。",
+      "de": "Die Grenzen des Möglichen zu verschieben, ist der Weg, auf dem wir lernen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible.",
+          "zh": "我们这个机构的目的，是认识事物的原因和隐秘的运动，扩展人类的疆界，去实现一切可能之事。",
+          "de": "Der Zweck unserer Stiftung ist die Erkenntnis der Ursachen und der verborgenen Bewegungen der Dinge und die Erweiterung der Grenzen menschlicher Herrschaft, bis alles Mögliche verwirklicht ist."
+        },
+        "source": {
+          "work": "New Atlantis",
+          "creator": "Francis Bacon",
+          "year": 1627
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Being able to do something is not a reason to do it.",
+      "zh": "能做到，不等于应该做。",
+      "de": "Etwas tun zu können, ist kein Grund, es zu tun."
+    },
+    "quotes": [
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "Your scientists were so preoccupied with whether or not they could, they didn't stop to think if they should.",
+          "zh": "你们的科学家一心只想着能不能做到，却没停下来想想该不该做。",
+          "de": "Ihre Wissenschaftler waren so damit beschäftigt, ob sie es können, dass sie nie überlegt haben, ob sie es sollten."
+        },
+        "source": {
+          "work": "Jurassic Park",
+          "creator": "Steven Spielberg",
+          "year": 1993
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "tags": [
+    "science",
+    "responsibility"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

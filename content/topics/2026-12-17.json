@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "question": {
+    "en": "Is it better to be content than to keep striving?",
+    "zh": "知足，比不断进取更好吗？",
+    "de": "Ist es besser, zufrieden zu sein, als immer weiter zu streben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Wanting less is the surest kind of wealth.",
+      "zh": "少一些欲望，是最可靠的富有。",
+      "de": "Weniger zu wollen, ist der sicherste Reichtum."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "He who is satisfied with his lot is rich.",
+          "zh": "知足者富。",
+          "de": "Wer Genügsamkeit kennt, ist reich."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第三十三章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A life worth living keeps reaching further.",
+      "zh": "值得过的人生，总在向更远处伸展。",
+      "de": "Ein lebenswertes Leben strebt immer weiter."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "To strive, to seek, to find, and not to yield.",
+          "zh": "去奋斗，去探索，去发现，永不屈服。",
+          "de": "Zu streben, zu suchen, zu finden und nicht zu weichen."
+        },
+        "source": {
+          "work": "Ulysses",
+          "creator": "Alfred, Lord Tennyson",
+          "year": 1842
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "ambition",
+    "contentment"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

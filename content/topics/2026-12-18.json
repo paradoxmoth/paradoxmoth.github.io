@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "question": {
+    "en": "Does what we call things matter?",
+    "zh": "我们怎么称呼事物，重要吗？",
+    "de": "Spielt es eine Rolle, wie wir die Dinge nennen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Wrong names lead to muddled thinking and failed deeds.",
+      "zh": "名称不当，思想就会混乱，事情就办不成。",
+      "de": "Falsche Namen führen zu wirrem Denken und gescheiterten Taten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "If names be not correct, language is not in accordance with the truth of things. If language be not in accordance with the truth of things, affairs cannot be carried on to success.",
+          "zh": "名不正，则言不顺；言不顺，则事不成。",
+          "de": "Sind die Namen nicht richtig, so stimmen die Worte nicht; stimmen die Worte nicht, so kommen die Werke nicht zustande."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "子路 13.3",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A thing is what it is, whatever we call it.",
+      "zh": "事物就是它本身，不管我们叫它什么。",
+      "de": "Ein Ding ist, was es ist, wie auch immer wir es nennen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "What's in a name? That which we call a rose / By any other name would smell as sweet.",
+          "zh": "名字有什么关系呢？我们叫做玫瑰的这一种花，要是换了个名字，它的香味还是同样的芬芳。",
+          "de": "Was ist ein Name? Was uns Rose heißt, / Wie es auch hieße, würde lieblich duften."
+        },
+        "source": {
+          "work": "Romeo and Juliet",
+          "creator": "William Shakespeare",
+          "year": 1597,
+          "locator": "Act II, Scene 2",
+          "translation": {
+            "zh": "朱生豪",
+            "de": "Schlegel"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "language",
+    "names"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

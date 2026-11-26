@@ -1,0 +1,73 @@
+# 内容核对清单
+
+M4 的 30 题里，每条引文需要人工确认的地方。核对完就勾掉；改了内容记得再跑 `npm run validate`。
+
+- **自译**：这个语言没有找到确定的经典译本，是站内自己翻的。可以换成经典译文（并在 `translation` 里写上译者），或者确认自译没问题。
+- **核对译本**：`translation` 里写了译者，需要确认这句译文确实出自该译本、逐字一致。
+- 所有原文（作品、作者、年份、章节）也请顺手核对一遍。
+
+共 63 条。
+
+- [ ] **2026-11-26** pro — William Shakespeare, *Hamlet* (Act II, Scene 2) — 核对译本：中 朱生豪 · DE Schlegel
+- [ ] **2026-11-26** con — Immanuel Kant, *Kritik der praktischen Vernunft* (Beschluss) — 核对译本：EN T. K. Abbott · 中 邓晓芒
+- [ ] **2026-11-27** pro — 鲁迅 Lu Xun, *故乡 (My Old Home)* — 自译：DE；核对译本：EN Yang Xianyi & Gladys Yang
+- [ ] **2026-11-27** pro — Robert Frost, *The Road Not Taken* — 自译：中 · DE
+- [ ] **2026-11-27** con — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Prolog im Himmel, V. 317) — 自译：中；核对译本：EN Bayard Taylor
+- [ ] **2026-11-28** pro — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVII) — 自译：中 · DE；核对译本：EN W. K. Marriott
+- [ ] **2026-11-28** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第十七章) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-11-29** pro — Alexander Pope, *An Essay on Criticism* (l. 525) — 自译：中 · DE
+- [ ] **2026-11-29** con — 孔子 Confucius, *论语 (Analects)* (宪问 14.34) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-11-30** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (齐物论) — 自译：EN · DE
+- [ ] **2026-11-30** con — René Descartes, *Discours de la méthode* (Part IV) — 自译：EN · 中 · DE
+- [ ] **2026-12-01** pro — Francis Bacon, *Meditationes Sacrae* — 自译：EN · 中 · DE
+- [ ] **2026-12-01** con — Bible, *Ecclesiastes* (1:18) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
+- [ ] **2026-12-02** pro — Horace, *Odes* (I.11) — 自译：EN · 中 · DE
+- [ ] **2026-12-02** pro — Peter Weir, *Dead Poets Society* — 自译：中 · DE；电影台词，确认英文原句
+- [ ] **2026-12-02** con — Aesop, *The Ants and the Grasshopper (Aesop's Fables)* — 自译：中 · DE；核对译本：EN George Fyler Townsend
+- [ ] **2026-12-03** pro — Edmund Burke, *Reflections on the Revolution in France* — 自译：中 · DE
+- [ ] **2026-12-03** con — 鲁迅 Lu Xun, *狂人日记 (A Madman's Diary)* — 自译：EN · DE
+- [ ] **2026-12-04** pro — John Donne, *Devotions upon Emergent Occasions* (Meditation XVII) — 自译：中 · DE
+- [ ] **2026-12-04** con — Henry David Thoreau, *Walden* (Conclusion) — 自译：中 · DE
+- [ ] **2026-12-05** pro — Alfred, Lord Tennyson, *In Memoriam A. H. H.* (Canto 27) — 自译：中 · DE
+- [ ] **2026-12-05** con — Johann Wolfgang von Goethe, *Die Leiden des jungen Werthers* (Am 18. August) — 自译：EN · 中
+- [ ] **2026-12-06** pro — Bible, *Gospel of John* (8:32) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
+- [ ] **2026-12-06** con — Henrik Ibsen, *Vildanden (The Wild Duck)* (Act V) — 自译：EN · 中 · DE
+- [ ] **2026-12-07** pro — Friedrich Nietzsche, *Götzen-Dämmerung* (Sprüche und Pfeile, 8) — 自译：EN · 中
+- [ ] **2026-12-07** con — Mary Shelley, *Frankenstein* (Vol. II, Ch. 2) — 自译：中 · DE
+- [ ] **2026-12-08** pro — William Shakespeare, *Julius Caesar* (Act I, Scene 2) — 自译：中 · DE
+- [ ] **2026-12-08** con — 子夏 Zixia, *论语 (Analects)* (颜渊 12.5) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-09** pro — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Studierzimmer, V. 2038–2039) — 自译：中；核对译本：EN Bayard Taylor
+- [ ] **2026-12-09** con — Franz Kafka, *Brief an Oskar Pollak* (27. Januar 1904) — 自译：EN · 中
+- [ ] **2026-12-10** pro — Terence, *Heauton Timorumenos* (l. 77) — 自译：EN · 中 · DE
+- [ ] **2026-12-10** con — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (秋水) — 自译：EN · DE
+- [ ] **2026-12-11** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (人间世) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-11** con — Charles Dickens, *Hard Times* (Book I, Ch. 1) — 自译：中 · DE
+- [ ] **2026-12-12** pro — John Keats, *Ode on a Grecian Urn* — 自译：中 · DE
+- [ ] **2026-12-12** con — Oscar Wilde, *The Decay of Lying* — 自译：中 · DE
+- [ ] **2026-12-13** pro — Bible, *Epistle to the Romans* (12:21) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
+- [ ] **2026-12-13** con — Friedrich Nietzsche, *Jenseits von Gut und Böse* (Aphorismus 146) — 自译：EN · 中
+- [ ] **2026-12-13** con — Christopher Nolan, *The Dark Knight* — 自译：中 · DE；电影台词，确认英文原句
+- [ ] **2026-12-14** pro — Francis Bacon, *New Atlantis* — 自译：中 · DE
+- [ ] **2026-12-14** con — Steven Spielberg, *Jurassic Park* — 自译：中 · DE；电影台词，确认英文原句
+- [ ] **2026-12-15** pro — Blaise Pascal, *Pensées* (Brunschvicg 277) — 自译：EN · 中 · DE
+- [ ] **2026-12-15** con — Immanuel Kant, *Beantwortung der Frage: Was ist Aufklärung?* — 自译：EN · 中
+- [ ] **2026-12-16** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第六十四章) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-16** con — Seneca, *Epistulae morales ad Lucilium* (Letter 71.3) — 自译：EN · 中 · DE
+- [ ] **2026-12-17** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第三十三章) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-17** con — Alfred, Lord Tennyson, *Ulysses* — 自译：中 · DE
+- [ ] **2026-12-18** pro — 孔子 Confucius, *论语 (Analects)* (子路 13.3) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-18** con — William Shakespeare, *Romeo and Juliet* (Act II, Scene 2) — 核对译本：中 朱生豪 · DE Schlegel
+- [ ] **2026-12-19** pro — William Shakespeare, *As You Like It* (Act II, Scene 7) — 核对译本：中 朱生豪 · DE Schlegel
+- [ ] **2026-12-19** con — Jean-Jacques Rousseau, *Les Confessions* (Livre I) — 自译：EN · 中 · DE
+- [ ] **2026-12-20** pro — 孙武 Sun Tzu, *孙子兵法 (The Art of War)* (计篇) — 自译：DE；核对译本：EN Lionel Giles
+- [ ] **2026-12-20** con — Robert Burns, *To a Mouse* — 自译：中 · DE
+- [ ] **2026-12-21** pro — 刘安 Liu An, *淮南子 (Huainanzi)* (人间训) — 自译：EN · DE
+- [ ] **2026-12-21** con — Voltaire, *Candide, ou l'Optimisme* (Chapitre XXX) — 自译：EN · 中 · DE
+- [ ] **2026-12-22** pro — Oscar Wilde, *The Picture of Dorian Gray* (Chapter 2) — 自译：中 · DE
+- [ ] **2026-12-22** con — 孔子 Confucius, *论语 (Analects)* (颜渊 12.1) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-23** pro — John Milton, *Paradise Lost* (Book I, l. 263) — 自译：中 · DE
+- [ ] **2026-12-23** con — Fyodor Dostoevsky, *The Brothers Karamazov* (Book V, Ch. 5 (The Grand Inquisitor)) — 自译：中 · DE；核对译本：EN Constance Garnett
+- [ ] **2026-12-24** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第八十一章) — 自译：DE；核对译本：EN James Legge
+- [ ] **2026-12-24** con — William Shakespeare, *Hamlet* (Act I, Scene 3) — 自译：中 · DE
+- [ ] **2026-12-25** pro — Frank Darabont, *The Shawshank Redemption* — 自译：中 · DE；电影台词，确认英文原句
+- [ ] **2026-12-25** con — Friedrich Nietzsche, *Menschliches, Allzumenschliches I* (Aphorismus 71) — 自译：EN · 中

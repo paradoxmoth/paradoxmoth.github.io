@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "question": {
+    "en": "Should we forgive those who wrong us?",
+    "zh": "我们应该原谅伤害过我们的人吗？",
+    "de": "Sollen wir denen vergeben, die uns Unrecht tun?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Everyone errs; forgiving is what lifts us above it.",
+      "zh": "人人都会犯错，宽恕才让我们超越错误。",
+      "de": "Jeder irrt; erst das Vergeben hebt uns darüber hinaus."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "To err is human; to forgive, divine.",
+          "zh": "犯错是人之常情，宽恕是神圣之举。",
+          "de": "Irren ist menschlich, Vergeben göttlich."
+        },
+        "source": {
+          "work": "An Essay on Criticism",
+          "creator": "Alexander Pope",
+          "year": 1711,
+          "locator": "l. 525"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Repaying harm with kindness cheapens kindness; harm deserves justice.",
+      "zh": "以德报怨，德就不值钱了；伤害应当得到公正的回应。",
+      "de": "Wer Unrecht mit Güte vergilt, entwertet die Güte; Unrecht verlangt Gerechtigkeit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Some one said, 'What do you say concerning the principle that injury should be recompensed with kindness?' The Master said, 'With what then will you recompense kindness? Recompense injury with justice, and recompense kindness with kindness.'",
+          "zh": "或曰：“以德报怨，何如？”子曰：“何以报德？以直报怨，以德报德。”",
+          "de": "Jemand fragte: „Was haltet Ihr davon, Unrecht mit Güte zu vergelten?“ Der Meister sprach: „Womit wollt Ihr dann Güte vergelten? Vergeltet Unrecht mit Gerechtigkeit und Güte mit Güte.“"
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "宪问 14.34",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "ethics",
+    "justice"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

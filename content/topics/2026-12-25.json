@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "question": {
+    "en": "Is hope a good thing?",
+    "zh": "希望是一件好事吗？",
+    "de": "Ist Hoffnung etwas Gutes?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Hope is what carries us through the worst.",
+      "zh": "希望支撑我们走过最艰难的时候。",
+      "de": "Hoffnung trägt uns durch das Schlimmste."
+    },
+    "quotes": [
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+          "zh": "希望是美好的，也许是人间至善，而美好的事物永不消逝。",
+          "de": "Hoffnung ist etwas Gutes, vielleicht das Beste überhaupt, und gute Dinge sterben nie."
+        },
+        "source": {
+          "work": "The Shawshank Redemption",
+          "creator": "Frank Darabont",
+          "year": 1994
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Hope only drags out our suffering.",
+      "zh": "希望只会把痛苦拖得更久。",
+      "de": "Hoffnung verlängert nur unser Leiden."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "[Hope] is in truth the worst of evils, because it prolongs the torment of men.",
+          "zh": "［希望］其实是最坏的恶，因为它延长了人的痛苦。",
+          "de": "[Die Hoffnung] ist in Wahrheit das übelste der Übel, weil sie die Qual der Menschen verlängert."
+        },
+        "source": {
+          "work": "Menschliches, Allzumenschliches I",
+          "creator": "Friedrich Nietzsche",
+          "year": 1878,
+          "locator": "Aphorismus 71"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "hope",
+    "suffering"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

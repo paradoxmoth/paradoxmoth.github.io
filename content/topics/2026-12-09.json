@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-09",
+  "question": {
+    "en": "Does life teach us more than books do?",
+    "zh": "生活教给我们的，比书本更多吗？",
+    "de": "Lehrt uns das Leben mehr als Bücher?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Theory fades; living is what teaches.",
+      "zh": "理论会褪色，真正教会我们的是生活。",
+      "de": "Theorie verblasst; was uns lehrt, ist das Leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "My worthy friend, gray are all theories, / And green alone Life's golden tree.",
+          "zh": "亲爱的朋友，一切理论都是灰色的，／唯有生命的金树常青。",
+          "de": "Grau, teurer Freund, ist alle Theorie, / Und grün des Lebens goldner Baum."
+        },
+        "source": {
+          "work": "Faust. Der Tragödie erster Teil",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1808,
+          "locator": "Studierzimmer, V. 2038–2039",
+          "translation": {
+            "en": "Bayard Taylor"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A great book can break open what life has frozen.",
+      "zh": "一本好书能凿开生活冰封住的东西。",
+      "de": "Ein großes Buch kann aufbrechen, was das Leben hat erstarren lassen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "A book must be the axe for the frozen sea within us.",
+          "zh": "一本书必须是劈开我们内心冰封之海的斧头。",
+          "de": "Ein Buch muß die Axt sein für das gefrorene Meer in uns."
+        },
+        "source": {
+          "work": "Brief an Oskar Pollak",
+          "creator": "Franz Kafka",
+          "year": 1904,
+          "locator": "27. Januar 1904"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "learning",
+    "experience"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

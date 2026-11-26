@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-24",
+  "question": {
+    "en": "Is giving better than keeping?",
+    "zh": "给予比保留更好吗？",
+    "de": "Ist Geben besser als Behalten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The more we give, the richer we become.",
+      "zh": "给出去的越多，自己反而越富有。",
+      "de": "Je mehr wir geben, desto reicher werden wir."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The more that he expends for others, the more does he possess of his own; the more that he gives to others, the more does he have himself.",
+          "zh": "既以为人，己愈有；既以与人，己愈多。",
+          "de": "Je mehr er für andere tut, desto mehr hat er selbst; je mehr er anderen gibt, desto mehr besitzt er."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第八十一章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Generosity without prudence costs money and friends alike.",
+      "zh": "不加节制的慷慨，会让人既失钱财又失朋友。",
+      "de": "Großzügigkeit ohne Vorsicht kostet Geld und Freunde zugleich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Neither a borrower nor a lender be; / For loan oft loses both itself and friend.",
+          "zh": "不要向人借钱，也不要借钱给人；／因为借出去的钱，常常连本带友一起失去。",
+          "de": "Sei weder Borger noch Verleiher; / denn Leihen kostet oft sich selbst und den Freund."
+        },
+        "source": {
+          "work": "Hamlet",
+          "creator": "William Shakespeare",
+          "year": 1603,
+          "locator": "Act I, Scene 3"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "generosity",
+    "prudence"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

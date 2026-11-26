@@ -153,14 +153,15 @@ interface Topic {
 3. 三种语言都不为空
 4. `kind: "film"` 的引用：英文不超过 20 个词，且 `publicDomain` 必须是 false
 5. 每方 1–2 条引用
-6. 列出未来 30 天里缺题的日期，提醒补内容
+6. 列出未来 30 天里缺题的日期，提醒补内容（只警告，不算失败）
+7. `motif.id` 必须是已有插图之一（见 `src/illustrations/catalog.ts`），分类要对得上
 
 接到 GitHub Actions 部署流程里（见第 11 节）：先 `npm run validate` 再 build，校验不过就不部署。
 
 ## 7. 内容生产流程
 
 1. `docs/content-prompt.md` 存一份固定的提示词：一次生成 20 题，按上面的 JSON 格式输出，优先用公版文学，标明译本，电影台词只取一句短的
-2. 人工核对：出处是否真实、译文是否用了经典译本、正反两方是否势均力敌
+2. 人工核对：出处是否真实、译文是否用了经典译本、正反两方是否势均力敌。自译和待核实的条目记在 `docs/review-checklist.md`
 3. 放进 `content/topics/`，跑 `npm run validate`，然后 push
 
 ## 8. 里程碑

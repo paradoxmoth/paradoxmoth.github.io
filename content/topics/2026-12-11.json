@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "question": {
+    "en": "Is useless knowledge worth having?",
+    "zh": "没有用的知识，也值得拥有吗？",
+    "de": "Ist nutzloses Wissen es wert, erworben zu werden?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What looks useless often matters most.",
+      "zh": "看似无用的东西，往往最重要。",
+      "de": "Was nutzlos scheint, ist oft das Wichtigste."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "All men know the advantage of being useful, but no one knows the advantage of being useless.",
+          "zh": "人皆知有用之用，而莫知无用之用也。",
+          "de": "Alle Menschen kennen den Nutzen des Nützlichen, aber niemand kennt den Nutzen des Nutzlosen."
+        },
+        "source": {
+          "work": "庄子 (Zhuangzi)",
+          "creator": "庄周 Zhuangzi",
+          "locator": "人间世",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Learning should serve life; facts are what we need.",
+      "zh": "学习应当服务于生活，我们需要的是事实。",
+      "de": "Lernen soll dem Leben dienen; Tatsachen sind es, die wir brauchen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Now, what I want is, Facts. Teach these boys and girls nothing but Facts. Facts alone are wanted in life.",
+          "zh": "我要的就是事实。只教这些男孩女孩事实，别的都不要教。生活中只需要事实。",
+          "de": "Was ich will, sind Tatsachen. Bringt diesen Jungen und Mädchen nichts als Tatsachen bei. Im Leben braucht man nur Tatsachen."
+        },
+        "source": {
+          "work": "Hard Times",
+          "creator": "Charles Dickens",
+          "year": 1854,
+          "locator": "Book I, Ch. 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "learning",
+    "usefulness"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

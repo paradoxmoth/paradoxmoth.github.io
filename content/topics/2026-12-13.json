@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "question": {
+    "en": "Can we fight evil without becoming evil?",
+    "zh": "我们能与恶斗争，而自己不变成恶吗？",
+    "de": "Können wir das Böse bekämpfen, ohne selbst böse zu werden?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Yes, if we answer evil with good instead of its own weapons.",
+      "zh": "能，只要我们以善回应恶，而不是用恶的武器。",
+      "de": "Ja, wenn wir dem Bösen mit Gutem begegnen statt mit seinen eigenen Waffen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Be not overcome of evil, but overcome evil with good.",
+          "zh": "你不可为恶所胜，反要以善胜恶。",
+          "de": "Laß dich nicht das Böse überwinden, sondern überwinde das Böse mit Gutem."
+        },
+        "source": {
+          "work": "Epistle to the Romans",
+          "creator": "Bible",
+          "locator": "12:21",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Every long fight changes the fighter.",
+      "zh": "每一场漫长的战斗，都会改变战斗者。",
+      "de": "Jeder lange Kampf verändert den Kämpfer."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "He who fights with monsters should see to it that he does not become a monster himself. And if you gaze long into an abyss, the abyss also gazes into you.",
+          "zh": "与怪物搏斗的人，应当小心自己不要因此变成怪物。当你长久凝视深渊时，深渊也在凝视你。",
+          "de": "Wer mit Ungeheuern kämpft, mag zusehn, dass er nicht dabei zum Ungeheuer wird. Und wenn du lange in einen Abgrund blickst, blickt der Abgrund auch in dich hinein."
+        },
+        "source": {
+          "work": "Jenseits von Gut und Böse",
+          "creator": "Friedrich Nietzsche",
+          "year": 1886,
+          "locator": "Aphorismus 146"
+        },
+        "publicDomain": true
+      },
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "You either die a hero, or you live long enough to see yourself become the villain.",
+          "zh": "你要么以英雄的身份死去，要么活得足够久，看着自己变成反派。",
+          "de": "Entweder du stirbst als Held, oder du lebst lange genug, um selbst zum Schurken zu werden."
+        },
+        "source": {
+          "work": "The Dark Knight",
+          "creator": "Christopher Nolan",
+          "year": 2008
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "tags": [
+    "good and evil",
+    "means"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

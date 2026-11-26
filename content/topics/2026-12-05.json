@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-05",
+  "question": {
+    "en": "Is it better to have loved and lost than never to have loved?",
+    "zh": "爱过而失去，比从未爱过更好吗？",
+    "de": "Ist es besser, geliebt und verloren zu haben, als nie geliebt zu haben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Even a lost love makes a life larger.",
+      "zh": "即使是失去的爱，也让人生更加丰富。",
+      "de": "Selbst eine verlorene Liebe macht ein Leben reicher."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "'Tis better to have loved and lost / Than never to have loved at all.",
+          "zh": "爱过而失去，／总胜过从未爱过。",
+          "de": "Besser, geliebt und verloren zu haben, / als niemals geliebt zu haben."
+        },
+        "source": {
+          "work": "In Memoriam A. H. H.",
+          "creator": "Alfred, Lord Tennyson",
+          "year": 1850,
+          "locator": "Canto 27"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What gives us the most joy also wounds us the most.",
+      "zh": "给我们最多快乐的东西，也伤我们最深。",
+      "de": "Was uns am meisten beglückt, verletzt uns auch am tiefsten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "Must it be so, that what makes a man happy becomes in turn the source of his misery?",
+          "zh": "难道非得如此吗——造就人幸福的东西，又成了他痛苦的源泉？",
+          "de": "Mußte denn das so sein, daß das, was des Menschen Glückseligkeit macht, wieder die Quelle seines Elendes würde?"
+        },
+        "source": {
+          "work": "Die Leiden des jungen Werthers",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1774,
+          "locator": "Am 18. August"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "love",
+    "loss"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

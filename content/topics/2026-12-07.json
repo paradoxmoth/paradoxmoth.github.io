@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "question": {
+    "en": "Does suffering make us stronger?",
+    "zh": "苦难会让我们更强大吗？",
+    "de": "Macht uns Leid stärker?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Hardship we survive turns into strength.",
+      "zh": "熬过的苦难，会变成力量。",
+      "de": "Was wir überstehen, wird zu Stärke."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "From life's school of war: what does not kill me makes me stronger.",
+          "zh": "来自生命的战争学校：凡是杀不死我的，都使我更强大。",
+          "de": "Aus der Kriegsschule des Lebens. – Was mich nicht umbringt, macht mich stärker."
+        },
+        "source": {
+          "work": "Götzen-Dämmerung",
+          "creator": "Friedrich Nietzsche",
+          "year": 1889,
+          "locator": "Sprüche und Pfeile, 8"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Suffering can just as easily make us cruel.",
+      "zh": "苦难同样可能让人变得残忍。",
+      "de": "Leid kann uns genauso gut grausam machen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "I was benevolent and good; misery made me a fiend.",
+          "zh": "我曾经仁慈善良，是苦难把我变成了恶魔。",
+          "de": "Ich war gütig und gut; das Elend hat mich zum Unhold gemacht."
+        },
+        "source": {
+          "work": "Frankenstein",
+          "creator": "Mary Shelley",
+          "year": 1818,
+          "locator": "Vol. II, Ch. 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "suffering",
+    "character"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

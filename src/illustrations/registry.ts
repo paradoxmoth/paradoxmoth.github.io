@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import type { Motif, Topic } from "../data/schema";
 import { Astrolabe } from "./Astrolabe";
+import { MOTIF_CATALOG, type MotifId } from "./catalog";
 import { IonicColumn } from "./IonicColumn";
 import { Nautilus } from "./Nautilus";
 import { Scales } from "./Scales";
@@ -11,13 +12,17 @@ export interface IllustrationProps {
 
 type Entry = { category: Motif["category"]; component: ComponentType<IllustrationProps> };
 
-/** motif.id → illustration. One illustration can serve many topics. */
-export const ILLUSTRATIONS: Record<string, Entry> = {
-  "ionic-column": { category: "architecture", component: IonicColumn },
-  scales: { category: "philosophy", component: Scales },
-  nautilus: { category: "biology", component: Nautilus },
-  astrolabe: { category: "geometry", component: Astrolabe },
+const COMPONENTS: Record<MotifId, ComponentType<IllustrationProps>> = {
+  "ionic-column": IonicColumn,
+  scales: Scales,
+  nautilus: Nautilus,
+  astrolabe: Astrolabe,
 };
+
+/** motif.id → illustration. One illustration can serve many topics. */
+export const ILLUSTRATIONS: Record<string, Entry> = Object.fromEntries(
+  (Object.keys(MOTIF_CATALOG) as MotifId[]).map((id) => [id, { category: MOTIF_CATALOG[id], component: COMPONENTS[id] }]),
+);
 
 const IDS = Object.keys(ILLUSTRATIONS);
 

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "question": {
+    "en": "Is our fate in our own hands?",
+    "zh": "我们的命运掌握在自己手中吗？",
+    "de": "Liegt unser Schicksal in unserer eigenen Hand?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We, not the stars, are answerable for where we stand.",
+      "zh": "决定我们处境的是自己，而不是星辰。",
+      "de": "Nicht die Sterne, sondern wir selbst sind verantwortlich dafür, wo wir stehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings.",
+          "zh": "亲爱的勃鲁托斯，错不在我们的星辰，／而在我们自己，是我们甘居人下。",
+          "de": "Der Fehler, lieber Brutus, liegt nicht in unseren Sternen, / sondern in uns selbst, dass wir Untergebene sind."
+        },
+        "source": {
+          "work": "Julius Caesar",
+          "creator": "William Shakespeare",
+          "year": 1599,
+          "locator": "Act I, Scene 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Much of life is settled by forces beyond our control.",
+      "zh": "人生很多事，是由我们控制不了的力量决定的。",
+      "de": "Vieles im Leben entscheiden Kräfte, die wir nicht beherrschen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Death and life have their determined appointment; riches and honours depend upon Heaven.",
+          "zh": "死生有命，富贵在天。",
+          "de": "Tod und Leben sind vom Schicksal bestimmt, Reichtum und Ehre liegen beim Himmel."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "子夏 Zixia",
+          "locator": "颜渊 12.5",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "fate",
+    "freedom"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

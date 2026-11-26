@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "question": {
+    "en": "Should we always tell the whole truth?",
+    "zh": "我们应该永远说出全部真相吗？",
+    "de": "Sollen wir immer die ganze Wahrheit sagen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Only the truth lets people choose freely.",
+      "zh": "只有真相，才能让人自由地选择。",
+      "de": "Nur die Wahrheit lässt Menschen frei entscheiden."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "And ye shall know the truth, and the truth shall make you free.",
+          "zh": "你们必晓得真理，真理必叫你们得以自由。",
+          "de": "und werdet die Wahrheit erkennen, und die Wahrheit wird euch frei machen."
+        },
+        "source": {
+          "work": "Gospel of John",
+          "creator": "Bible",
+          "locator": "8:32",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Some illusions are what keep people going.",
+      "zh": "有些幻觉，正是支撑人活下去的东西。",
+      "de": "Manche Illusionen sind es, die Menschen am Leben halten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Tar De livsløgnen fra et gennemsnitsmenneske, så tar De lykken fra ham med det samme.",
+        "text": {
+          "en": "Take the life-lie away from an average man, and you take away his happiness along with it.",
+          "zh": "夺走一个普通人赖以生活的谎言，你也就同时夺走了他的幸福。",
+          "de": "Nehmen Sie einem Durchschnittsmenschen die Lebenslüge, so nehmen Sie ihm zugleich das Glück."
+        },
+        "source": {
+          "work": "Vildanden (The Wild Duck)",
+          "creator": "Henrik Ibsen",
+          "year": 1884,
+          "locator": "Act V"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "truth",
+    "honesty"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21",
+  "question": {
+    "en": "Can bad luck turn out to be good luck?",
+    "zh": "坏运气最终会变成好运气吗？",
+    "de": "Kann sich Unglück als Glück erweisen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Fortune turns; today's loss can be tomorrow's gain.",
+      "zh": "运气会转，今天的损失可能是明天的收获。",
+      "de": "Das Glück wendet sich; der Verlust von heute kann der Gewinn von morgen sein."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "His horse ran off into the lands of the Hu. Everyone came to console him, but his father said: 'Who is to say this will not turn out to be a blessing?'",
+          "zh": "马无故亡而入胡。人皆吊之，其父曰：“此何遽不为福乎？”",
+          "de": "Sein Pferd lief ohne Grund zu den Hu davon. Alle kamen, um ihn zu trösten, doch sein Vater sprach: „Wer sagt, dass dies nicht ein Glück sein wird?“"
+        },
+        "source": {
+          "work": "淮南子 (Huainanzi)",
+          "creator": "刘安 Liu An",
+          "locator": "人间训"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Explaining misfortune away helps no one; better to get to work.",
+      "zh": "给不幸找理由于事无补，不如动手做事。",
+      "de": "Unglück schönzureden hilft niemandem; besser, man packt an."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Cela est bien dit, répondit Candide, mais il faut cultiver notre jardin.",
+        "text": {
+          "en": "'That is well said,' replied Candide, 'but we must cultivate our garden.'",
+          "zh": "“说得好，”老实人答道，“可是我们得耕种自己的园地。”",
+          "de": "„Das ist gut gesagt“, antwortete Candide, „aber wir müssen unseren Garten bestellen.“"
+        },
+        "source": {
+          "work": "Candide, ou l'Optimisme",
+          "creator": "Voltaire",
+          "year": 1759,
+          "locator": "Chapitre XXX"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "fortune",
+    "optimism"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

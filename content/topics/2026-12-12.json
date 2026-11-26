@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "question": {
+    "en": "Is beauty the same as truth?",
+    "zh": "美就是真吗？",
+    "de": "Ist Schönheit dasselbe wie Wahrheit?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What is truly beautiful is also true.",
+      "zh": "真正美的东西，也一定是真的。",
+      "de": "Was wahrhaft schön ist, ist auch wahr."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "'Beauty is truth, truth beauty,'—that is all / Ye know on earth, and all ye need to know.",
+          "zh": "“美即是真，真即是美”——这就是／你们在世上所知道、也需要知道的一切。",
+          "de": "„Schönheit ist Wahrheit, Wahrheit Schönheit“ – das ist alles, / was ihr auf Erden wisst und wissen müsst."
+        },
+        "source": {
+          "work": "Ode on a Grecian Urn",
+          "creator": "John Keats",
+          "year": 1819
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Art is most beautiful when it lies.",
+      "zh": "艺术说谎时最美。",
+      "de": "Die Kunst ist am schönsten, wenn sie lügt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Lying, the telling of beautiful untrue things, is the proper aim of Art.",
+          "zh": "说谎，也就是讲述美丽而不真实的事物，才是艺术真正的目的。",
+          "de": "Das Lügen, das Erzählen schöner unwahrer Dinge, ist das eigentliche Ziel der Kunst."
+        },
+        "source": {
+          "work": "The Decay of Lying",
+          "creator": "Oscar Wilde",
+          "year": 1891
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "beauty",
+    "art"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

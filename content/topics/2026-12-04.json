@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-04",
+  "question": {
+    "en": "Do we belong to others before we belong to ourselves?",
+    "zh": "我们首先属于他人，然后才属于自己吗？",
+    "de": "Gehören wir zuerst den anderen und erst dann uns selbst?"
+  },
+  "pro": {
+    "claim": {
+      "en": "No one is complete alone; we are parts of one whole.",
+      "zh": "没有人能独自完整，我们都是一个整体的一部分。",
+      "de": "Niemand ist allein vollständig; wir sind Teile eines Ganzen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "No man is an island, entire of itself; every man is a piece of the continent, a part of the main.",
+          "zh": "没有人是一座孤岛，可以自全；每个人都是大陆的一片，整体的一部分。",
+          "de": "Kein Mensch ist eine Insel, ganz für sich allein; jeder Mensch ist ein Stück des Kontinents, ein Teil des Festlands."
+        },
+        "source": {
+          "work": "Devotions upon Emergent Occasions",
+          "creator": "John Donne",
+          "year": 1624,
+          "locator": "Meditation XVII"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We must keep our own rhythm, even if it sets us apart.",
+      "zh": "我们要守住自己的节奏，哪怕因此与众不同。",
+      "de": "Wir müssen unserem eigenen Takt folgen, auch wenn er uns von anderen trennt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer. Let him step to the music which he hears, however measured or far away.",
+          "zh": "一个人如果跟不上同伴的步伐，也许是因为他听见了另一种鼓声。让他随着自己听到的音乐前进吧，不管节奏如何，或者有多遥远。",
+          "de": "Wenn einer nicht Schritt hält mit seinen Gefährten, dann vielleicht, weil er einen anderen Trommler hört. Lasst ihn zu der Musik gehen, die er hört, wie gemessen oder fern sie auch sei."
+        },
+        "source": {
+          "work": "Walden",
+          "creator": "Henry David Thoreau",
+          "year": 1854,
+          "locator": "Conclusion"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "community",
+    "individual"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

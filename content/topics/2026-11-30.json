@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "question": {
+    "en": "Could all of life be a dream?",
+    "zh": "人生会不会只是一场梦？",
+    "de": "Könnte das ganze Leben ein Traum sein?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Nothing inside a dream tells us we are dreaming.",
+      "zh": "在梦里，没有任何东西告诉我们这是梦。",
+      "de": "Nichts im Traum verrät uns, dass wir träumen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "I did not know whether it had formerly been Zhou dreaming that he was a butterfly, or it was now a butterfly dreaming that it was Zhou.",
+          "zh": "不知周之梦为胡蝶与，胡蝶之梦为周与？",
+          "de": "Ich weiß nicht, ob Zhou geträumt hat, er sei ein Schmetterling, oder ob ein Schmetterling träumt, er sei Zhou."
+        },
+        "source": {
+          "work": "庄子 (Zhuangzi)",
+          "creator": "庄周 Zhuangzi",
+          "locator": "齐物论"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Whoever doubts must exist; that much is certain.",
+      "zh": "能怀疑的人必然存在，至少这一点确定无疑。",
+      "de": "Wer zweifelt, muss existieren – so viel ist gewiss."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Je pense, donc je suis.",
+        "text": {
+          "en": "I think, therefore I am.",
+          "zh": "我思故我在。",
+          "de": "Ich denke, also bin ich."
+        },
+        "source": {
+          "work": "Discours de la méthode",
+          "creator": "René Descartes",
+          "year": 1637,
+          "locator": "Part IV"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "reality",
+    "knowledge"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}
