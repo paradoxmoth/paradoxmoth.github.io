@@ -35,6 +35,25 @@ export function localToday(now = new Date()): string {
   return `${y}-${m}-${d}`;
 }
 
+/** Topics already published (date ≤ today), newest first. Never leaks future topics. */
+export function pastTopics(today: string): Topic[] {
+  return allTopics.filter((t) => t.date <= today).reverse();
+}
+
+/** The topic for an exact date, but only if that date is not in the future. */
+export function publishedTopic(date: string, today: string): Topic | undefined {
+  if (date > today) return undefined;
+  return allTopics.find((t) => t.date === date);
+}
+
+/** Previous / next published topic around `date`, for paging through the archive. */
+export function neighbours(date: string, today: string): { prev?: Topic; next?: Topic } {
+  const published = allTopics.filter((t) => t.date <= today);
+  const i = published.findIndex((t) => t.date === date);
+  if (i === -1) return {};
+  return { prev: published[i - 1], next: published[i + 1] };
+}
+
 /**
  * Today's topic, or — if none is scheduled for today — the most recent past one.
  * Never returns a future topic.

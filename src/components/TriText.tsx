@@ -1,7 +1,7 @@
 import { LANGS, type Lang, type Tri } from "../data/schema";
 import { useLangs } from "../state/LangContext";
 
-type Variant = "display" | "claim" | "quote" | "lede";
+type Variant = "display" | "listing" | "claim" | "quote" | "lede";
 
 /** Size + family for the first (primary) language and for the ones below it. */
 const STYLES: Record<Variant, { family: string; first: string; rest: string }> = {
@@ -9,6 +9,11 @@ const STYLES: Record<Variant, { family: string; first: string; rest: string }> =
     family: "font-display",
     first: "text-display-sm md:text-display lg:text-display-lg font-semibold",
     rest: "text-lg md:text-display-sm font-medium",
+  },
+  listing: {
+    family: "font-display",
+    first: "text-lg md:text-display-sm font-semibold",
+    rest: "text-base font-medium",
   },
   claim: {
     family: "font-serif",
