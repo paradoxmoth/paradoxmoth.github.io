@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-26",
+  "question": {
+    "en": "Are good and bad only a matter of how we see them?",
+    "zh": "善与恶，只取决于我们怎么看吗？",
+    "de": "Sind Gut und Böse nur eine Frage der Sichtweise?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Our judgements, not the world, decide what is good or bad.",
+      "zh": "决定好坏的，是我们的判断，而不是世界本身。",
+      "de": "Nicht die Welt, sondern unser Urteil entscheidet, was gut oder böse ist."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "For there is nothing either good or bad, but thinking makes it so.",
+          "zh": "世上的事情本来没有善恶，都是各人的思想把它们分别出来的。",
+          "de": "Denn an sich ist nichts weder gut noch böse, das Denken macht es erst dazu."
+        },
+        "source": {
+          "work": "Hamlet",
+          "creator": "William Shakespeare",
+          "year": 1603,
+          "locator": "Act II, Scene 2",
+          "translation": { "zh": "朱生豪", "de": "Schlegel" }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Some things command our respect no matter how we feel about them.",
+      "zh": "有些东西，无论我们怎么想，都让人肃然起敬。",
+      "de": "Manches gebietet Achtung, ganz gleich, wie wir darüber denken."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "Two things fill the mind with ever new and increasing admiration and awe, the oftener and the more steadily we reflect on them: the starry heavens above and the moral law within.",
+          "zh": "有两样东西，越是经常而持久地对它们进行反复思考，它们就越是使心灵充满常新而日增的惊奇和敬畏：我头上的星空和我心中的道德律。",
+          "de": "Zwei Dinge erfüllen das Gemüt mit immer neuer und zunehmender Bewunderung und Ehrfurcht, je öfter und anhaltender sich das Nachdenken damit beschäftigt: der bestirnte Himmel über mir, und das moralische Gesetz in mir."
+        },
+        "source": {
+          "work": "Kritik der praktischen Vernunft",
+          "creator": "Immanuel Kant",
+          "year": 1788,
+          "locator": "Beschluss",
+          "translation": { "en": "T. K. Abbott", "zh": "邓晓芒" }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": ["ethics", "perception"],
+  "motif": { "category": "philosophy", "id": "scales" }
+}

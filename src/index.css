@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Design tokens — PLAN.md §10. Default Tailwind palette is cleared so no
+   cool greys, blues or pure white can sneak in. */
+@theme {
+  --color-*: initial;
+  --color-slate: #141413;
+  --color-slate-2: #3d3d3a;
+  --color-cloud-dark: #87867f;
+  --color-cloud: #b0aea5;
+  --color-stone: #cccbc8;
+  --color-oat: #e3dacc;
+  --color-manilla: #f5e3c7;
+  --color-ivory: #f0eee6;
+  --color-ivory-light: #faf9f5;
+  --color-clay: #d97757;
+  --color-clay-deep: #c6613f;
+
+  /* Classical faces only: Garamond for Latin script, Song-style serif for Chinese. */
+  --font-*: initial;
+  --font-display: "Cormorant Garamond", "EB Garamond", "Noto Serif SC", Georgia, serif;
+  --font-serif: "EB Garamond", "Noto Serif SC", Georgia, serif;
+  --font-zh: "Noto Serif SC", "Songti SC", "EB Garamond", serif;
+
+  /* Type scale: 12 / 16 / 20 / 24 / 36 (mobile display) / 61 / 68 */
+  --text-*: initial;
+  --text-xs: 12px;
+  --text-xs--letter-spacing: 0.01em;
+  --text-xs--line-height: 1.5;
+  --text-sm: 16px;
+  --text-sm--line-height: 1.5;
+  --text-base: 20px;
+  --text-base--line-height: 1.6;
+  --text-lg: 24px;
+  --text-lg--line-height: 1.45;
+  --text-display-sm: 36px;
+  --text-display-sm--line-height: 1.1;
+  --text-display: 61px;
+  --text-display--line-height: 1.05;
+  --text-display-lg: 68px;
+  --text-display-lg--line-height: 1.02;
+
+  --radius-card: 24px;
+  --radius-btn: 8px;
+  --radius-outline: 12px;
+
+  --container-page: 1280px;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-slate);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background-color: var(--color-ivory);
+    font-family: var(--font-serif);
+    font-size: var(--text-base);
+    line-height: 1.6;
+    /* Old-style figures and ligatures, as in a printed book. */
+    font-variant-numeric: oldstyle-nums;
+    font-feature-settings: "kern", "liga";
+  }
+  /* Print-style links: always underlined. */
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+  }
+  :lang(zh) {
+    font-family: var(--font-zh);
+    line-height: 1.8;
+  }
+}
+
+/* Letter-spaced small capitals for labels, tags and kickers. */
+@utility label-caps {
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  font-weight: 500;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+}

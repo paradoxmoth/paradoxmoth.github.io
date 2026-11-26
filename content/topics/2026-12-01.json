@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "question": {
+    "en": "Does more knowledge make us happier?",
+    "zh": "知识越多，人就越幸福吗？",
+    "de": "Macht mehr Wissen uns glücklicher?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Knowledge gives us power over our own lives.",
+      "zh": "知识让我们掌控自己的人生。",
+      "de": "Wissen gibt uns Macht über unser eigenes Leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Ipsa scientia potestas est.",
+        "text": { "en": "Knowledge itself is power.", "zh": "知识本身就是力量。", "de": "Wissen selbst ist Macht." },
+        "source": { "work": "Meditationes Sacrae", "creator": "Francis Bacon", "year": 1597 },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The more we know, the more we see what is wrong.",
+      "zh": "知道得越多，看到的痛苦也越多。",
+      "de": "Je mehr wir wissen, desto mehr Leid sehen wir."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.",
+          "zh": "因为多有智慧，就多有愁烦；加增知识的，就加增忧伤。",
+          "de": "Denn wo viel Weisheit ist, da ist viel Grämens; und wer viel lernt, der muß viel leiden."
+        },
+        "source": {
+          "work": "Ecclesiastes", "creator": "Bible", "locator": "1:18",
+          "translation": { "en": "KJV", "zh": "和合本", "de": "Luther 1912" }
+        },
+        "publicDomain": true
+      }
+    ]
+  }
+}

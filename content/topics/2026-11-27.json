@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-27",
+  "question": {
+    "en": "Should we make our own path, or follow the one already there?",
+    "zh": "我们应该自己开路，还是走前人的路？",
+    "de": "Sollen wir unseren eigenen Weg gehen oder dem folgen, der schon da ist?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Every road began with someone who walked where there was none.",
+      "zh": "每一条路，都始于有人走了没有路的地方。",
+      "de": "Jeder Weg begann mit jemandem, der ging, wo keiner war."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "For actually the earth had no roads to begin with, but when many men pass one way, a road is made.",
+          "zh": "其实地上本没有路，走的人多了，也便成了路。",
+          "de": "Eigentlich gab es auf der Erde ursprünglich keine Wege; erst wenn viele Menschen denselben Weg gehen, wird ein Weg daraus."
+        },
+        "source": {
+          "work": "故乡 (My Old Home)",
+          "creator": "鲁迅 Lu Xun",
+          "year": 1921,
+          "translation": { "en": "Yang Xianyi & Gladys Yang" }
+        },
+        "publicDomain": true
+      },
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Two roads diverged in a wood, and I— / I took the one less traveled by, / And that has made all the difference.",
+          "zh": "林子里有两条路，而我——／我选了行人稀少的那一条，／从此一切都不同了。",
+          "de": "Zwei Wege teilten sich im Wald, und ich – / ich nahm den, der weniger begangen war, / und das hat alles verändert."
+        },
+        "source": {
+          "work": "The Road Not Taken",
+          "creator": "Robert Frost",
+          "year": 1916
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Striking out alone mostly means going astray.",
+      "zh": "独自另辟蹊径，多半只是迷路。",
+      "de": "Wer allein aufbricht, geht meistens in die Irre."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "Man errs, as long as he doth strive.",
+          "zh": "人在奋斗时，难免会迷误。",
+          "de": "Es irrt der Mensch, solang er strebt."
+        },
+        "source": {
+          "work": "Faust. Der Tragödie erster Teil",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1808,
+          "locator": "Prolog im Himmel, V. 317",
+          "translation": { "en": "Bayard Taylor" }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": ["choice", "tradition"],
+  "motif": { "category": "philosophy", "id": "labyrinth" }
+}
