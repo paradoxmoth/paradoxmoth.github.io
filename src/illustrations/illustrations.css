@@ -105,6 +105,78 @@
   rotate: -10deg;
 }
 
+/* ── Traced lines (labyrinth thread, golden spiral): hidden until hover, then inked in. ── */
+.illo .trace {
+  stroke-dasharray: 1 1.1;
+  stroke-dashoffset: 1.05;
+  transition: stroke-dashoffset 2600ms var(--ease-soft);
+}
+.illo[data-active="true"] .trace {
+  stroke-dashoffset: 0;
+}
+
+/* ── Arch: the keystone lifts a little. ── */
+.illo .arch-keystone {
+  transition: translate 900ms var(--ease-soft);
+}
+.illo[data-active="true"] .arch-keystone {
+  translate: 0 -3px;
+}
+
+/* ── Dome: the beam from the oculus swings like the sun moving. ── */
+.dome-beam {
+  transform-origin: 120px 64px;
+}
+.illo .dome-beam {
+  transition-duration: 1800ms;
+}
+.illo[data-active="true"] .dome-beam {
+  rotate: -9deg;
+}
+
+/* ── Hourglass: turns over. ── */
+.hourglass {
+  transform-origin: 120px 124px;
+}
+.illo .hourglass {
+  transition-duration: 1500ms;
+}
+.illo[data-active="true"] .hourglass {
+  rotate: 180deg;
+}
+
+/* ── Luna moth: two slow wingbeats. ── */
+.luna-wing-l,
+.luna-wing-r {
+  transform-box: view-box;
+  transform-origin: 120px 110px;
+}
+.illo[data-active="true"] .luna-wing-l,
+.illo[data-active="true"] .luna-wing-r {
+  animation: luna-flap 1400ms ease-in-out;
+}
+@keyframes luna-flap {
+  25% { scale: 0.62 1; }
+  50% { scale: 1 1; }
+  72% { scale: 0.78 1; }
+  100% { scale: 1 1; }
+}
+
+/* ── Fern: sways from its base. ── */
+.fern-frond {
+  transform-origin: 120px 228px;
+}
+.illo[data-active="true"] .fern-frond {
+  animation: fern-sway 3000ms ease-in-out;
+}
+@keyframes fern-sway {
+  0% { rotate: 0deg; }
+  25% { rotate: 3deg; }
+  55% { rotate: -2deg; }
+  80% { rotate: 0.8deg; }
+  100% { rotate: 0deg; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .illo .draw {
     stroke-dasharray: none;
@@ -115,5 +187,7 @@
     animation: none !important;
     transition: none !important;
     rotate: none !important;
+    translate: none !important;
+    scale: none !important;
   }
 }

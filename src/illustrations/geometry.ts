@@ -29,6 +29,21 @@ export function logPoint(cx: number, cy: number, a: number, b: number, theta: nu
   return [cx + r * Math.cos(theta + rot), cy + r * Math.sin(theta + rot)];
 }
 
+/** Points on a circular arc from a0 to a1 (degrees, screen coordinates: 0 = right, 90 = down). */
+export function arcPoints(cx: number, cy: number, r: number, a0: number, a1: number): Pt[] {
+  const steps = Math.max(2, Math.ceil(Math.abs(a1 - a0) / 3));
+  return Array.from({ length: steps + 1 }, (_, i) => {
+    const a = ((a0 + ((a1 - a0) * i) / steps) * Math.PI) / 180;
+    return [cx + r * Math.cos(a), cy + r * Math.sin(a)] as Pt;
+  });
+}
+
+/** Point at radius r and angle a (degrees). */
+export function polar(cx: number, cy: number, r: number, a: number): Pt {
+  const rad = (a * Math.PI) / 180;
+  return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
+}
+
 /** Radial tick marks around a circle. */
 export function ticks(cx: number, cy: number, rIn: number, rOut: number, count: number, longEvery = 0, rLong = rIn): string {
   const parts: string[] = [];

@@ -80,7 +80,7 @@ export function MotifFigure({ topic, lean = null, className = "" }: Props) {
       onPointerLeave={onPointer(false)}
       onClick={onClick}
     >
-      <Illustration className="h-full w-full" />
+      <Illustration className="h-full w-full" active={hovered || tapped} />
     </div>
   );
 }

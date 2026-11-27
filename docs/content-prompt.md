@@ -54,11 +54,20 @@
 7. 电影台词：每题最多一条，只取一句，英文不超过 20 个词，publicDomain 必须是 false。
 8. 不用歌词。不用网上流传但出处可疑的「名言」（比如很多被安在爱因斯坦、马克·吐温名下的话）。
 9. 同一作者在 20 题里最多出现 2 次。
-10. motif 只能从下面四个里选，按题意挑最贴切的：
-    - { "category": "architecture", "id": "ionic-column" } —— 国家、传统、制度、学问
-    - { "category": "philosophy",   "id": "scales" }       —— 公正、取舍、权衡
-    - { "category": "biology",      "id": "nautilus" }     —— 成长、自然、人性、美
-    - { "category": "geometry",     "id": "astrolabe" }    —— 时间、命运、方向、科学
+10. motif 只能从下面十二个里选，按题意挑最贴切的；20 题里尽量每个都用到：
+    - architecture / "ionic-column" —— 学问、制度、权力
+    - architecture / "arch"         —— 传统、传承、承重与支撑
+    - architecture / "dome"         —— 理想、天、自由、宏大的抱负
+    - philosophy   / "scales"       —— 公正、取舍、权衡
+    - philosophy   / "hourglass"    —— 时间、当下、等待、死亡
+    - philosophy   / "labyrinth"    —— 选择、道路、迷失与寻找
+    - biology      / "nautilus"     —— 成长、积累、人性
+    - biology      / "luna-moth"    —— 梦、变化、短暂、美
+    - biology      / "fern"         —— 生命、自然、经验、生长
+    - geometry     / "astrolabe"    —— 命运、方向、星辰、导航
+    - geometry     / "golden-spiral" —— 美、比例、秩序
+    - geometry     / "icosahedron"  —— 科学、理性、可能性
+    写法：{ "category": "biology", "id": "luna-moth" }
 11. 中文行文自然，不要翻译腔；德文用现代正字法（引文原文保持原样）。
 ````
 
