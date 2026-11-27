@@ -1,73 +1,342 @@
 # 内容核对清单
 
-M4 的 30 题里，每条引文需要人工确认的地方。核对完就勾掉；改了内容记得再跑 `npm run validate`。
+每条引文要确认两件事：**出处对不对**（原文逐字、作者、章节），以及**译文靠不靠谱**。
 
-- **自译**：这个语言没有找到确定的经典译本，是站内自己翻的。可以换成经典译文（并在 `translation` 里写上译者），或者确认自译没问题。
-- **核对译本**：`translation` 里写了译者，需要确认这句译文确实出自该译本、逐字一致。
-- 所有原文（作品、作者、年份、章节）也请顺手核对一遍。
+- **第一部分**是对原文和署名译本的核对。2026-11-27 Claude 用 Gutenberg、维基文库、getbible.net、The Latin Library 做了第一轮自动比对：✓ 表示已逐字对上，☐ 是还需要你确认的，✎ 是这一轮做过的改动或要注意的地方。
+- **第二部分**是站内自译的文字：没有经典译本、我们自己翻的。只能由人来读一遍判断。
 
-共 63 条。
+核对完就勾掉；改了内容记得跑 `npm run validate`。查资料的地方见 README 的 “Adding topics” 一节，或者：ctext.org（中文典籍 + Legge 英译对照）、zeno.org（德文）、Gutenberg、维基文库、Perseus。
 
-- [ ] **2026-11-26** pro — William Shakespeare, *Hamlet* (Act II, Scene 2) — 核对译本：中 朱生豪 · DE Schlegel
-- [ ] **2026-11-26** con — Immanuel Kant, *Kritik der praktischen Vernunft* (Beschluss) — 核对译本：EN T. K. Abbott · 中 邓晓芒
-- [ ] **2026-11-27** pro — 鲁迅 Lu Xun, *故乡 (My Old Home)* — 自译：DE；核对译本：EN Yang Xianyi & Gladys Yang
-- [ ] **2026-11-27** pro — Robert Frost, *The Road Not Taken* — 自译：中 · DE
-- [ ] **2026-11-27** con — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Prolog im Himmel, V. 317) — 自译：中；核对译本：EN Bayard Taylor
-- [ ] **2026-11-28** pro — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVII) — 自译：中 · DE；核对译本：EN W. K. Marriott
-- [ ] **2026-11-28** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第十七章) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-11-29** pro — Alexander Pope, *An Essay on Criticism* (l. 525) — 自译：中 · DE
-- [ ] **2026-11-29** con — 孔子 Confucius, *论语 (Analects)* (宪问 14.34) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-11-30** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (齐物论) — 自译：EN · DE
-- [ ] **2026-11-30** con — René Descartes, *Discours de la méthode* (Part IV) — 自译：EN · 中 · DE
-- [ ] **2026-12-01** pro — Francis Bacon, *Meditationes Sacrae* — 自译：EN · 中 · DE
-- [ ] **2026-12-01** con — Bible, *Ecclesiastes* (1:18) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
-- [ ] **2026-12-02** pro — Horace, *Odes* (I.11) — 自译：EN · 中 · DE
-- [ ] **2026-12-02** pro — Peter Weir, *Dead Poets Society* — 自译：中 · DE；电影台词，确认英文原句
-- [ ] **2026-12-02** con — Aesop, *The Ants and the Grasshopper (Aesop's Fables)* — 自译：中 · DE；核对译本：EN George Fyler Townsend
-- [ ] **2026-12-03** pro — Edmund Burke, *Reflections on the Revolution in France* — 自译：中 · DE
-- [ ] **2026-12-03** con — 鲁迅 Lu Xun, *狂人日记 (A Madman's Diary)* — 自译：EN · DE
-- [ ] **2026-12-04** pro — John Donne, *Devotions upon Emergent Occasions* (Meditation XVII) — 自译：中 · DE
-- [ ] **2026-12-04** con — Henry David Thoreau, *Walden* (Conclusion) — 自译：中 · DE
-- [ ] **2026-12-05** pro — Alfred, Lord Tennyson, *In Memoriam A. H. H.* (Canto 27) — 自译：中 · DE
-- [ ] **2026-12-05** con — Johann Wolfgang von Goethe, *Die Leiden des jungen Werthers* (Am 18. August) — 自译：EN · 中
-- [ ] **2026-12-06** pro — Bible, *Gospel of John* (8:32) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
-- [ ] **2026-12-06** con — Henrik Ibsen, *Vildanden (The Wild Duck)* (Act V) — 自译：EN · 中 · DE
-- [ ] **2026-12-07** pro — Friedrich Nietzsche, *Götzen-Dämmerung* (Sprüche und Pfeile, 8) — 自译：EN · 中
-- [ ] **2026-12-07** con — Mary Shelley, *Frankenstein* (Vol. II, Ch. 2) — 自译：中 · DE
-- [ ] **2026-12-08** pro — William Shakespeare, *Julius Caesar* (Act I, Scene 2) — 自译：中 · DE
-- [ ] **2026-12-08** con — 子夏 Zixia, *论语 (Analects)* (颜渊 12.5) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-09** pro — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Studierzimmer, V. 2038–2039) — 自译：中；核对译本：EN Bayard Taylor
-- [ ] **2026-12-09** con — Franz Kafka, *Brief an Oskar Pollak* (27. Januar 1904) — 自译：EN · 中
-- [ ] **2026-12-10** pro — Terence, *Heauton Timorumenos* (l. 77) — 自译：EN · 中 · DE
-- [ ] **2026-12-10** con — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (秋水) — 自译：EN · DE
-- [ ] **2026-12-11** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (人间世) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-11** con — Charles Dickens, *Hard Times* (Book I, Ch. 1) — 自译：中 · DE
-- [ ] **2026-12-12** pro — John Keats, *Ode on a Grecian Urn* — 自译：中 · DE
-- [ ] **2026-12-12** con — Oscar Wilde, *The Decay of Lying* — 自译：中 · DE
-- [ ] **2026-12-13** pro — Bible, *Epistle to the Romans* (12:21) — 核对译本：EN KJV · 中 和合本 · DE Luther 1912
-- [ ] **2026-12-13** con — Friedrich Nietzsche, *Jenseits von Gut und Böse* (Aphorismus 146) — 自译：EN · 中
-- [ ] **2026-12-13** con — Christopher Nolan, *The Dark Knight* — 自译：中 · DE；电影台词，确认英文原句
-- [ ] **2026-12-14** pro — Francis Bacon, *New Atlantis* — 自译：中 · DE
-- [ ] **2026-12-14** con — Steven Spielberg, *Jurassic Park* — 自译：中 · DE；电影台词，确认英文原句
-- [ ] **2026-12-15** pro — Blaise Pascal, *Pensées* (Brunschvicg 277) — 自译：EN · 中 · DE
-- [ ] **2026-12-15** con — Immanuel Kant, *Beantwortung der Frage: Was ist Aufklärung?* — 自译：EN · 中
-- [ ] **2026-12-16** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第六十四章) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-16** con — Seneca, *Epistulae morales ad Lucilium* (Letter 71.3) — 自译：EN · 中 · DE
-- [ ] **2026-12-17** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第三十三章) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-17** con — Alfred, Lord Tennyson, *Ulysses* — 自译：中 · DE
-- [ ] **2026-12-18** pro — 孔子 Confucius, *论语 (Analects)* (子路 13.3) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-18** con — William Shakespeare, *Romeo and Juliet* (Act II, Scene 2) — 核对译本：中 朱生豪 · DE Schlegel
-- [ ] **2026-12-19** pro — William Shakespeare, *As You Like It* (Act II, Scene 7) — 核对译本：中 朱生豪 · DE Schlegel
-- [ ] **2026-12-19** con — Jean-Jacques Rousseau, *Les Confessions* (Livre I) — 自译：EN · 中 · DE
-- [ ] **2026-12-20** pro — 孙武 Sun Tzu, *孙子兵法 (The Art of War)* (计篇) — 自译：DE；核对译本：EN Lionel Giles
-- [ ] **2026-12-20** con — Robert Burns, *To a Mouse* — 自译：中 · DE
-- [ ] **2026-12-21** pro — 刘安 Liu An, *淮南子 (Huainanzi)* (人间训) — 自译：EN · DE
-- [ ] **2026-12-21** con — Voltaire, *Candide, ou l'Optimisme* (Chapitre XXX) — 自译：EN · 中 · DE
-- [ ] **2026-12-22** pro — Oscar Wilde, *The Picture of Dorian Gray* (Chapter 2) — 自译：中 · DE
-- [ ] **2026-12-22** con — 孔子 Confucius, *论语 (Analects)* (颜渊 12.1) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-23** pro — John Milton, *Paradise Lost* (Book I, l. 263) — 自译：中 · DE
-- [ ] **2026-12-23** con — Fyodor Dostoevsky, *The Brothers Karamazov* (Book V, Ch. 5 (The Grand Inquisitor)) — 自译：中 · DE；核对译本：EN Constance Garnett
-- [ ] **2026-12-24** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第八十一章) — 自译：DE；核对译本：EN James Legge
-- [ ] **2026-12-24** con — William Shakespeare, *Hamlet* (Act I, Scene 3) — 自译：中 · DE
-- [ ] **2026-12-25** pro — Frank Darabont, *The Shawshank Redemption* — 自译：中 · DE；电影台词，确认英文原句
-- [ ] **2026-12-25** con — Friedrich Nietzsche, *Menschliches, Allzumenschliches I* (Aphorismus 71) — 自译：EN · 中
+## 一、出处与署名译本（82 条已核对，22 条还有待确认的地方）
+
+- [x] **2026-11-26** pro — William Shakespeare, *Hamlet* (Act II, Scene 2)
+  - ✓ 原文 (Gutenberg)；中 朱生豪 (中文维基文库《漢姆萊脫》)；DE Schlegel (Wikisource)
+- [ ] **2026-11-26** con — Immanuel Kant, *Kritik der praktischen Vernunft* (Beschluss)
+  - ✓ EN Abbott (Gutenberg)
+  - ☐ 德文原文（KpV「Beschluss」全句）
+  - ☐ 中 邓晓芒译本
+- [ ] **2026-11-27** pro — 鲁迅 Lu Xun, *故乡 (My Old Home)*
+  - ✓ 原文 (中文维基文库)
+  - ☐ EN Yang Xianyi & Gladys Yang 译本
+- [x] **2026-11-27** pro — Robert Frost, *The Road Not Taken*
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-11-27** con — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Prolog im Himmel, V. 317)
+  - ✓ 德文原文 (Gutenberg)；EN Bayard Taylor (Gutenberg)
+  - ✎ 已改：英文换成 Taylor 的真实译文（原先那句不是 Taylor 译的）；德文改为 Goethe 原文的「so lang」
+- [x] **2026-11-28** pro — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVII)
+  - ✓ EN Marriott (Gutenberg)；意大利原文 (Wikisource)
+  - ✎ 已改：意大利原文换成维基文库所用版本（l'esser temuto… dell'un de' duoi）
+- [x] **2026-11-28** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第十七章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+  - ✎ 注意：王弼本作「太上，下知有之」；我们用「不知有之」这一异文，因为 Legge 的英译依据的是它
+- [x] **2026-11-29** pro — Alexander Pope, *An Essay on Criticism* (l. 525)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-11-29** con — 孔子 Confucius, *论语 (Analects)* (宪问 14.34)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-11-30** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (齐物论)
+  - ✓ 原文 (中文维基文库)
+- [x] **2026-11-30** con — René Descartes, *Discours de la méthode* (Part IV)
+  - ✓ 法文原文（Wikisource，见于后世引用）
+- [ ] **2026-12-01** pro — Francis Bacon, *Meditationes Sacrae*
+  - ☐ 拉丁原文 Ipsa scientia potestas est（Meditationes Sacrae）
+- [x] **2026-12-01** con — Bible, *Ecclesiastes* (1:18)
+  - ✓ KJV · 和合本 · Luther 1912 (getbible.net / ebible.org)
+- [x] **2026-12-02** pro — Horace, *Odes* (I.11)
+  - ✓ 拉丁原文 (The Latin Library)
+- [ ] **2026-12-02** pro — Peter Weir, *Dead Poets Society*
+  - ☐ 电影台词：确认英文原句
+- [x] **2026-12-02** con — Aesop, *The Ants and the Grasshopper (Aesop's Fables)*
+  - ✓ EN Townsend (Gutenberg)
+  - ✎ 已改：Townsend 版这则寓言没有「prepare for the days of necessity」这句寓意，换成了 Townsend 原文的结尾
+- [x] **2026-12-03** pro — Edmund Burke, *Reflections on the Revolution in France*
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-03** con — 鲁迅 Lu Xun, *狂人日记 (A Madman's Diary)*
+  - ✓ 原文 (中文维基文库)
+- [x] **2026-12-04** pro — John Donne, *Devotions upon Emergent Occasions* (Meditation XVII)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-04** con — Henry David Thoreau, *Walden* (Conclusion)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-05** pro — Alfred, Lord Tennyson, *In Memoriam A. H. H.* (Canto 27)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-05** con — Johann Wolfgang von Goethe, *Die Leiden des jungen Werthers* (Am 18. August)
+  - ✓ 德文原文 (Gutenberg)
+- [x] **2026-12-06** pro — Bible, *Gospel of John* (8:32)
+  - ✓ KJV · 和合本 · Luther 1912 (getbible.net / ebible.org)
+- [ ] **2026-12-06** con — Henrik Ibsen, *Vildanden (The Wild Duck)* (Act V)
+  - ☐ 挪威文原文（Vildanden 第五幕）
+- [ ] **2026-12-07** pro — Friedrich Nietzsche, *Götzen-Dämmerung* (Sprüche und Pfeile, 8)
+  - ☐ 德文原文（Nietzsche Source 无法自动读取）
+- [x] **2026-12-07** con — Mary Shelley, *Frankenstein* (Vol. II, Ch. 2)
+  - ✓ 原文 (Gutenberg, 1818 版)
+- [x] **2026-12-08** pro — William Shakespeare, *Julius Caesar* (Act I, Scene 2)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-08** con — 子夏 Zixia, *论语 (Analects)* (颜渊 12.5)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-09** pro — Johann Wolfgang von Goethe, *Faust. Der Tragödie erster Teil* (Studierzimmer, V. 2038–2039)
+  - ✓ 德文原文 (Gutenberg)；EN Bayard Taylor (Gutenberg)
+- [ ] **2026-12-09** con — Franz Kafka, *Brief an Oskar Pollak* (27. Januar 1904)
+  - ☐ 德文原文（Kafka 致 Oskar Pollak 的信）
+- [x] **2026-12-10** pro — Terence, *Heauton Timorumenos* (l. 77)
+  - ✓ 拉丁原文 (The Latin Library)
+  - ✎ 已改：Terence 原文是「nil」，不是常见的「nihil」
+- [x] **2026-12-10** con — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (秋水)
+  - ✓ 原文 (中文维基文库)
+- [ ] **2026-12-11** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (人间世)
+  - ✓ 原文 (中文维基文库)
+  - ☐ EN Legge 译本（Gutenberg 上的《庄子》是 Giles 译本，未找到 Legge）
+- [x] **2026-12-11** con — Charles Dickens, *Hard Times* (Book I, Ch. 1)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-12** pro — John Keats, *Ode on a Grecian Urn*
+  - ✓ 原文 (Wikisource)
+- [x] **2026-12-12** con — Oscar Wilde, *The Decay of Lying*
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-13** pro — Bible, *Epistle to the Romans* (12:21)
+  - ✓ KJV · 和合本 · Luther 1912 (getbible.net / ebible.org)
+- [ ] **2026-12-13** con — Friedrich Nietzsche, *Jenseits von Gut und Böse* (Aphorismus 146)
+  - ☐ 德文原文（Nietzsche Source 无法自动读取）
+- [ ] **2026-12-13** con — Christopher Nolan, *The Dark Knight*
+  - ☐ 电影台词：确认英文原句
+- [x] **2026-12-14** pro — Francis Bacon, *New Atlantis*
+  - ✓ 原文 (Gutenberg)
+- [ ] **2026-12-14** con — Steven Spielberg, *Jurassic Park*
+  - ☐ 电影台词：确认英文原句
+- [x] **2026-12-15** pro — Blaise Pascal, *Pensées* (Brunschvicg 277)
+  - ✓ 法文原文 (Wikisource)
+- [x] **2026-12-15** con — Immanuel Kant, *Beantwortung der Frage: Was ist Aufklärung?*
+  - ✓ 德文原文 (Wikisource)
+  - ✎ 已改：德文按 1784 年原文拼写「Habe Muth dich…」
+- [x] **2026-12-16** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第六十四章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+  - ✎ 已改：Legge 原文是「commenced」，不是「commences」
+- [x] **2026-12-16** con — Seneca, *Epistulae morales ad Lucilium* (Letter 71.3)
+  - ✓ 拉丁原文 (The Latin Library)
+- [x] **2026-12-17** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第三十三章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-17** con — Alfred, Lord Tennyson, *Ulysses*
+  - ✓ 原文 (Wikisource)
+- [x] **2026-12-18** pro — 孔子 Confucius, *论语 (Analects)* (子路 13.3)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [ ] **2026-12-18** con — William Shakespeare, *Romeo and Juliet* (Act II, Scene 2)
+  - ✓ 原文 (Gutenberg)；DE Schlegel (Wikisource)
+  - ☐ 中 朱生豪译本（维基文库未收）
+- [ ] **2026-12-19** pro — William Shakespeare, *As You Like It* (Act II, Scene 7)
+  - ✓ 原文 (Gutenberg)
+  - ☐ 中 朱生豪译本
+  - ☐ DE Schlegel 译本（维基文库未收）
+- [x] **2026-12-19** con — Jean-Jacques Rousseau, *Les Confessions* (Livre I)
+  - ✓ 法文原文（Wikisource，见于后世引用）
+- [ ] **2026-12-20** pro — 孙武 Sun Tzu, *孙子兵法 (The Art of War)* (计篇)
+  - ✓ EN Giles (Gutenberg)
+  - ☐ 中文原文（维基文库页面名不对，未取到）
+- [x] **2026-12-20** con — Robert Burns, *To a Mouse*
+  - ✓ 原文 (Wikisource)
+- [x] **2026-12-21** pro — 刘安 Liu An, *淮南子 (Huainanzi)* (人间训)
+  - ✓ 原文 (中文维基文库)
+- [x] **2026-12-21** con — Voltaire, *Candide, ou l'Optimisme* (Chapitre XXX)
+  - ✓ 法文原文（Wikisource，见于后世引用）
+- [x] **2026-12-22** pro — Oscar Wilde, *The Picture of Dorian Gray* (Chapter 2)
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-22** con — 孔子 Confucius, *论语 (Analects)* (颜渊 12.1)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-23** pro — John Milton, *Paradise Lost* (Book I, l. 263)
+  - ✓ 原文 (Gutenberg；Gutenberg 版拼作 Heaven，我们保留 1667 年原拼法 Heav'n)
+- [x] **2026-12-23** con — Fyodor Dostoevsky, *The Brothers Karamazov* (Book V, Ch. 5 (The Grand Inquisitor))
+  - ✓ EN Garnett (Gutenberg)
+- [x] **2026-12-24** pro — 老子 Laozi, *道德经 (Tao Te Ching)* (第八十一章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-24** con — William Shakespeare, *Hamlet* (Act I, Scene 3)
+  - ✓ 原文 (Gutenberg)
+- [ ] **2026-12-25** pro — Frank Darabont, *The Shawshank Redemption*
+  - ☐ 电影台词：确认英文原句
+- [ ] **2026-12-25** con — Friedrich Nietzsche, *Menschliches, Allzumenschliches I* (Aphorismus 71)
+  - ☐ 德文原文（Nietzsche Source 无法自动读取）
+- [x] **2026-12-26** pro — 孔子 Confucius, *论语 (Analects)* (公冶长 5.10)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-26** con — Ben Jonson, *Timber: or, Discoveries*
+  - ✓ 原文 (Gutenberg)
+- [x] **2026-12-27** pro — Blaise Pascal, *Pensées* (Brunschvicg 139)
+  - ✓ 法文原文 (Wikisource)
+- [ ] **2026-12-27** con — Aristotle, *Politics* (I.2, 1253a)
+  - ✓ EN Jowett (Wikisource)
+  - ☐ 希腊文原文
+- [x] **2026-12-28** pro — William Shakespeare, *Hamlet* (Act III, Scene 1)
+  - ✓ 原文 (Gutenberg)
+- [ ] **2026-12-28** con — Epicurus, *Κύριαι Δόξαι (Principal Doctrines)* (II)
+  - ☐ 英文是自译：请对照 Principal Doctrines II 的希腊原文或可靠译本
+- [x] **2026-12-29** pro — Bible, *First Epistle to Timothy* (6:10)
+  - ✓ KJV · 和合本 · Luther 1912 (getbible.net / ebible.org)
+- [ ] **2026-12-29** con — Samuel Johnson, *The Life of Samuel Johnson (James Boswell)* (27 March 1775)
+  - ☐ 原文（Gutenberg 上只有节本 Boswell，查不到这句；需要完整版 Life of Johnson）
+- [x] **2026-12-30** pro — 孔子 Confucius, *论语 (Analects)* (阳货 17.2)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2026-12-30** con — Horace, *Epistles* (I.10.24)
+  - ✓ 拉丁原文 (The Latin Library)
+- [x] **2026-12-31** pro — Alfred, Lord Tennyson, *Ulysses*
+  - ✓ 原文 (Wikisource)
+- [ ] **2026-12-31** pro — Victor Fleming, *Gone with the Wind*
+  - ☐ 电影台词：确认英文原句
+- [x] **2026-12-31** con — F. Scott Fitzgerald, *The Great Gatsby* (Chapter IX)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-01** pro — Walt Whitman, *Song of Myself (Leaves of Grass)* (Section 1)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-01** con — 佚名 Anonymous, *尚书 (Book of Documents)* (大禹谟)
+  - ✓ 原文 (中文维基文库)
+  - ✎ 英文和 Legge《Shoo King》很接近，若确认是 Legge 可补上译者
+- [x] **2027-01-02** pro — Lord Byron, *Don Juan* (Canto IV, stanza 4)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-02** con — Bible, *Ecclesiastes* (7:3)
+  - ✓ KJV · 和合本 · Luther 1912 (getbible.net / ebible.org)
+  - ✎ 已改：和合本「喜笑」后是分号
+- [ ] **2027-01-03** pro — Heraclitus, *Fragments* (DK B53)
+  - ✓ EN Burnet (Gutenberg)
+  - ☐ 希腊文原文
+- [x] **2027-01-03** con — 墨子 Mozi, *墨子 (Mozi)* (兼爱上)
+  - ✓ 原文 (中文维基文库)
+- [x] **2027-01-04** pro — Plato, *Crito* (50b)
+  - ✓ EN Jowett (Gutenberg)
+- [x] **2027-01-04** con — Henry David Thoreau, *Resistance to Civil Government (Civil Disobedience)*
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-05** pro — John Milton, *Areopagitica*
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-05** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第五十六章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+  - ✎ 德文很可能就是 Richard Wilhelm 的译文，核实后可补上译者
+- [x] **2027-01-06** pro — William Wordsworth, *Lines Composed a Few Miles above Tintern Abbey*
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-06** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第五章)
+  - ✓ 原文 (中文维基文库)；EN Legge (Gutenberg)
+- [x] **2027-01-07** pro — Charles Kingsley, *A Farewell*
+  - ✓ 原文 (Wikisource)
+  - ✎ 已改：出版年份 1858（Andromeda, and Other Poems）
+- [x] **2027-01-07** con — Oscar Wilde, *Lady Windermere's Fan* (Act I)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-08** pro — Samuel Johnson, *The Life of Samuel Johnson (James Boswell)* (20 September 1777)
+  - ✓ 原文 (Gutenberg, Boswell 节本)
+- [x] **2027-01-08** con — 陶渊明 Tao Yuanming, *归园田居 其一 (Returning to the Fields)*
+  - ✓ 原文 (中文维基文库)
+- [x] **2027-01-09** pro — John Milton, *Lycidas*
+  - ✓ 原文 (Wikisource)
+- [x] **2027-01-09** con — Emily Dickinson, *I'm Nobody! Who are you? (Poems, Second Series)*
+  - ✓ 原文 (Gutenberg, 1891 公版文本)
+- [x] **2027-01-10** pro — 司马迁 Sima Qian, *史记 (Records of the Grand Historian)* (季布栾布列传)
+  - ✓ 原文 (中文维基文库)
+- [x] **2027-01-10** con — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVIII)
+  - ✓ EN Marriott (Gutenberg)；意大利原文 (Wikisource)
+  - ✎ 已改：意大利原文换成维基文库所用版本
+- [x] **2027-01-11** pro — 苏轼 Su Shi, *赤壁赋 (Red Cliff Rhapsody)*
+  - ✓ 原文 (中文维基文库)
+- [x] **2027-01-11** con — Percy Bysshe Shelley, *Ozymandias*
+  - ✓ 原文 (Wikisource)
+- [x] **2027-01-12** pro — Henry David Thoreau, *Walden* (Where I Lived, and What I Lived For)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-12** con — Bernard Mandeville, *The Grumbling Hive (The Fable of the Bees)*
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-13** pro — William Blake, *The Marriage of Heaven and Hell* (Proverbs of Hell)
+  - ✓ 原文 (Gutenberg)
+- [x] **2027-01-13** con — William Shakespeare, *Hamlet* (Act III, Scene 2)
+  - ✓ 原文 (Gutenberg)
+- [ ] **2027-01-14** pro — Aristotle, *Nicomachean Ethics* (I.7, 1097b)
+  - ✓ EN Ross (Wikisource)
+  - ☐ 希腊文原文
+- [x] **2027-01-14** con — John Stuart Mill, *Utilitarianism* (Chapter II)
+  - ✓ 原文 (Gutenberg)
+
+## 二、站内自译，请通读（95 条）
+
+下面这些语言版本是站内自己翻的。读起来通顺、意思准确就勾掉；想换成经典译本，就替换文字并在 `translation` 里写上译者。
+
+- [ ] **2026-11-27** pro — 鲁迅 Lu Xun — DE
+- [ ] **2026-11-27** pro — Robert Frost — 中 · DE
+- [ ] **2026-11-27** con — Johann Wolfgang von Goethe — 中
+- [ ] **2026-11-28** pro — Niccolò Machiavelli — 中 · DE
+- [ ] **2026-11-28** con — 老子 Laozi — DE
+- [ ] **2026-11-29** pro — Alexander Pope — 中 · DE
+- [ ] **2026-11-29** con — 孔子 Confucius — DE
+- [ ] **2026-11-30** pro — 庄周 Zhuangzi — EN · DE
+- [ ] **2026-11-30** con — René Descartes — EN · 中 · DE
+- [ ] **2026-12-01** pro — Francis Bacon — EN · 中 · DE
+- [ ] **2026-12-02** pro — Horace — EN · 中 · DE
+- [ ] **2026-12-02** pro — Peter Weir — 中 · DE
+- [ ] **2026-12-02** con — Aesop — 中 · DE
+- [ ] **2026-12-03** pro — Edmund Burke — 中 · DE
+- [ ] **2026-12-03** con — 鲁迅 Lu Xun — EN · DE
+- [ ] **2026-12-04** pro — John Donne — 中 · DE
+- [ ] **2026-12-04** con — Henry David Thoreau — 中 · DE
+- [ ] **2026-12-05** pro — Alfred, Lord Tennyson — 中 · DE
+- [ ] **2026-12-05** con — Johann Wolfgang von Goethe — EN · 中
+- [ ] **2026-12-06** con — Henrik Ibsen — EN · 中 · DE
+- [ ] **2026-12-07** pro — Friedrich Nietzsche — EN · 中
+- [ ] **2026-12-07** con — Mary Shelley — 中 · DE
+- [ ] **2026-12-08** pro — William Shakespeare — 中 · DE
+- [ ] **2026-12-08** con — 子夏 Zixia — DE
+- [ ] **2026-12-09** pro — Johann Wolfgang von Goethe — 中
+- [ ] **2026-12-09** con — Franz Kafka — EN · 中
+- [ ] **2026-12-10** pro — Terence — EN · 中 · DE
+- [ ] **2026-12-10** con — 庄周 Zhuangzi — EN · DE
+- [ ] **2026-12-11** pro — 庄周 Zhuangzi — DE
+- [ ] **2026-12-11** con — Charles Dickens — 中 · DE
+- [ ] **2026-12-12** pro — John Keats — 中 · DE
+- [ ] **2026-12-12** con — Oscar Wilde — 中 · DE
+- [ ] **2026-12-13** con — Friedrich Nietzsche — EN · 中
+- [ ] **2026-12-13** con — Christopher Nolan — 中 · DE
+- [ ] **2026-12-14** pro — Francis Bacon — 中 · DE
+- [ ] **2026-12-14** con — Steven Spielberg — 中 · DE
+- [ ] **2026-12-15** pro — Blaise Pascal — EN · 中 · DE
+- [ ] **2026-12-15** con — Immanuel Kant — EN · 中
+- [ ] **2026-12-16** pro — 老子 Laozi — DE
+- [ ] **2026-12-16** con — Seneca — EN · 中 · DE
+- [ ] **2026-12-17** pro — 老子 Laozi — DE
+- [ ] **2026-12-17** con — Alfred, Lord Tennyson — 中 · DE
+- [ ] **2026-12-18** pro — 孔子 Confucius — DE
+- [ ] **2026-12-19** con — Jean-Jacques Rousseau — EN · 中 · DE
+- [ ] **2026-12-20** pro — 孙武 Sun Tzu — DE
+- [ ] **2026-12-20** con — Robert Burns — 中 · DE
+- [ ] **2026-12-21** pro — 刘安 Liu An — EN · DE
+- [ ] **2026-12-21** con — Voltaire — EN · 中 · DE
+- [ ] **2026-12-22** pro — Oscar Wilde — 中 · DE
+- [ ] **2026-12-22** con — 孔子 Confucius — DE
+- [ ] **2026-12-23** pro — John Milton — 中 · DE
+- [ ] **2026-12-23** con — Fyodor Dostoevsky — 中 · DE
+- [ ] **2026-12-24** pro — 老子 Laozi — DE
+- [ ] **2026-12-24** con — William Shakespeare — 中 · DE
+- [ ] **2026-12-25** pro — Frank Darabont — 中 · DE
+- [ ] **2026-12-25** con — Friedrich Nietzsche — EN · 中
+- [ ] **2026-12-26** pro — 孔子 Confucius — DE
+- [ ] **2026-12-26** con — Ben Jonson — 中 · DE
+- [ ] **2026-12-27** pro — Blaise Pascal — EN · 中 · DE
+- [ ] **2026-12-27** con — Aristotle — 中 · DE
+- [ ] **2026-12-28** pro — William Shakespeare — 中 · DE
+- [ ] **2026-12-28** con — Epicurus — EN · 中 · DE
+- [ ] **2026-12-29** con — Samuel Johnson — 中 · DE
+- [ ] **2026-12-30** pro — 孔子 Confucius — DE
+- [ ] **2026-12-30** con — Horace — EN · 中 · DE
+- [ ] **2026-12-31** pro — Alfred, Lord Tennyson — 中 · DE
+- [ ] **2026-12-31** pro — Victor Fleming — 中 · DE
+- [ ] **2026-12-31** con — F. Scott Fitzgerald — 中 · DE
+- [ ] **2027-01-01** pro — Walt Whitman — 中 · DE
+- [ ] **2027-01-01** con — 佚名 Anonymous — EN · DE
+- [ ] **2027-01-02** pro — Lord Byron — 中 · DE
+- [ ] **2027-01-03** pro — Heraclitus — 中 · DE
+- [ ] **2027-01-03** con — 墨子 Mozi — EN · DE
+- [ ] **2027-01-04** pro — Plato — 中 · DE
+- [ ] **2027-01-04** con — Henry David Thoreau — 中 · DE
+- [ ] **2027-01-05** pro — John Milton — 中 · DE
+- [ ] **2027-01-05** con — 老子 Laozi — DE
+- [ ] **2027-01-06** pro — William Wordsworth — 中 · DE
+- [ ] **2027-01-06** con — 老子 Laozi — DE
+- [ ] **2027-01-07** pro — Charles Kingsley — 中 · DE
+- [ ] **2027-01-07** con — Oscar Wilde — 中 · DE
+- [ ] **2027-01-08** pro — Samuel Johnson — 中 · DE
+- [ ] **2027-01-08** con — 陶渊明 Tao Yuanming — EN · DE
+- [ ] **2027-01-09** pro — John Milton — 中 · DE
+- [ ] **2027-01-09** con — Emily Dickinson — 中 · DE
+- [ ] **2027-01-10** pro — 司马迁 Sima Qian — EN · DE
+- [ ] **2027-01-10** con — Niccolò Machiavelli — 中 · DE
+- [ ] **2027-01-11** pro — 苏轼 Su Shi — EN · DE
+- [ ] **2027-01-11** con — Percy Bysshe Shelley — 中 · DE
+- [ ] **2027-01-12** pro — Henry David Thoreau — 中 · DE
+- [ ] **2027-01-12** con — Bernard Mandeville — 中 · DE
+- [ ] **2027-01-13** pro — William Blake — 中 · DE
+- [ ] **2027-01-13** con — William Shakespeare — 中 · DE
+- [ ] **2027-01-14** pro — Aristotle — 中 · DE
+- [ ] **2027-01-14** con — John Stuart Mill — 中 · DE
