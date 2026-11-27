@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-09",
+  "question": {
+    "en": "Is fame worth striving for?",
+    "zh": "名声值得追求吗？",
+    "de": "Lohnt es sich, nach Ruhm zu streben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The wish to be remembered drives people to their best work.",
+      "zh": "想被人记住的愿望，驱使人做出最好的作品。",
+      "de": "Der Wunsch, in Erinnerung zu bleiben, treibt Menschen zu ihren besten Werken."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Fame is the spur that the clear spirit doth raise / (That last infirmity of noble mind) / To scorn delights, and live laborious days",
+          "zh": "名声是一根马刺，激励清明的心灵／（那是高贵心灵最后的弱点）／去鄙弃享乐，过辛劳的日子",
+          "de": "Ruhm ist der Sporn, der den klaren Geist antreibt / (die letzte Schwäche edlen Sinns), / Freuden zu verschmähen und mühevolle Tage zu leben"
+        },
+        "source": {
+          "work": "Lycidas",
+          "creator": "John Milton",
+          "year": 1638
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Being somebody is dreary; there is freedom in being nobody.",
+      "zh": "做个名人很乏味，做个无名之辈反而自在。",
+      "de": "Jemand zu sein ist öde; im Niemandsein liegt Freiheit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "How dreary to be somebody! / How public, like a frog / To tell your name the livelong day / To an admiring bog!",
+          "zh": "做个大人物，多么乏味！／多么招摇，像只青蛙／整个漫长的白天，向着／一片仰慕的泥沼报出自己的名字！",
+          "de": "Wie öde, jemand zu sein! / Wie öffentlich, wie ein Frosch / den lieben langen Tag seinen Namen / einem bewundernden Sumpf zu nennen!"
+        },
+        "source": {
+          "work": "I'm Nobody! Who are you? (Poems, Second Series)",
+          "creator": "Emily Dickinson",
+          "year": 1891
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "fame",
+    "ambition"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

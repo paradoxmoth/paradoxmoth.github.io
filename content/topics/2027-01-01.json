@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-01",
+  "question": {
+    "en": "Is it good to think highly of ourselves?",
+    "zh": "高看自己是好事吗？",
+    "de": "Ist es gut, viel von sich zu halten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Self-respect is where a full life begins — and it includes others.",
+      "zh": "自尊是丰盛人生的起点，而且它也包含着他人。",
+      "de": "Selbstachtung ist der Anfang eines erfüllten Lebens – und sie schließt die anderen ein."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "I celebrate myself, and sing myself, / And what I assume you shall assume, / For every atom belonging to me as good belongs to you.",
+          "zh": "我赞美我自己，歌唱我自己，／我所认定的，你也会认定，／因为属于我的每一个原子，也同样属于你。",
+          "de": "Ich feiere mich selbst und singe mich selbst, / und was ich annehme, sollst du annehmen, / denn jedes Atom, das mir gehört, gehört ebenso dir."
+        },
+        "source": {
+          "work": "Song of Myself (Leaves of Grass)",
+          "creator": "Walt Whitman",
+          "year": 1881,
+          "locator": "Section 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Pride brings loss; humility brings gain.",
+      "zh": "骄傲招来损失，谦虚得到益处。",
+      "de": "Hochmut bringt Schaden, Demut bringt Gewinn."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Pride brings loss, and humility receives increase: this is the way of Heaven.",
+          "zh": "满招损，谦受益，时乃天道。",
+          "de": "Hochmut bringt Verlust, Demut empfängt Gewinn: Das ist der Weg des Himmels."
+        },
+        "source": {
+          "work": "尚书 (Book of Documents)",
+          "creator": "佚名 Anonymous",
+          "locator": "大禹谟"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "pride",
+    "humility"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "arch"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "question": {
+    "en": "Can we always start again?",
+    "zh": "我们总能重新开始吗？",
+    "de": "Können wir immer neu anfangen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "As long as we are alive, a new beginning is possible.",
+      "zh": "只要还活着，就有重新开始的可能。",
+      "de": "Solange wir leben, ist ein Neuanfang möglich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Come, my friends, / 'Tis not too late to seek a newer world.",
+          "zh": "来吧，朋友们，／去寻找一个更新的世界，还不算太晚。",
+          "de": "Kommt, Freunde, / noch ist es nicht zu spät, eine neuere Welt zu suchen."
+        },
+        "source": {
+          "work": "Ulysses",
+          "creator": "Alfred, Lord Tennyson",
+          "year": 1842
+        },
+        "publicDomain": true
+      },
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "After all, tomorrow is another day!",
+          "zh": "毕竟，明天又是新的一天！",
+          "de": "Morgen ist schließlich auch noch ein Tag!"
+        },
+        "source": {
+          "work": "Gone with the Wind",
+          "creator": "Victor Fleming",
+          "year": 1939
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The past keeps pulling us back, however hard we row.",
+      "zh": "无论我们多用力地划，过去总把我们拉回去。",
+      "de": "Die Vergangenheit zieht uns zurück, so sehr wir auch rudern."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+          "zh": "于是我们奋力向前划，逆水行舟，不断地被推回到过去。",
+          "de": "So kämpfen wir weiter, Boote gegen die Strömung, unablässig zurückgetragen in die Vergangenheit."
+        },
+        "source": {
+          "work": "The Great Gatsby",
+          "creator": "F. Scott Fitzgerald",
+          "year": 1925,
+          "locator": "Chapter IX"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "new beginnings",
+    "the past"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "astrolabe"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-28",
+  "question": {
+    "en": "Should we fear death?",
+    "zh": "我们应该畏惧死亡吗？",
+    "de": "Sollen wir den Tod fürchten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "No one comes back to tell us what lies beyond; fear is only natural.",
+      "zh": "没有人回来告诉我们死后是什么，畏惧是人之常情。",
+      "de": "Niemand kehrt zurück, um uns zu sagen, was danach kommt; Furcht ist nur natürlich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "But that the dread of something after death, / The undiscover'd country from whose bourn / No traveller returns, puzzles the will",
+          "zh": "只是对死后之事的恐惧——／那从没有一个旅人归来的未知国度——／迷乱了我们的意志",
+          "de": "Nur dass die Furcht vor etwas nach dem Tod, / das unentdeckte Land, aus dessen Grenzen / kein Wandrer wiederkehrt, den Willen irrt"
+        },
+        "source": {
+          "work": "Hamlet",
+          "creator": "William Shakespeare",
+          "year": 1603,
+          "locator": "Act III, Scene 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Where death is, we are not; there is nothing to fear.",
+      "zh": "死亡来临时，我们已不在；没什么可怕的。",
+      "de": "Wo der Tod ist, sind wir nicht; es gibt nichts zu fürchten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Death is nothing to us; for what has been dissolved has no sensation, and what has no sensation is nothing to us.",
+          "zh": "死亡与我们无关；因为已经消散的东西没有感觉，而没有感觉的东西与我们无关。",
+          "de": "Der Tod geht uns nichts an; denn was sich aufgelöst hat, empfindet nicht, und was nicht empfindet, geht uns nichts an."
+        },
+        "source": {
+          "work": "Κύριαι Δόξαι (Principal Doctrines)",
+          "creator": "Epicurus",
+          "locator": "II"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "death",
+    "fear"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "hourglass"
+  }
+}

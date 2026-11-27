@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-11",
+  "question": {
+    "en": "Does anything truly last?",
+    "zh": "有什么东西是真正长久的吗？",
+    "de": "Hat irgendetwas wirklich Bestand?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Seen from what does not change, we and all things are endless.",
+      "zh": "从不变的角度看，万物与我们都是无穷的。",
+      "de": "Vom Unveränderlichen her gesehen, sind wir und alle Dinge ohne Ende."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "If you look at it from the side of change, heaven and earth do not last a single blink; if you look at it from the side of what does not change, then things and I alike are without end.",
+          "zh": "盖将自其变者而观之，则天地曾不能以一瞬；自其不变者而观之，则物与我皆无尽也。",
+          "de": "Betrachtet man es vom Wandel her, so währen Himmel und Erde nicht einen Augenblick; betrachtet man es vom Unwandelbaren her, so sind die Dinge und ich ohne Ende."
+        },
+        "source": {
+          "work": "赤壁赋 (Red Cliff Rhapsody)",
+          "creator": "苏轼 Su Shi",
+          "year": 1082
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Even the mightiest works crumble into sand.",
+      "zh": "即便最宏伟的功业，也终将化为尘沙。",
+      "de": "Selbst die mächtigsten Werke zerfallen zu Sand."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "'My name is Ozymandias, King of Kings; / Look on my Works, ye Mighty, and despair!' / Nothing beside remains.",
+          "zh": "“吾乃奥兹曼迪亚斯，王中之王；／看看我的功业吧，强者们，然后绝望！”／此外，再无一物留存。",
+          "de": "„Mein Name ist Ozymandias, König der Könige; / Seht meine Werke, ihr Mächtigen, und verzweifelt!“ / Nichts sonst ist übrig."
+        },
+        "source": {
+          "work": "Ozymandias",
+          "creator": "Percy Bysshe Shelley",
+          "year": 1818
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "time",
+    "impermanence"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "hourglass"
+  }
+}

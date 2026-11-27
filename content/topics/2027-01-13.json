@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-13",
+  "question": {
+    "en": "Should we follow our passions?",
+    "zh": "我们应该追随自己的激情吗？",
+    "de": "Sollen wir unseren Leidenschaften folgen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Going too far is how we learn where the limits are.",
+      "zh": "走过了头，才知道边界在哪里。",
+      "de": "Erst wer zu weit geht, lernt, wo die Grenzen liegen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The road of excess leads to the palace of wisdom.",
+          "zh": "过度之路，通向智慧之宫。",
+          "de": "Der Weg des Übermaßes führt zum Palast der Weisheit."
+        },
+        "source": {
+          "work": "The Marriage of Heaven and Hell",
+          "creator": "William Blake",
+          "year": 1790,
+          "locator": "Proverbs of Hell"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The person worth admiring is not ruled by passion.",
+      "zh": "值得敬重的人，不受激情支配。",
+      "de": "Bewundernswert ist, wer nicht von der Leidenschaft beherrscht wird."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Give me that man / That is not passion's slave, and I will wear him / In my heart's core, ay, in my heart of heart",
+          "zh": "给我一个不做激情奴隶的人，／我就把他珍藏在心底，／是的，在我心灵的最深处",
+          "de": "Gebt mir den Mann, / der nicht der Leidenschaft Sklave ist, und ich will ihn / im Herzensgrund tragen, ja, im Herzen meines Herzens"
+        },
+        "source": {
+          "work": "Hamlet",
+          "creator": "William Shakespeare",
+          "year": 1603,
+          "locator": "Act III, Scene 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "passion",
+    "self-control"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "luna-moth"
+  }
+}

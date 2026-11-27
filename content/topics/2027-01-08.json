@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-08",
+  "question": {
+    "en": "Is city life richer than country life?",
+    "zh": "城市生活比乡村生活更丰富吗？",
+    "de": "Ist das Stadtleben reicher als das Landleben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "A great city holds everything life can offer.",
+      "zh": "一座伟大的城市，容纳了生活所能给予的一切。",
+      "de": "Eine große Stadt birgt alles, was das Leben bieten kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "When a man is tired of London, he is tired of life; for there is in London all that life can afford.",
+          "zh": "一个人如果厌倦了伦敦，他就是厌倦了生活；因为生活所能给予的一切，伦敦都有。",
+          "de": "Wer Londons müde ist, ist des Lebens müde; denn in London gibt es alles, was das Leben bieten kann."
+        },
+        "source": {
+          "work": "The Life of Samuel Johnson (James Boswell)",
+          "creator": "Samuel Johnson",
+          "year": 1791,
+          "locator": "20 September 1777"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The city is a cage; the countryside sets us free.",
+      "zh": "城市是牢笼，田园才让人自由。",
+      "de": "Die Stadt ist ein Käfig; das Land macht uns frei."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Long a prisoner in a cage, / I have come back to nature again.",
+          "zh": "久在樊笼里，复得返自然。",
+          "de": "Lange war ich im Käfig gefangen, / nun kehre ich zurück zur Natur."
+        },
+        "source": {
+          "work": "归园田居 其一 (Returning to the Fields)",
+          "creator": "陶渊明 Tao Yuanming"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "city",
+    "countryside"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

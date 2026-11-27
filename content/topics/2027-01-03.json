@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-03",
+  "question": {
+    "en": "Is conflict what drives progress?",
+    "zh": "冲突是推动进步的动力吗？",
+    "de": "Ist Konflikt der Motor des Fortschritts?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Struggle is what brings new things into being.",
+      "zh": "是斗争让新事物诞生。",
+      "de": "Erst der Kampf bringt Neues hervor."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Πόλεμος πάντων μὲν πατήρ ἐστι, πάντων δὲ βασιλεύς",
+        "text": {
+          "en": "War is the father of all and the king of all.",
+          "zh": "战争是万物之父，也是万物之王。",
+          "de": "Der Krieg ist der Vater aller Dinge und der König aller."
+        },
+        "source": {
+          "work": "Fragments",
+          "creator": "Heraclitus",
+          "locator": "DK B53",
+          "translation": {
+            "en": "John Burnet"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "People flourish when they care for one another, not when they fight.",
+      "zh": "人们相亲相爱时兴旺，彼此争斗时衰乱。",
+      "de": "Menschen gedeihen, wenn sie einander lieben, nicht wenn sie kämpfen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "When all under heaven love one another, there is order; when they hate one another, there is chaos.",
+          "zh": "天下兼相爱则治，交相恶则乱。",
+          "de": "Lieben sich alle unter dem Himmel gegenseitig, herrscht Ordnung; hassen sie einander, herrscht Chaos."
+        },
+        "source": {
+          "work": "墨子 (Mozi)",
+          "creator": "墨子 Mozi",
+          "locator": "兼爱上"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "conflict",
+    "progress"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "icosahedron"
+  }
+}

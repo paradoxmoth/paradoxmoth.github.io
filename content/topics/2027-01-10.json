@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-10",
+  "question": {
+    "en": "Should we always keep our promises?",
+    "zh": "我们应该永远信守承诺吗？",
+    "de": "Sollen wir unsere Versprechen immer halten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "A promise kept is worth more than gold.",
+      "zh": "守住的承诺，比黄金更珍贵。",
+      "de": "Ein gehaltenes Versprechen ist mehr wert als Gold."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "A hundred catties of gold are worth less than a single promise from Ji Bu.",
+          "zh": "得黄金百斤，不如得季布一诺。",
+          "de": "Hundert Pfund Gold sind weniger wert als ein einziges Versprechen von Ji Bu."
+        },
+        "source": {
+          "work": "史记 (Records of the Grand Historian)",
+          "creator": "司马迁 Sima Qian",
+          "locator": "季布栾布列传"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A promise should not bind us once it turns against us.",
+      "zh": "一旦承诺反过来伤害自己，就不该再受它束缚。",
+      "de": "Ein Versprechen sollte uns nicht mehr binden, wenn es sich gegen uns wendet."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Non può pertanto un signore prudente, nè debbe, osservare la fede, quando tale osservanzia gli torni contro, e che sono spente le cagioni che la feciono promettere.",
+        "text": {
+          "en": "Therefore a wise lord cannot, nor ought he to, keep faith when such observance may be turned against him, and when the reasons that caused him to pledge it exist no longer.",
+          "zh": "因此，当守信反而对自己不利，而且当初促使他许诺的理由已不复存在时，一个明智的君主不能、也不应当守信。",
+          "de": "Ein kluger Herrscher kann und soll daher sein Wort nicht halten, wenn ihm das zum Schaden gereicht und die Gründe, aus denen er es gab, nicht mehr bestehen."
+        },
+        "source": {
+          "work": "Il Principe (The Prince)",
+          "creator": "Niccolò Machiavelli",
+          "year": 1532,
+          "locator": "Chapter XVIII",
+          "translation": {
+            "en": "W. K. Marriott"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "promises",
+    "trust"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

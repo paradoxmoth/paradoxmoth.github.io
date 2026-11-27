@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "question": {
+    "en": "Do actions reveal more than words?",
+    "zh": "行动比言语更能看清一个人吗？",
+    "de": "Verraten Taten mehr als Worte?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Anyone can say the right thing; what we do shows who we are.",
+      "zh": "谁都会说漂亮话，做了什么才显出我们是谁。",
+      "de": "Das Richtige sagen kann jeder; was wir tun, zeigt, wer wir sind."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "At first, my way with men was to hear their words, and give them credit for their conduct. Now my way is to hear their words, and look at their conduct.",
+          "zh": "始吾于人也，听其言而信其行；今吾于人也，听其言而观其行。",
+          "de": "Früher hörte ich auf die Worte der Menschen und vertraute auf ihre Taten. Jetzt höre ich auf ihre Worte und sehe mir ihre Taten an."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "公冶长 5.10",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "How someone speaks lays their mind open.",
+      "zh": "一个人怎么说话，就把他的心思摊开了。",
+      "de": "Wie jemand spricht, legt seinen Geist offen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Language most shows a man: speak, that I may see thee.",
+          "zh": "语言最能显出一个人：说话吧，好让我看见你。",
+          "de": "Die Sprache zeigt den Menschen am meisten: Sprich, damit ich dich sehe."
+        },
+        "source": {
+          "work": "Timber: or, Discoveries",
+          "creator": "Ben Jonson",
+          "year": 1641
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "character",
+    "language"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

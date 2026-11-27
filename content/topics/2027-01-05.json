@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-05",
+  "question": {
+    "en": "Should we always speak our minds?",
+    "zh": "我们应该总是说出心里的想法吗？",
+    "de": "Sollen wir immer sagen, was wir denken?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The freedom to speak protects all the other freedoms.",
+      "zh": "言论自由守护着其他一切自由。",
+      "de": "Die Freiheit zu sprechen schützt alle anderen Freiheiten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Give me the liberty to know, to utter, and to argue freely according to conscience, above all liberties.",
+          "zh": "给我知道、说出、并凭良心自由辩论的自由，这高于一切自由。",
+          "de": "Gebt mir die Freiheit, zu wissen, zu sagen und nach meinem Gewissen frei zu streiten – über alle anderen Freiheiten."
+        },
+        "source": {
+          "work": "Areopagitica",
+          "creator": "John Milton",
+          "year": 1644
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who truly know tend to say little.",
+      "zh": "真正懂的人，往往话少。",
+      "de": "Wer wirklich weiß, sagt meist wenig."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "He who knows (the Tao) does not (care to) speak (about it); he who is (ever ready to) speak about it does not know it.",
+          "zh": "知者不言，言者不知。",
+          "de": "Der Wissende redet nicht, der Redende weiß nicht."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第五十六章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "speech",
+    "silence"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "labyrinth"
+  }
+}

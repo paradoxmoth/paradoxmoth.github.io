@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-30",
+  "question": {
+    "en": "Can people really change?",
+    "zh": "人真的能改变吗？",
+    "de": "Können Menschen sich wirklich ändern?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We start out alike; what we practise makes us who we become.",
+      "zh": "人生来相似，后来成为什么样的人，取决于我们的习惯。",
+      "de": "Von Natur sind wir uns ähnlich; was wir üben, macht uns zu dem, was wir werden."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "By nature, men are nearly alike; by practice, they get to be wide apart.",
+          "zh": "性相近也，习相远也。",
+          "de": "Von Natur sind die Menschen einander nahe; durch Übung entfernen sie sich weit voneinander."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "阳货 17.2",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Our nature always finds its way back.",
+      "zh": "本性总会回来。",
+      "de": "Unsere Natur findet immer zurück."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Naturam expelles furca, tamen usque recurret.",
+        "text": {
+          "en": "You may drive out nature with a pitchfork, yet she will always come running back.",
+          "zh": "你可以用干草叉赶走本性，可它总会跑回来。",
+          "de": "Treibst du die Natur mit der Heugabel aus, sie kehrt doch immer zurück."
+        },
+        "source": {
+          "work": "Epistles",
+          "creator": "Horace",
+          "locator": "I.10.24"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "change",
+    "human nature"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "fern"
+  }
+}

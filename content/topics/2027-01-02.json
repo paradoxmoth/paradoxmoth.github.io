@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "question": {
+    "en": "Should we laugh at life's troubles?",
+    "zh": "我们应该笑对人生的烦恼吗？",
+    "de": "Sollen wir über die Sorgen des Lebens lachen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Laughing is how we keep from weeping.",
+      "zh": "笑，是为了不让自己哭。",
+      "de": "Wir lachen, um nicht zu weinen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "And if I laugh at any mortal thing, / 'Tis that I may not weep",
+          "zh": "我若对任何尘世之事发笑，／那是为了不让自己哭泣",
+          "de": "Und wenn ich über Irdisches lache, / so nur, damit ich nicht weine"
+        },
+        "source": {
+          "work": "Don Juan",
+          "creator": "Lord Byron",
+          "year": 1821,
+          "locator": "Canto IV, stanza 4"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Sorrow, not laughter, is what deepens the heart.",
+      "zh": "使心灵变得深刻的，是忧愁而不是欢笑。",
+      "de": "Nicht das Lachen, sondern die Trauer vertieft das Herz."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Sorrow is better than laughter: for by the sadness of the countenance the heart is made better.",
+          "zh": "忧愁强如喜笑；因为面带愁容，终必使心喜乐。",
+          "de": "Es ist Trauern besser als Lachen; denn durch Trauern wird das Herz gebessert."
+        },
+        "source": {
+          "work": "Ecclesiastes",
+          "creator": "Bible",
+          "locator": "7:3",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "humour",
+    "sorrow"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "luna-moth"
+  }
+}

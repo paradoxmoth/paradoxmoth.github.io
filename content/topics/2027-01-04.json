@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-04",
+  "question": {
+    "en": "Should we obey a law we believe is unjust?",
+    "zh": "我们应该服从自己认为不公正的法律吗？",
+    "de": "Sollen wir einem Gesetz gehorchen, das wir für ungerecht halten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "If everyone obeyed only the laws they liked, no law would stand.",
+      "zh": "如果人人只服从自己喜欢的法律，就没有法律能立得住。",
+      "de": "Wenn jeder nur den Gesetzen gehorchte, die ihm gefallen, hätte kein Gesetz Bestand."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Do you imagine that a state can subsist and not be overthrown, in which the decisions of law have no power, but are set aside and trampled upon by individuals?",
+          "zh": "你以为一个国家能够存续而不被颠覆吗——如果在那里，法律的判决毫无效力，而是被个人随意撇开、践踏？",
+          "de": "Glaubst du, ein Staat könne bestehen und nicht untergehen, in dem die Urteile der Gesetze keine Kraft haben, sondern von Einzelnen beiseitegeschoben und mit Füßen getreten werden?"
+        },
+        "source": {
+          "work": "Crito",
+          "creator": "Plato",
+          "locator": "50b",
+          "translation": {
+            "en": "Benjamin Jowett"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "When the law is unjust, the just belong on the other side of it.",
+      "zh": "法律不公时，正直的人应当站在它的对面。",
+      "de": "Ist das Gesetz ungerecht, gehören die Gerechten auf seine andere Seite."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
+          "zh": "在一个会不公正地监禁任何人的政府之下，正直之人真正的位置也是监狱。",
+          "de": "Unter einer Regierung, die irgendjemanden zu Unrecht einsperrt, ist der wahre Platz für einen gerechten Menschen ebenfalls das Gefängnis."
+        },
+        "source": {
+          "work": "Resistance to Civil Government (Civil Disobedience)",
+          "creator": "Henry David Thoreau",
+          "year": 1849
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "law",
+    "conscience"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "dome"
+  }
+}

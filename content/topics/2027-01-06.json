@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-06",
+  "question": {
+    "en": "Is nature on our side?",
+    "zh": "大自然站在我们这一边吗？",
+    "de": "Steht die Natur auf unserer Seite?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Those who love nature find it a faithful companion.",
+      "zh": "热爱自然的人，会发现它是忠实的伴侣。",
+      "de": "Wer die Natur liebt, findet in ihr einen treuen Gefährten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Nature never did betray / The heart that loved her",
+          "zh": "大自然从不辜负／那爱她的心",
+          "de": "Die Natur hat nie verraten / das Herz, das sie geliebt"
+        },
+        "source": {
+          "work": "Lines Composed a Few Miles above Tintern Abbey",
+          "creator": "William Wordsworth",
+          "year": 1798
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Nature is indifferent; it has no favourites.",
+      "zh": "自然是冷漠的，它没有偏爱。",
+      "de": "Die Natur ist gleichgültig; sie hat keine Lieblinge."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Heaven and earth do not act from (the impulse of) any wish to be benevolent; they deal with all things as the dogs of grass are dealt with.",
+          "zh": "天地不仁，以万物为刍狗。",
+          "de": "Himmel und Erde sind nicht gütig; sie behandeln alle Dinge wie Strohhunde."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第五章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "nature"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "fern"
+  }
+}

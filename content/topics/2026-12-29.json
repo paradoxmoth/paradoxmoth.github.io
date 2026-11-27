@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-29",
+  "question": {
+    "en": "Is the love of money the root of evil?",
+    "zh": "贪爱钱财是万恶之源吗？",
+    "de": "Ist die Liebe zum Geld die Wurzel des Bösen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Greed for money twists every other value.",
+      "zh": "对金钱的贪欲，会扭曲其他所有的价值。",
+      "de": "Die Gier nach Geld verdreht alle anderen Werte."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "For the love of money is the root of all evil",
+          "zh": "贪财是万恶之根。",
+          "de": "Denn Geiz ist eine Wurzel alles Übels"
+        },
+        "source": {
+          "work": "First Epistle to Timothy",
+          "creator": "Bible",
+          "locator": "6:10",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Earning money is one of the most harmless things a person can do.",
+      "zh": "挣钱是人能做的最无害的事情之一。",
+      "de": "Geld zu verdienen gehört zu den harmlosesten Dingen, die ein Mensch tun kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "There are few ways in which a man can be more innocently employed than in getting money.",
+          "zh": "一个人很少有比挣钱更无害的事可做了。",
+          "de": "Es gibt wenige Beschäftigungen, bei denen ein Mensch unschuldiger tätig sein kann als beim Geldverdienen."
+        },
+        "source": {
+          "work": "The Life of Samuel Johnson (James Boswell)",
+          "creator": "Samuel Johnson",
+          "year": 1791,
+          "locator": "27 March 1775"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "money",
+    "virtue"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

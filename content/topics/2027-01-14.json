@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-14",
+  "question": {
+    "en": "Is happiness the point of life?",
+    "zh": "幸福是人生的意义所在吗？",
+    "de": "Ist Glück der Sinn des Lebens?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Everything else we want, we want for the sake of happiness.",
+      "zh": "我们想要的其他一切，都是为了幸福。",
+      "de": "Alles andere wollen wir um des Glücks willen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Happiness, then, is something final and self-sufficient, and is the end of action.",
+          "zh": "所以，幸福是终极而自足的东西，是一切行为的目的。",
+          "de": "Das Glück ist also etwas Endgültiges und Selbstgenügsames, das Ziel allen Handelns."
+        },
+        "source": {
+          "work": "Nicomachean Ethics",
+          "creator": "Aristotle",
+          "locator": "I.7, 1097b",
+          "translation": {
+            "en": "W. D. Ross"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Better a restless mind that sees than a contented one that does not.",
+      "zh": "宁做看清一切的不满足者，也不做浑然不觉的满足者。",
+      "de": "Lieber ein unruhiger Geist, der sieht, als ein zufriedener, der nichts sieht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.",
+          "zh": "做一个不满足的人，胜过做一头满足的猪；做不满足的苏格拉底，胜过做一个满足的傻瓜。",
+          "de": "Es ist besser, ein unzufriedener Mensch zu sein als ein zufriedenes Schwein; besser ein unzufriedener Sokrates als ein zufriedener Narr."
+        },
+        "source": {
+          "work": "Utilitarianism",
+          "creator": "John Stuart Mill",
+          "year": 1863,
+          "locator": "Chapter II"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "happiness",
+    "meaning"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "golden-spiral"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "question": {
+    "en": "Is solitude better for us than company?",
+    "zh": "独处比与人相伴对我们更好吗？",
+    "de": "Tut uns Alleinsein besser als Gesellschaft?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Most of our troubles begin when we cannot bear to be alone.",
+      "zh": "我们的大多数烦恼，都始于忍受不了独处。",
+      "de": "Die meisten unserer Sorgen beginnen damit, dass wir das Alleinsein nicht ertragen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
+        "text": {
+          "en": "All the unhappiness of men comes from one single thing: not knowing how to stay quietly in a room.",
+          "zh": "人类所有的不幸都来自同一件事：不懂得安安静静地待在房间里。",
+          "de": "Alles Unglück der Menschen kommt von einem Einzigen: dass sie nicht ruhig in einem Zimmer bleiben können."
+        },
+        "source": {
+          "work": "Pensées",
+          "creator": "Blaise Pascal",
+          "year": 1670,
+          "locator": "Brunschvicg 139"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We become fully human only among others.",
+      "zh": "人只有在他人之中，才成为完整的人。",
+      "de": "Ganz Mensch werden wir nur unter anderen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "ἄνθρωπος φύσει πολιτικὸν ζῷον",
+        "text": {
+          "en": "Man is by nature a political animal.",
+          "zh": "人天生是城邦的动物。",
+          "de": "Der Mensch ist von Natur ein politisches Lebewesen."
+        },
+        "source": {
+          "work": "Politics",
+          "creator": "Aristotle",
+          "locator": "I.2, 1253a",
+          "translation": {
+            "en": "Benjamin Jowett"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "solitude",
+    "community"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-07",
+  "question": {
+    "en": "Does goodness matter more than cleverness?",
+    "zh": "善良比聪明更重要吗？",
+    "de": "Ist Güte wichtiger als Klugheit?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Be good, and leave cleverness to whoever wants it.",
+      "zh": "做个善良的人，聪明就留给想要的人吧。",
+      "de": "Sei gut und überlass die Klugheit denen, die sie wollen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Be good, sweet maid, and let who will be clever",
+          "zh": "做个好姑娘吧，聪明就让给想要的人",
+          "de": "Sei gut, mein liebes Kind, und lass klug sein, wer da will"
+        },
+        "source": {
+          "work": "A Farewell",
+          "creator": "Charles Kingsley",
+          "year": 1858
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Dull virtue is not enough; people are charming or tedious.",
+      "zh": "沉闷的美德不够；人只分有趣和乏味。",
+      "de": "Langweilige Tugend genügt nicht; Menschen sind bezaubernd oder langweilig."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "It is absurd to divide people into good and bad. People are either charming or tedious.",
+          "zh": "把人分成好人和坏人是荒谬的。人只分迷人的和乏味的。",
+          "de": "Es ist absurd, Menschen in gute und schlechte einzuteilen. Menschen sind entweder charmant oder langweilig."
+        },
+        "source": {
+          "work": "Lady Windermere's Fan",
+          "creator": "Oscar Wilde",
+          "year": 1892,
+          "locator": "Act I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "virtue",
+    "wit"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "golden-spiral"
+  }
+}

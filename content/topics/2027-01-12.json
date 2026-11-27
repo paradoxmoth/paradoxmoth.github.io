@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-12",
+  "question": {
+    "en": "Is a simpler life a better life?",
+    "zh": "更简单的生活就是更好的生活吗？",
+    "de": "Ist ein einfacheres Leben ein besseres Leben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Most of what we own and do only clutters a life.",
+      "zh": "我们拥有的、忙碌的大多数东西，只会让生活更杂乱。",
+      "de": "Das meiste, was wir besitzen und tun, verstellt nur das Leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Our life is frittered away by detail. … Simplicity, simplicity, simplicity!",
+          "zh": "我们的生命被琐碎消耗殆尽。……简单，简单，再简单！",
+          "de": "Unser Leben wird von Kleinigkeiten zerrieben. … Einfachheit, Einfachheit, Einfachheit!"
+        },
+        "source": {
+          "work": "Walden",
+          "creator": "Henry David Thoreau",
+          "year": 1854,
+          "locator": "Where I Lived, and What I Lived For"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Our wants and appetites are what make a society rich.",
+      "zh": "正是人的欲望和需求，让社会富裕起来。",
+      "de": "Gerade unsere Wünsche und Begierden machen eine Gesellschaft reich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Thus every Part was full of Vice, / Yet the whole Mass a Paradise",
+          "zh": "于是每个部分都充满恶习，／整体却是一座天堂",
+          "de": "So war jeder Teil voller Laster, / doch das Ganze ein Paradies"
+        },
+        "source": {
+          "work": "The Grumbling Hive (The Fable of the Bees)",
+          "creator": "Bernard Mandeville",
+          "year": 1705
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "simplicity",
+    "prosperity"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}
