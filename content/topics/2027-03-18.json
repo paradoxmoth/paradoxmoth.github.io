@@ -1,0 +1,68 @@
+{
+  "date": "2027-03-18",
+  "question": {
+    "en": "Does might make right?",
+    "zh": "强权就是公理吗？",
+    "de": "Macht Stärke Recht?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Justice is only discussed between those who are equally strong.",
+      "zh": "只有势均力敌的双方，才会谈论公正。",
+      "de": "Über Gerechtigkeit reden nur die, die gleich stark sind."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "the strong do what they can and the weak suffer what they must",
+          "zh": "强者做他们能做的，弱者受他们必须受的",
+          "de": "die Starken tun, was sie können, und die Schwachen erleiden, was sie müssen"
+        },
+        "source": {
+          "work": "History of the Peloponnesian War",
+          "creator": "Thucydides",
+          "locator": "V.89",
+          "translation": {
+            "en": "Richard Crawley"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Being right gives people a strength that force cannot take.",
+      "zh": "正义给人一种武力夺不走的力量。",
+      "de": "Im Recht zu sein gibt eine Kraft, die Gewalt nicht nehmen kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Let us have faith that right makes might, and in that faith, let us, to the end, dare to do our duty as we understand it.",
+          "zh": "让我们相信正义即是力量，并怀着这样的信念，坚持到底，勇敢地履行我们所理解的责任。",
+          "de": "Lasst uns glauben, dass Recht Macht schafft, und in diesem Glauben bis ans Ende wagen, unsere Pflicht zu tun, wie wir sie verstehen."
+        },
+        "source": {
+          "work": "Cooper Union Address",
+          "creator": "Abraham Lincoln",
+          "year": 1860,
+          "locator": "27 February 1860"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "power",
+    "justice"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

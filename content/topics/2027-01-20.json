@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-20",
+  "question": {
+    "en": "Is revenge ever justified?",
+    "zh": "复仇有正当的时候吗？",
+    "de": "Ist Rache jemals gerechtfertigt?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Those who are wronged feel it as deeply as anyone, and may answer it.",
+      "zh": "受到伤害的人和别人一样会痛，也有权回击。",
+      "de": "Wem Unrecht geschieht, der fühlt es wie jeder andere und darf darauf antworten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "If you poison us, do we not die? And if you wrong us, shall we not revenge?",
+          "zh": "你们要是用毒药谋害我们，我们不是也会死的吗？那么要是你们欺侮了我们，我们难道不会复仇吗？",
+          "de": "Wenn ihr uns vergiftet, sterben wir nicht? Und wenn ihr uns Unrecht tut, sollen wir uns nicht rächen?"
+        },
+        "source": {
+          "work": "The Merchant of Venice",
+          "creator": "William Shakespeare",
+          "year": 1596,
+          "locator": "Act III, Scene 1",
+          "translation": {
+            "zh": "朱生豪"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Letting it go puts us above the one who hurt us.",
+      "zh": "放下仇恨，我们就高过了伤害我们的人。",
+      "de": "Wer darüber hinweggeht, steht über dem, der ihn verletzt hat."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Certainly, in taking revenge, a man is but even with his enemy; but in passing it over, he is superior.",
+          "zh": "报复一个人，不过是与仇敌扯平；宽恕他，却是高他一等。",
+          "de": "Wer Rache nimmt, ist seinem Feind nur gleich; wer darüber hinweggeht, ist ihm überlegen."
+        },
+        "source": {
+          "work": "Essays: Of Revenge",
+          "creator": "Francis Bacon",
+          "year": 1625
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "revenge",
+    "justice"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

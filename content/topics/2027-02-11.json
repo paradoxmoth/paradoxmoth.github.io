@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-11",
+  "question": {
+    "en": "Does science take the wonder out of the world?",
+    "zh": "科学会夺走世界的神奇吗？",
+    "de": "Nimmt die Wissenschaft der Welt ihren Zauber?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Something explained is no longer a mystery.",
+      "zh": "一件事一旦被解释清楚，就不再神秘。",
+      "de": "Was erklärt ist, ist kein Geheimnis mehr."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Do not all charms fly / At the mere touch of cold philosophy?",
+          "zh": "只要冷冰冰的哲学轻轻一碰，/ 一切魅力不就都飞走了吗？",
+          "de": "Flieht nicht aller Zauber / Bei der bloßen Berührung kalter Philosophie?"
+        },
+        "source": {
+          "work": "Lamia",
+          "creator": "John Keats",
+          "year": 1820,
+          "locator": "Part II"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The more we understand, the more there is to marvel at.",
+      "zh": "懂得越多，值得惊叹的也越多。",
+      "de": "Je mehr wir verstehen, desto mehr gibt es zu bestaunen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+          "zh": "从如此简单的开端，无数最美丽、最奇妙的形态已经并且仍在演化出来。",
+          "de": "aus so einfachem Anfang haben sich endlos viele der schönsten und wunderbarsten Formen entwickelt und entwickeln sich noch."
+        },
+        "source": {
+          "work": "On the Origin of Species",
+          "creator": "Charles Darwin",
+          "year": 1859,
+          "locator": "Chapter XIV"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "science",
+    "wonder"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "dandelion"
+  }
+}

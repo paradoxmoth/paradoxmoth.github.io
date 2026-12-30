@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-04",
+  "question": {
+    "en": "Is youth the best time of life?",
+    "zh": "青春是人生最好的时光吗？",
+    "de": "Ist die Jugend die beste Zeit des Lebens?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Some kinds of brightness come only once.",
+      "zh": "有些光彩一生只有一次。",
+      "de": "Manchen Glanz gibt es nur einmal."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "nothing can bring back the hour / Of splendour in the grass, of glory in the flower",
+          "zh": "没有什么能唤回那时光：/ 草叶的光辉，花朵的荣耀",
+          "de": "nichts bringt die Stunde zurück / Des Glanzes im Gras, der Herrlichkeit in der Blume"
+        },
+        "source": {
+          "work": "Ode: Intimations of Immortality",
+          "creator": "William Wordsworth",
+          "year": 1807,
+          "locator": "X"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The first half of life only makes sense with the second.",
+      "zh": "有了后半生，前半生才有意义。",
+      "de": "Erst die zweite Hälfte gibt der ersten ihren Sinn."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Grow old along with me! / The best is yet to be, / The last of life, for which the first was made",
+          "zh": "和我一起变老吧！/ 最好的还在后头，/ 人生的最后，正是最初为之而生的",
+          "de": "Werde alt mit mir! / Das Beste kommt erst noch, / Des Lebens Ende, für das der Anfang geschaffen ward"
+        },
+        "source": {
+          "work": "Rabbi Ben Ezra",
+          "creator": "Robert Browning",
+          "year": 1864
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "youth",
+    "age"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "dandelion"
+  }
+}

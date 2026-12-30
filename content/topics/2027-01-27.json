@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-27",
+  "question": {
+    "en": "Can a war be just?",
+    "zh": "战争可以是正义的吗？",
+    "de": "Kann ein Krieg gerecht sein?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Sometimes peace has to be defended to exist at all.",
+      "zh": "有时候，和平必须靠捍卫才能存在。",
+      "de": "Manchmal muss man den Frieden verteidigen, damit es ihn gibt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Quare suscipienda quidem bella sunt ob eam causam, ut sine iniuria in pace vivatur.",
+        "text": {
+          "en": "Wars, then, should be undertaken for this reason: that we may live in peace without being wronged.",
+          "zh": "因此，发动战争的理由只能是：让我们可以不受侵害地生活在和平之中。",
+          "de": "Kriege soll man also nur aus dem Grund beginnen, dass man ohne Unrecht in Frieden leben kann."
+        },
+        "source": {
+          "work": "De officiis",
+          "creator": "Cicero",
+          "locator": "I.35"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Even the best reasons for war cost more than they win.",
+      "zh": "再好的开战理由，代价也大过收获。",
+      "de": "Selbst die besten Kriegsgründe kosten mehr, als sie einbringen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "There never was a good war or a bad peace.",
+          "zh": "从来没有好的战争，也没有坏的和平。",
+          "de": "Es gab nie einen guten Krieg oder einen schlechten Frieden."
+        },
+        "source": {
+          "work": "Letter to Josiah Quincy",
+          "creator": "Benjamin Franklin",
+          "year": 1783,
+          "locator": "11 September 1783"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "war",
+    "peace"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "knot"
+  }
+}

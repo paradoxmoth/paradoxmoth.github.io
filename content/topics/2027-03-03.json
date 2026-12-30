@@ -1,0 +1,69 @@
+{
+  "date": "2027-03-03",
+  "question": {
+    "en": "Should we wait for the right moment?",
+    "zh": "我们应该等待合适的时机吗？",
+    "de": "Sollen wir auf den richtigen Moment warten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Things done before their time rarely hold.",
+      "zh": "时机未到就做的事，很少能长久。",
+      "de": "Was vor seiner Zeit getan wird, hält selten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "To every thing there is a season, and a time to every purpose under the heaven:",
+          "zh": "凡事都有定期，天下万务都有定时。",
+          "de": "Ein jegliches hat seine Zeit, und alles Vornehmen unter dem Himmel hat seine Stunde."
+        },
+        "source": {
+          "work": "Ecclesiastes",
+          "creator": "Bible",
+          "locator": "3:1",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The right moment is usually the one we just let pass.",
+      "zh": "合适的时机，往往就是我们刚刚错过的那个。",
+      "de": "Der richtige Moment ist meist der, den wir gerade verstreichen ließen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Gather ye rosebuds while ye may, / Old Time is still a-flying",
+          "zh": "趁还来得及，采下玫瑰的花苞，/ 时光老人一直在飞逝",
+          "de": "Pflückt Rosenknospen, solang ihr könnt, / Die alte Zeit fliegt immer fort"
+        },
+        "source": {
+          "work": "To the Virgins, to Make Much of Time",
+          "creator": "Robert Herrick",
+          "year": 1648
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "time",
+    "patience"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "dandelion"
+  }
+}

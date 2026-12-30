@@ -1,0 +1,67 @@
+{
+  "date": "2027-02-05",
+  "question": {
+    "en": "Should we measure ourselves against others?",
+    "zh": "我们应该拿自己和别人比较吗？",
+    "de": "Sollen wir uns mit anderen vergleichen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Other people show us what we could become, and what to avoid.",
+      "zh": "别人让我们看到自己可以成为什么，又该避免什么。",
+      "de": "Andere zeigen uns, was wir werden könnten und was wir meiden sollten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "When we see men of worth, we should think of equalling them; when we see men of a contrary character, we should turn inwards and examine ourselves.",
+          "zh": "见贤思齐焉，见不贤而内自省也。",
+          "de": "Siehst du einen Würdigen, so strebe, ihm gleich zu werden; siehst du einen Unwürdigen, so prüfe dich selbst."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "里仁 4.17",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Each of us has our own right size.",
+      "zh": "每个人都有适合自己的尺度。",
+      "de": "Jeder von uns hat sein eigenes Maß."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "A duck's legs are short, but to lengthen them would bring it grief; a crane's legs are long, but to cut them would bring it sorrow.",
+          "zh": "凫胫虽短，续之则忧；鹤胫虽长，断之则悲。",
+          "de": "Die Beine der Ente sind kurz, doch sie zu verlängern täte ihr weh; die Beine des Kranichs sind lang, doch sie zu kürzen brächte ihm Leid."
+        },
+        "source": {
+          "work": "庄子 (Zhuangzi)",
+          "creator": "庄周 Zhuangzi",
+          "locator": "骈拇"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "comparison",
+    "growth"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "golden-spiral"
+  }
+}

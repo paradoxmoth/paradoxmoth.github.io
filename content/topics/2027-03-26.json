@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-26",
+  "question": {
+    "en": "Does work give life meaning?",
+    "zh": "工作能赋予生活意义吗？",
+    "de": "Gibt Arbeit dem Leben Sinn?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Having something to do keeps us whole.",
+      "zh": "有事可做，我们才完整。",
+      "de": "Etwas zu tun zu haben hält uns zusammen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Le travail éloigne de nous trois grands maux, l'ennui, le vice, et le besoin.",
+        "text": {
+          "en": "Work keeps three great evils away from us: boredom, vice, and want.",
+          "zh": "工作使我们远离三大不幸：无聊、恶习和贫困。",
+          "de": "Die Arbeit hält drei große Übel von uns fern: die Langeweile, das Laster und die Not."
+        },
+        "source": {
+          "work": "Candide, ou l'Optimisme",
+          "creator": "Voltaire",
+          "year": 1759,
+          "locator": "Chapter XXX"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Meaning finds us when we stop and look up.",
+      "zh": "停下来抬头看时，意义自会出现。",
+      "de": "Der Sinn findet uns, wenn wir innehalten und aufblicken."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "I pick chrysanthemums by the eastern fence, / and unhurried, see the southern hills.",
+          "zh": "采菊东篱下，悠然见南山。",
+          "de": "Ich pflücke Chrysanthemen am östlichen Zaun / und sehe gelassen die südlichen Berge."
+        },
+        "source": {
+          "work": "饮酒 其五 (Drinking Wine, No. 5)",
+          "creator": "陶渊明 Tao Yuanming"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "work",
+    "meaning"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "honeybee"
+  }
+}

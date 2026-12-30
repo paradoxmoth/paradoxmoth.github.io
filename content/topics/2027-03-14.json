@@ -1,0 +1,67 @@
+{
+  "date": "2027-03-14",
+  "question": {
+    "en": "Is the world written in numbers?",
+    "zh": "世界是用数学写成的吗？",
+    "de": "Ist die Welt in Zahlen geschrieben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "From falling stones to planets, everything obeys the same equations.",
+      "zh": "从落石到行星，万物遵循同样的方程。",
+      "de": "Vom fallenden Stein bis zum Planeten folgt alles denselben Gleichungen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Egli è scritto in lingua matematica, e i caratteri son triangoli, cerchi, ed altre figure geometriche.",
+        "text": {
+          "en": "It is written in the language of mathematics, and its characters are triangles, circles, and other geometrical figures.",
+          "zh": "它是用数学的语言写成的，它的文字是三角形、圆形和其他几何图形。",
+          "de": "Es ist in der Sprache der Mathematik geschrieben, und seine Buchstaben sind Dreiecke, Kreise und andere geometrische Figuren."
+        },
+        "source": {
+          "work": "Il Saggiatore (The Assayer)",
+          "creator": "Galileo Galilei",
+          "year": 1623,
+          "locator": "Chapter 6"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What matters most to us cannot be counted.",
+      "zh": "对我们最重要的东西，是数不出来的。",
+      "de": "Was uns am meisten bedeutet, lässt sich nicht zählen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "When numbers and figures are no longer / The keys to every creature",
+          "zh": "当数字和图形不再是 / 一切造物的钥匙",
+          "de": "Wenn nicht mehr Zahlen und Figuren / Sind Schlüssel aller Kreaturen"
+        },
+        "source": {
+          "work": "Heinrich von Ofterdingen",
+          "creator": "Novalis",
+          "year": 1802,
+          "locator": "Zweiter Teil (Paralipomena)"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "mathematics",
+    "nature"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "compasses"
+  }
+}

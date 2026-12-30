@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-06",
+  "question": {
+    "en": "Does one small life make a difference?",
+    "zh": "一个渺小的生命，能带来改变吗？",
+    "de": "Macht ein einzelnes kleines Leben einen Unterschied?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Most of the good in the world comes from people no one remembers.",
+      "zh": "世上大部分的善，来自没有人记得的人。",
+      "de": "Das meiste Gute in der Welt kommt von Menschen, an die sich keiner erinnert."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "the growing good of the world is partly dependent on unhistoric acts",
+          "zh": "世界上不断增长的善，有一部分有赖于那些不会载入史册的行为",
+          "de": "das wachsende Gute in der Welt hängt zum Teil von Taten ab, die in keine Geschichte eingehen"
+        },
+        "source": {
+          "work": "Middlemarch",
+          "creator": "George Eliot",
+          "year": 1871,
+          "locator": "Finale"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Against the size of the world, we hardly count.",
+      "zh": "在世界的广阔面前，我们微不足道。",
+      "de": "Gemessen an der Größe der Welt zählen wir kaum."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "We are mayflies lodged between heaven and earth, one grain of millet in the vast sea.",
+          "zh": "寄蜉蝣于天地，渺沧海之一粟。",
+          "de": "Eintagsfliegen sind wir, zu Gast zwischen Himmel und Erde, ein Hirsekorn im weiten Meer."
+        },
+        "source": {
+          "work": "赤壁赋 (Red Cliff Rhapsody)",
+          "creator": "苏轼 Su Shi",
+          "year": 1082
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "meaning",
+    "the individual"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-24",
+  "question": {
+    "en": "Should we care for our own family before strangers?",
+    "zh": "我们应该先爱家人，再爱陌生人吗？",
+    "de": "Sollen wir zuerst für die eigene Familie sorgen und dann für Fremde?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Love starts with those closest to us and grows outward.",
+      "zh": "爱从最亲近的人开始，再推及他人。",
+      "de": "Liebe beginnt bei den Nächsten und wächst nach außen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Treat with the reverence due to age the elders in your own family, so that the elders in the families of others shall be similarly treated; treat with the kindness due to youth the young in your own family, so that the young in the families of others shall be similarly treated.",
+          "zh": "老吾老，以及人之老；幼吾幼，以及人之幼。",
+          "de": "Ehre die Alten in deiner Familie und dehne es auf die Alten der anderen aus; umsorge deine Kinder und dehne es auf die Kinder der anderen aus."
+        },
+        "source": {
+          "work": "孟子 (Mencius)",
+          "creator": "孟子 Mencius",
+          "locator": "梁惠王上",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Drawing a line between ours and theirs is where harm begins.",
+      "zh": "伤害正是从区分“我的”和“别人的”开始的。",
+      "de": "Wo wir zwischen unseren und den anderen trennen, beginnt das Unheil."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Regard other people's states as your own, other people's families as your own, other people's selves as your own.",
+          "zh": "视人之国若视其国，视人之家若视其家，视人之身若视其身。",
+          "de": "Betrachte die Staaten der anderen wie den eigenen, die Familien der anderen wie die eigene, die Person der anderen wie die eigene."
+        },
+        "source": {
+          "work": "墨子 (Mozi)",
+          "creator": "墨子 Mozi",
+          "locator": "兼爱中"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "family",
+    "community"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "bridge"
+  }
+}

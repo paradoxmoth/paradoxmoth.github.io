@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-15",
+  "question": {
+    "en": "Does power always corrupt?",
+    "zh": "权力必然使人腐败吗？",
+    "de": "Korrumpiert Macht immer?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Nobody stays honest for long when no one can stop them.",
+      "zh": "没有人能约束的时候，谁都难以长久保持清白。",
+      "de": "Niemand bleibt lange redlich, wenn ihn keiner aufhalten kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Power tends to corrupt, and absolute power corrupts absolutely.",
+          "zh": "权力导致腐败，绝对的权力导致绝对的腐败。",
+          "de": "Macht neigt dazu, zu korrumpieren, und absolute Macht korrumpiert absolut."
+        },
+        "source": {
+          "work": "Letter to Mandell Creighton",
+          "creator": "Lord Acton",
+          "year": 1887,
+          "locator": "5 April 1887"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Power in good hands steadies everything around it.",
+      "zh": "权力在有德之人手中，能让周围的一切安定下来。",
+      "de": "In guten Händen gibt Macht allem ringsum Halt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "He who exercises government by means of his virtue may be compared to the north polar star, which keeps its place and all the stars turn towards it.",
+          "zh": "为政以德，譬如北辰，居其所而众星共之。",
+          "de": "Wer durch Tugend regiert, gleicht dem Polarstern: Er bleibt an seinem Ort, und alle Sterne wenden sich ihm zu."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "为政 2.1",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "power",
+    "virtue"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "orrery"
+  }
+}

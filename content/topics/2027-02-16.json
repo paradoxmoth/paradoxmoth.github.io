@@ -1,0 +1,62 @@
+{
+  "date": "2027-02-16",
+  "question": {
+    "en": "Can love last forever?",
+    "zh": "爱能永远不变吗？",
+    "de": "Kann Liebe ewig halten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Real love makes promises only the end of the world could break.",
+      "zh": "真正的爱，许下只有天地尽头才能打破的誓言。",
+      "de": "Wahre Liebe verspricht, was erst das Ende der Welt brechen könnte."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Not till the hills are worn flat, the rivers run dry, thunder rolls in winter, snow falls in summer, and heaven and earth are joined as one will I part from you.",
+          "zh": "山无陵，江水为竭，冬雷震震，夏雨雪，天地合，乃敢与君绝。",
+          "de": "Erst wenn die Berge flach sind, die Flüsse versiegen, im Winter der Donner rollt, im Sommer Schnee fällt und Himmel und Erde eins werden, will ich mich von dir trennen."
+        },
+        "source": {
+          "work": "上邪 (By Heaven)",
+          "creator": "汉乐府 Han Music Bureau"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Hearts change, and then we say hearts were always so.",
+      "zh": "人心会变，变了之后又说人心本来就易变。",
+      "de": "Herzen ändern sich, und dann heißt es, Herzen seien eben so."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "So lightly the heart of an old love changed, / and yet you say that lovers' hearts change easily.",
+          "zh": "等闲变却故人心，却道故人心易变。",
+          "de": "So leicht hat sich das Herz des Geliebten gewandelt, / und doch heißt es, Herzen wandelten sich eben leicht."
+        },
+        "source": {
+          "work": "木兰花·拟古决绝词柬友",
+          "creator": "纳兰性德 Nalan Xingde"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "love",
+    "constancy"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "knot"
+  }
+}

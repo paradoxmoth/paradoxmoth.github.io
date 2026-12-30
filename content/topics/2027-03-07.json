@@ -1,0 +1,67 @@
+{
+  "date": "2027-03-07",
+  "question": {
+    "en": "Are humans superior to other animals?",
+    "zh": "人比其他动物更高等吗？",
+    "de": "Steht der Mensch über den anderen Tieren?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We are fragile, but we know it, and that changes everything.",
+      "zh": "我们很脆弱，但我们知道自己脆弱，这就改变了一切。",
+      "de": "Wir sind zerbrechlich, aber wir wissen es, und das ändert alles."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "L'homme n'est qu'un roseau, le plus faible de la nature, mais c'est un roseau pensant.",
+        "text": {
+          "en": "Man is only a reed, the weakest thing in nature; but he is a thinking reed.",
+          "zh": "人只是一根芦苇，自然界中最脆弱的东西；但他是一根会思考的芦苇。",
+          "de": "Der Mensch ist nur ein Schilfrohr, das schwächste der Natur; aber er ist ein denkendes Schilfrohr."
+        },
+        "source": {
+          "work": "Pensées",
+          "creator": "Blaise Pascal",
+          "year": 1670,
+          "locator": "Brunschvicg 347"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Animals live well without our worries or our pride.",
+      "zh": "没有我们的忧虑和骄傲，动物照样活得很好。",
+      "de": "Tiere leben gut ohne unsere Sorgen und unseren Stolz."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "I think I could turn and live with animals, they are so placid and self-contain'd",
+          "zh": "我想我可以转身去和动物一起生活，它们是那样平静、那样自足",
+          "de": "Ich glaube, ich könnte hingehen und mit den Tieren leben, sie sind so ruhig und in sich geschlossen"
+        },
+        "source": {
+          "work": "Song of Myself (Leaves of Grass)",
+          "creator": "Walt Whitman",
+          "year": 1855,
+          "locator": "32"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "animals",
+    "human nature"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

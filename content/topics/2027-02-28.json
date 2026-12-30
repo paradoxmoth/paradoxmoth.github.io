@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-28",
+  "question": {
+    "en": "Should we accept what we cannot change?",
+    "zh": "我们应该接受无法改变的事吗？",
+    "de": "Sollen wir hinnehmen, was wir nicht ändern können?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Fighting the inevitable only adds pain to it.",
+      "zh": "对抗不可避免的事，只会徒增痛苦。",
+      "de": "Wer gegen das Unvermeidliche kämpft, macht es nur schmerzhafter."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Ducunt volentem fata, nolentem trahunt.",
+        "text": {
+          "en": "Fate leads the willing and drags the unwilling.",
+          "zh": "命运引领顺从的人，拖着不情愿的人走。",
+          "de": "Den Willigen führt das Schicksal, den Unwilligen schleift es mit."
+        },
+        "source": {
+          "work": "Epistulae morales ad Lucilium",
+          "creator": "Seneca",
+          "locator": "107.11"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What looks impossible today may only need more time.",
+      "zh": "今天看似不可能的事，也许只是需要更多时间。",
+      "de": "Was heute unmöglich scheint, braucht vielleicht nur mehr Zeit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Sons and grandsons will follow without end, but the mountain will grow no higher. Why fear that it cannot be levelled?",
+          "zh": "子子孙孙无穷匮也，而山不加增，何苦而不平？",
+          "de": "Söhne und Enkel folgen ohne Ende, der Berg aber wächst nicht weiter. Warum sollte er sich nicht abtragen lassen?"
+        },
+        "source": {
+          "work": "列子 (Liezi)",
+          "creator": "列御寇 Lie Yukou",
+          "locator": "汤问"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "acceptance",
+    "will"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "arch"
+  }
+}

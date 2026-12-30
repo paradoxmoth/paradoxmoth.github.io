@@ -1,0 +1,68 @@
+{
+  "date": "2027-03-23",
+  "question": {
+    "en": "Is gentleness stronger than force?",
+    "zh": "温柔比强力更有力量吗？",
+    "de": "Ist Sanftheit stärker als Gewalt?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What yields outlasts what resists.",
+      "zh": "柔顺的，比刚硬的更长久。",
+      "de": "Was nachgibt, überdauert, was widersteht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it.",
+          "zh": "天下莫柔弱于水，而攻坚强者莫之能胜。",
+          "de": "Nichts auf der Welt ist weicher und schwächer als Wasser, und doch übertrifft es nichts im Angriff auf das Harte und Starke."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第七十八章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "When it counts, kind words settle nothing.",
+      "zh": "到了关键时刻，好言好语解决不了问题。",
+      "de": "Wenn es darauf ankommt, entscheiden freundliche Worte nichts."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "The great questions of the time are not decided by speeches and majority resolutions … but by iron and blood.",
+          "zh": "时代的重大问题，不是靠演说和多数决议来解决的……而是靠铁和血。",
+          "de": "Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden … sondern durch Eisen und Blut."
+        },
+        "source": {
+          "work": "Rede vor der Budgetkommission",
+          "creator": "Otto von Bismarck",
+          "year": 1862,
+          "locator": "30. September 1862"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "gentleness",
+    "strength"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "nautilus"
+  }
+}

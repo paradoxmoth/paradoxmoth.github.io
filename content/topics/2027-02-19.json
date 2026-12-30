@@ -1,0 +1,69 @@
+{
+  "date": "2027-02-19",
+  "question": {
+    "en": "Does history repeat itself?",
+    "zh": "历史会重演吗？",
+    "de": "Wiederholt sich die Geschichte?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The costumes change; the play stays the same.",
+      "zh": "戏服换了，戏还是同一出。",
+      "de": "Die Kostüme wechseln, das Stück bleibt gleich."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.",
+          "zh": "已有的事后必再有；已行的事后必再行。日光之下并无新事。",
+          "de": "Was ist's, das geschehen ist? Eben das hernach geschehen wird. Was ist's, das man getan hat? Eben das man hernach tun wird; und geschieht nichts Neues unter der Sonne."
+        },
+        "source": {
+          "work": "Ecclesiastes",
+          "creator": "Bible",
+          "locator": "1:9",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Old answers fail because the questions have changed.",
+      "zh": "旧答案失灵，是因为问题已经变了。",
+      "de": "Alte Antworten versagen, weil sich die Fragen geändert haben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "When the age is different, affairs are different.",
+          "zh": "世异则事异。",
+          "de": "Ändert sich die Zeit, so ändern sich die Dinge."
+        },
+        "source": {
+          "work": "韩非子 (Han Feizi)",
+          "creator": "韩非 Han Fei",
+          "locator": "五蠹"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "history",
+    "change"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "staircase"
+  }
+}

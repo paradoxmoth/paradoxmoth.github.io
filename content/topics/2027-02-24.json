@@ -1,0 +1,70 @@
+{
+  "date": "2027-02-24",
+  "question": {
+    "en": "Do great individuals make history?",
+    "zh": "历史是由伟人创造的吗？",
+    "de": "Machen große Einzelne die Geschichte?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Without certain people, everything would have gone differently.",
+      "zh": "没有某些人，一切都会不同。",
+      "de": "Ohne bestimmte Menschen wäre alles anders gekommen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The history of the world is but the biography of great men.",
+          "zh": "世界的历史，不过是伟人的传记。",
+          "de": "Die Geschichte der Welt ist nichts als die Biographie großer Männer."
+        },
+        "source": {
+          "work": "On Heroes, Hero-Worship, and the Heroic in History",
+          "creator": "Thomas Carlyle",
+          "year": 1841,
+          "locator": "Lecture I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The famous are carried by forces they do not control.",
+      "zh": "名人也被自己无法掌控的力量推着走。",
+      "de": "Auch die Berühmten werden von Kräften getragen, die sie nicht lenken."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Царь — есть раб истории.",
+        "text": {
+          "en": "A king is history's slave.",
+          "zh": "君王是历史的奴隶。",
+          "de": "Ein König ist der Sklave der Geschichte."
+        },
+        "source": {
+          "work": "War and Peace",
+          "creator": "Leo Tolstoy",
+          "year": 1869,
+          "locator": "Book IX, Chapter 1",
+          "translation": {
+            "en": "Louise & Aylmer Maude"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "history",
+    "leadership"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "ionic-column"
+  }
+}

@@ -177,6 +177,132 @@
   100% { rotate: 0deg; }
 }
 
+/* ── Bridge: the water slides past. ── */
+.illo .bridge-water {
+  transition: translate 2400ms var(--ease-soft);
+}
+.illo[data-active="true"] .bridge-water {
+  translate: -10px 0;
+}
+
+/* ── Lighthouse: the beams sweep. ── */
+.lighthouse-beam {
+  transform-origin: 120px 60px;
+}
+.illo .lighthouse-beam {
+  transition-duration: 1800ms;
+}
+.illo[data-active="true"] .lighthouse-beam {
+  rotate: 14deg;
+}
+
+/* ── Candle: the flame wavers from the wick. ── */
+.candle-flame {
+  transform-box: view-box;
+  transform-origin: 120px 87px;
+}
+.illo[data-active="true"] .candle-flame {
+  animation: candle-waver 2600ms ease-in-out;
+}
+@keyframes candle-waver {
+  0% { rotate: 0deg; scale: 1 1; }
+  25% { rotate: 6deg; scale: 0.96 1.05; }
+  50% { rotate: -5deg; scale: 1.02 0.95; }
+  75% { rotate: 2deg; scale: 0.99 1.02; }
+  100% { rotate: 0deg; scale: 1 1; }
+}
+
+/* ── Book: one leaf turns over the spine. ── */
+.illo .book-leaf {
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+  transition: scale 1600ms var(--ease-soft);
+}
+.illo[data-active="true"] .book-leaf {
+  scale: -1 1;
+}
+
+/* ── Masks: the two faces lean apart. ── */
+.masks-comedy {
+  transform-origin: 82px 100px;
+}
+.masks-tragedy {
+  transform-origin: 160px 146px;
+}
+.illo[data-active="true"] .masks-comedy {
+  rotate: -8deg;
+}
+.illo[data-active="true"] .masks-tragedy {
+  rotate: 8deg;
+}
+
+/* ── Oak: the crown stirs above the trunk. ── */
+.oak-crown {
+  transform-origin: 120px 111px;
+}
+.illo[data-active="true"] .oak-crown {
+  animation: fern-sway 3200ms ease-in-out;
+}
+
+/* ── Honeybee: a few wingbeats. ── */
+.bee-wing {
+  transform-box: view-box;
+  transform-origin: 112px 104px;
+}
+.illo[data-active="true"] .bee-wing {
+  animation: bee-beat 1500ms ease-in-out;
+}
+@keyframes bee-beat {
+  0%, 40%, 80%, 100% { rotate: 0deg; }
+  20%, 60% { rotate: 14deg; }
+  90% { rotate: 5deg; }
+}
+
+/* ── Dandelion: the loose seeds drift up and away. ── */
+.illo .dandelion-loose {
+  transition: translate 2600ms var(--ease-soft);
+}
+.illo[data-active="true"] .dandelion-loose {
+  translate: 9px -10px;
+}
+
+/* ── Orrery: inner planets turn further than outer ones. ── */
+.orrery-1,
+.orrery-2,
+.orrery-3,
+.orrery-4 {
+  transform-origin: 120px 120px;
+}
+.illo .orrery-1,
+.illo .orrery-2,
+.illo .orrery-3,
+.illo .orrery-4 {
+  transition-duration: 2400ms;
+}
+.illo[data-active="true"] .orrery-1 {
+  rotate: 150deg;
+}
+.illo[data-active="true"] .orrery-2 {
+  rotate: 80deg;
+}
+.illo[data-active="true"] .orrery-3 {
+  rotate: 42deg;
+}
+.illo[data-active="true"] .orrery-4 {
+  rotate: 20deg;
+}
+
+/* ── Knot: turns onto itself, a third of the way round. ── */
+.knot-band {
+  transform-origin: 120px 112px;
+}
+.illo .knot-band {
+  transition-duration: 1800ms;
+}
+.illo[data-active="true"] .knot-band {
+  rotate: 120deg;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .illo .draw {
     stroke-dasharray: none;

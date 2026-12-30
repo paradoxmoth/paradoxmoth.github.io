@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-21",
+  "question": {
+    "en": "Is it wise to doubt?",
+    "zh": "怀疑是明智的吗？",
+    "de": "Ist es klug, zu zweifeln?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Doubt is the honest way to something solid.",
+      "zh": "怀疑是通往可靠结论的诚实之路。",
+      "de": "Der Zweifel ist der ehrliche Weg zu etwas Festem."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties.",
+          "zh": "一个人若从确信开始，必以怀疑告终；但若甘愿从怀疑开始，必以确信告终。",
+          "de": "Wer mit Gewissheiten beginnt, wird in Zweifeln enden; wer sich aber damit begnügt, mit Zweifeln zu beginnen, wird in Gewissheiten enden."
+        },
+        "source": {
+          "work": "The Advancement of Learning",
+          "creator": "Francis Bacon",
+          "year": 1605,
+          "locator": "Book I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Doubt mostly keeps us from trying.",
+      "zh": "怀疑多半只是让我们不敢尝试。",
+      "de": "Meistens hält uns der Zweifel nur davon ab, es zu versuchen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Our doubts are traitors, / And make us lose the good we oft might win, / By fearing to attempt.",
+          "zh": "我们的疑虑是叛徒，/ 使我们因为不敢尝试，/ 而失去本可以赢得的好处。",
+          "de": "Unsre Zweifel sind Verräter / Und lassen uns das Gute oft verlieren, das wir gewinnen könnten, / Weil wir den Versuch fürchten."
+        },
+        "source": {
+          "work": "Measure for Measure",
+          "creator": "William Shakespeare",
+          "year": 1604,
+          "locator": "Act I, Scene 4"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "doubt",
+    "certainty"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "labyrinth"
+  }
+}

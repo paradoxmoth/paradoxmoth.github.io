@@ -1,0 +1,66 @@
+{
+  "date": "2027-03-27",
+  "question": {
+    "en": "Can we ever really know ourselves?",
+    "zh": "我们真的能认识自己吗？",
+    "de": "Können wir uns selbst je wirklich kennen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "It is the hardest knowledge, and it can be won.",
+      "zh": "这是最难得的认识，但可以得到。",
+      "de": "Es ist das schwerste Wissen, aber man kann es erlangen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "He who knows other men is discerning; he who knows himself is intelligent.",
+          "zh": "知人者智，自知者明。",
+          "de": "Wer andere kennt, ist klug; wer sich selbst kennt, ist erleuchtet."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第三十三章",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We stand too close to see ourselves whole.",
+      "zh": "我们离自己太近，看不见全貌。",
+      "de": "Wir stehen uns zu nah, um uns ganz zu sehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "I cannot see the true face of Mount Lu / only because I am inside the mountain.",
+          "zh": "不识庐山真面目，只缘身在此山中。",
+          "de": "Das wahre Gesicht des Lu-Berges erkenne ich nicht, / nur weil ich selbst mitten in ihm bin."
+        },
+        "source": {
+          "work": "题西林壁 (Written on the Wall of Xilin Temple)",
+          "creator": "苏轼 Su Shi",
+          "year": 1084
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "self-knowledge"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "labyrinth"
+  }
+}

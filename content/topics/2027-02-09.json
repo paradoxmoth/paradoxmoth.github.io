@@ -1,0 +1,70 @@
+{
+  "date": "2027-02-09",
+  "question": {
+    "en": "Do we owe our parents obedience?",
+    "zh": "我们应当听从父母吗？",
+    "de": "Schulden wir unseren Eltern Gehorsam?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Those who raised us have earned the right to be heeded.",
+      "zh": "养育我们的人，有资格要求我们听从。",
+      "de": "Wer uns großgezogen hat, darf erwarten, dass wir hören."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Children, obey your parents in the Lord: for this is right.",
+          "zh": "你们作儿女的，要在主里听从父母，这是理所当然的。",
+          "de": "Ihr Kinder, seid gehorsam euren Eltern in dem HERRN, denn das ist billig."
+        },
+        "source": {
+          "work": "Epistle to the Ephesians",
+          "creator": "Bible",
+          "locator": "6:1",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Children come through their parents; they do not belong to them.",
+      "zh": "孩子经由父母而来，却不属于父母。",
+      "de": "Kinder kommen durch ihre Eltern, aber sie gehören ihnen nicht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Your children are not your children. / They are the sons and daughters of Life's longing for itself.",
+          "zh": "你们的孩子并不是你们的孩子。/ 他们是生命渴望延续自身而生的儿女。",
+          "de": "Eure Kinder sind nicht eure Kinder. / Sie sind die Söhne und Töchter des Verlangens, das das Leben nach sich selbst hat."
+        },
+        "source": {
+          "work": "The Prophet",
+          "creator": "Kahlil Gibran",
+          "year": 1923,
+          "locator": "On Children"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "family",
+    "freedom"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "oak"
+  }
+}

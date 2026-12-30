@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-31",
+  "question": {
+    "en": "Can friendship survive distance?",
+    "zh": "友谊经得起距离吗？",
+    "de": "Übersteht Freundschaft die Entfernung?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Someone who understands us is near wherever they are.",
+      "zh": "懂我们的人，无论在哪里都很近。",
+      "de": "Wer uns versteht, ist uns nah, wo immer er ist."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "While a friend who knows my heart lives within the four seas, / the ends of the earth are like next door.",
+          "zh": "海内存知己，天涯若比邻。",
+          "de": "Lebt nur ein Freund, der mein Herz kennt, zwischen den vier Meeren, / so ist das Ende der Welt wie nebenan."
+        },
+        "source": {
+          "work": "送杜少府之任蜀州 (Farewell to Prefect Du)",
+          "creator": "王勃 Wang Bo"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Friendship lives on shared days, and distance uses them up.",
+      "zh": "友谊靠共同度过的日子维持，而距离会耗尽它。",
+      "de": "Freundschaft lebt von gemeinsamen Tagen, und Entfernung zehrt sie auf."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "But if the absence is lasting, it seems actually to make men forget their friendship; hence the saying 'out of sight, out of mind'.",
+          "zh": "但如果分离持续太久，似乎真的会使人忘记友谊；所以俗话说“眼不见，心不念”。",
+          "de": "Dauert die Abwesenheit aber lange, so scheint sie die Freundschaft wirklich vergessen zu machen; daher das Wort: „Aus den Augen, aus dem Sinn.“"
+        },
+        "source": {
+          "work": "Nicomachean Ethics",
+          "creator": "Aristotle",
+          "locator": "VIII.5, 1157b",
+          "translation": {
+            "en": "W. D. Ross"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "friendship",
+    "distance"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "bridge"
+  }
+}

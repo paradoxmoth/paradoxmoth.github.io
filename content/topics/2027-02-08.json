@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-08",
+  "question": {
+    "en": "Were things better in the past?",
+    "zh": "过去真的比现在好吗？",
+    "de": "War früher alles besser?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What is gone shows us what we have since lost.",
+      "zh": "逝去的日子让我们看清后来失去了什么。",
+      "de": "Das Vergangene zeigt uns, was wir seither verloren haben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "cómo, a nuestro parecer, / cualquiera tiempo pasado / fue mejor.",
+        "text": {
+          "en": "how, as it seems to us, / any time gone by / was better.",
+          "zh": "在我们看来，/ 任何逝去的时光 / 都更美好。",
+          "de": "wie, so scheint es uns, / jede vergangene Zeit / besser war."
+        },
+        "source": {
+          "work": "Coplas por la muerte de su padre",
+          "creator": "Jorge Manrique",
+          "locator": "I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The best time to live in is the one we have.",
+      "zh": "最好的时代，就是我们所处的时代。",
+      "de": "Die beste Zeit ist die, in der wir leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Prisca iuvent alios: ego me nunc denique natum / gratulor: haec aetas moribus apta meis.",
+        "text": {
+          "en": "Let ancient times please others; I congratulate myself on being born only now: this age suits my ways.",
+          "zh": "让别人去喜爱古代吧；我庆幸自己生在当下：这个时代正合我意。",
+          "de": "Mag das Alte anderen gefallen; ich preise mich glücklich, erst jetzt geboren zu sein: Diese Zeit passt zu mir."
+        },
+        "source": {
+          "work": "Ars amatoria",
+          "creator": "Ovid",
+          "locator": "III.121–122"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "the past",
+    "nostalgia"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "hourglass"
+  }
+}

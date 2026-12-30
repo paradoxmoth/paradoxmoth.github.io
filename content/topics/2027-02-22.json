@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-22",
+  "question": {
+    "en": "Does luck matter more than effort?",
+    "zh": "运气比努力更重要吗？",
+    "de": "Zählt Glück mehr als Anstrengung?"
+  },
+  "pro": {
+    "claim": {
+      "en": "When the moment turns against us, even heroes are helpless.",
+      "zh": "时运不济时，英雄也无能为力。",
+      "de": "Wendet sich das Blatt, sind selbst Helden machtlos."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "When the hour is right, heaven and earth join their strength to yours; / when fortune is gone, even a hero is not free.",
+          "zh": "时来天地皆同力，运去英雄不自由。",
+          "de": "Kommt die rechte Stunde, helfen Himmel und Erde mit; / ist das Glück dahin, ist selbst der Held nicht frei."
+        },
+        "source": {
+          "work": "筹笔驿 (Choubi Post)",
+          "creator": "罗隐 Luo Yin"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Luck visits everyone, but only the ready notice it.",
+      "zh": "运气会光顾每个人，但只有准备好的人看得见。",
+      "de": "Das Glück besucht jeden, doch nur wer bereit ist, bemerkt es."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Dans les champs de l'observation le hasard ne favorise que les esprits préparés.",
+        "text": {
+          "en": "In the fields of observation, chance favours only the prepared mind.",
+          "zh": "在观察的领域里，机遇只偏爱有准备的头脑。",
+          "de": "Auf dem Gebiet der Beobachtung begünstigt der Zufall nur den vorbereiteten Geist."
+        },
+        "source": {
+          "work": "Discours, Faculté des sciences de Lille",
+          "creator": "Louis Pasteur",
+          "year": 1854,
+          "locator": "7 décembre 1854"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "luck",
+    "effort"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "orrery"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2027-03-04",
+  "question": {
+    "en": "Is it better to lead than to follow?",
+    "zh": "领头比跟随更好吗？",
+    "de": "Ist es besser zu führen, als zu folgen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Better to shape a small thing than to be lost in a large one.",
+      "zh": "与其在大事中被淹没，不如在小事上做主。",
+      "de": "Lieber Kleines gestalten, als im Großen untergehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "For my part, I had rather be the first man among these fellows than the second man in Rome.",
+          "zh": "就我而言，我宁愿在这些人当中做第一，也不愿在罗马做第二。",
+          "de": "Ich für mein Teil wäre lieber der Erste unter diesen Leuten als der Zweite in Rom."
+        },
+        "source": {
+          "work": "Parallel Lives: Caesar",
+          "creator": "Plutarch",
+          "locator": "11",
+          "translation": {
+            "en": "John Dryden (ed.), rev. A. H. Clough"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who do not push to the front are the ones others trust.",
+      "zh": "不争先的人，反而最受信任。",
+      "de": "Wer sich nicht vordrängt, dem vertrauen die anderen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Not daring to be first in the world, one can become the leader of all vessels.",
+          "zh": "不敢为天下先，故能成器长。",
+          "de": "Wer nicht wagt, der Welt voran zu sein, kann Haupt aller Dinge werden."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第六十七章"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "leadership",
+    "humility"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "honeybee"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-26",
+  "question": {
+    "en": "Can art change the world?",
+    "zh": "艺术能改变世界吗？",
+    "de": "Kann Kunst die Welt verändern?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Those who shape how we imagine also shape how we live.",
+      "zh": "塑造我们想象的人，也在塑造我们的生活。",
+      "de": "Wer unsere Vorstellungskraft formt, formt auch unser Leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Poets are the unacknowledged legislators of the world.",
+          "zh": "诗人是世间未经公认的立法者。",
+          "de": "Dichter sind die nicht anerkannten Gesetzgeber der Welt."
+        },
+        "source": {
+          "work": "A Defence of Poetry",
+          "creator": "Percy Bysshe Shelley",
+          "year": 1840
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Art owes the world nothing, and that is its freedom.",
+      "zh": "艺术不欠世界什么，这正是它的自由。",
+      "de": "Kunst schuldet der Welt nichts, und gerade das ist ihre Freiheit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "All art is quite useless.",
+          "zh": "一切艺术都是毫无用处的。",
+          "de": "Alle Kunst ist völlig nutzlos."
+        },
+        "source": {
+          "work": "The Picture of Dorian Gray",
+          "creator": "Oscar Wilde",
+          "year": 1891,
+          "locator": "Preface"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "art",
+    "society"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "book"
+  }
+}

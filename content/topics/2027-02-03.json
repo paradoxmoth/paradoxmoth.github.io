@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-03",
+  "question": {
+    "en": "Does travel change us?",
+    "zh": "旅行会改变我们吗？",
+    "de": "Verändert uns das Reisen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Away from home, we learn what no classroom could teach.",
+      "zh": "离开家，才能学到课堂上学不到的东西。",
+      "de": "In der Fremde lernen wir, was kein Klassenzimmer lehrt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "The best education for a clever person is found in travel.",
+          "zh": "聪明人最好的教育，是在旅行中得到的。",
+          "de": "Die beste Bildung findet ein gescheiter Mensch auf Reisen."
+        },
+        "source": {
+          "work": "Wilhelm Meisters Lehrjahre",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1795,
+          "locator": "Fünftes Buch, Zweites Kapitel"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We take ourselves along wherever we go.",
+      "zh": "无论走到哪里，我们都带着自己。",
+      "de": "Wohin wir auch gehen, wir nehmen uns selbst mit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Caelum non animum mutant qui trans mare currunt.",
+        "text": {
+          "en": "Those who hurry across the sea change their sky, not their soul.",
+          "zh": "匆匆渡海的人，换的是天空，不是心灵。",
+          "de": "Wer übers Meer eilt, wechselt den Himmel, nicht die Seele."
+        },
+        "source": {
+          "work": "Epistles",
+          "creator": "Horace",
+          "locator": "I.11.27"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "travel",
+    "change"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "lighthouse"
+  }
+}

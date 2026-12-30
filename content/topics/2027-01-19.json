@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-19",
+  "question": {
+    "en": "Do appearances deceive us?",
+    "zh": "外表会欺骗我们吗？",
+    "de": "Trügt der Schein?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What a face shows and what it hides are often two different things.",
+      "zh": "一张脸所显露的和所隐藏的，常常是两回事。",
+      "de": "Was ein Gesicht zeigt und was es verbirgt, ist oft zweierlei."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Non semper ea sunt quae videntur; decipit / frons prima multos.",
+        "text": {
+          "en": "Things are not always what they seem; the first look deceives many.",
+          "zh": "事物并不总是它看起来的样子；第一眼的印象欺骗了许多人。",
+          "de": "Die Dinge sind nicht immer, was sie scheinen; der erste Anblick täuscht viele."
+        },
+        "source": {
+          "work": "Fabulae",
+          "creator": "Phaedrus",
+          "locator": "IV.2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The surface tells us a great deal, if we bother to look.",
+      "zh": "只要肯认真看，表面就能告诉我们很多。",
+      "de": "Die Oberfläche verrät viel, wenn man nur hinsieht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "It is only shallow people who do not judge by appearances.",
+          "zh": "只有浅薄的人才不以外表来判断。",
+          "de": "Nur oberflächliche Menschen urteilen nicht nach dem Äußeren."
+        },
+        "source": {
+          "work": "The Picture of Dorian Gray",
+          "creator": "Oscar Wilde",
+          "year": 1890,
+          "locator": "Chapter 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "appearance",
+    "judgment"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "masks"
+  }
+}

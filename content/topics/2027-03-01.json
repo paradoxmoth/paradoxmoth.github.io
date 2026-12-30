@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-01",
+  "question": {
+    "en": "Is a good start half the work?",
+    "zh": "好的开始是成功的一半吗？",
+    "de": "Ist frisch gewagt schon halb gewonnen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The hardest step is the first one.",
+      "zh": "最难的一步是第一步。",
+      "de": "Der schwerste Schritt ist der erste."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Dimidium facti, qui coepit, habet; sapere aude, / incipe.",
+        "text": {
+          "en": "He who has begun has half the deed done; dare to be wise; begin!",
+          "zh": "开了头，事情就完成了一半；要敢于明智；开始吧！",
+          "de": "Wer begonnen hat, hat schon die Hälfte getan; wage es, weise zu sein; fang an!"
+        },
+        "source": {
+          "work": "Epistles",
+          "creator": "Horace",
+          "locator": "I.2.40–41"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Starting is easy; few are still there at the end.",
+      "zh": "开头容易，能走到最后的却很少。",
+      "de": "Anfangen ist leicht; am Ende sind nur noch wenige da."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "There is none who does not begin, but few who can carry it to the end.",
+          "zh": "靡不有初，鲜克有终。",
+          "de": "Keiner, der nicht begänne, doch wenige, die es zu Ende bringen."
+        },
+        "source": {
+          "work": "诗经 (Book of Songs)",
+          "creator": "佚名 Anonymous",
+          "locator": "大雅·荡"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "beginnings",
+    "perseverance"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "staircase"
+  }
+}

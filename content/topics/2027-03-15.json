@@ -1,0 +1,70 @@
+{
+  "date": "2027-03-15",
+  "question": {
+    "en": "Should we listen to our fears?",
+    "zh": "我们应该听从自己的恐惧吗？",
+    "de": "Sollen wir auf unsere Ängste hören?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Fear sees danger while there is still time to step aside.",
+      "zh": "恐惧能在还来得及避开时看见危险。",
+      "de": "Angst sieht die Gefahr, solange man noch ausweichen kann."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "A prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished.",
+          "zh": "通达人见祸藏躲；愚蒙人前往受害。",
+          "de": "Der Kluge sieht das Unglück und verbirgt sich; die Unverständigen gehen hindurch und werden beschädigt."
+        },
+        "source": {
+          "work": "Proverbs",
+          "creator": "Bible",
+          "locator": "22:3",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Fear makes us suffer everything twice, or a thousand times.",
+      "zh": "恐惧让我们把一切痛苦受上两遍，甚至一千遍。",
+      "de": "Angst lässt uns alles zweimal erleiden, oder tausendmal."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Cowards die many times before their deaths; / The valiant never taste of death but once.",
+          "zh": "懦夫在死之前已经死过许多次；/ 勇士一生只尝一次死亡的滋味。",
+          "de": "Der Feige stirbt schon vielmal, eh' er stirbt; / Der Tapfre kostet einmal nur den Tod."
+        },
+        "source": {
+          "work": "Julius Caesar",
+          "creator": "William Shakespeare",
+          "year": 1599,
+          "locator": "Act II, Scene 2"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "fear",
+    "courage"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "lighthouse"
+  }
+}

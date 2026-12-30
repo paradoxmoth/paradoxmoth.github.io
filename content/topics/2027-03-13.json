@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-13",
+  "question": {
+    "en": "Does genius need a touch of madness?",
+    "zh": "天才需要一点疯狂吗？",
+    "de": "Braucht Genie ein wenig Wahnsinn?"
+  },
+  "pro": {
+    "claim": {
+      "en": "No one breaks new ground by staying entirely reasonable.",
+      "zh": "完全循规蹈矩的人，开辟不了新天地。",
+      "de": "Wer ganz vernünftig bleibt, betritt kein Neuland."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Nullum magnum ingenium sine mixtura dementiae fuit.",
+        "text": {
+          "en": "There has never been a great mind without a touch of madness.",
+          "zh": "从来没有哪个伟大的心灵不带一点疯狂。",
+          "de": "Nie gab es einen großen Geist ohne eine Beimischung von Wahnsinn."
+        },
+        "source": {
+          "work": "De tranquillitate animi",
+          "creator": "Seneca",
+          "locator": "17.10"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Great work takes a clear and steady head.",
+      "zh": "伟大的作品需要清醒而稳定的头脑。",
+      "de": "Große Werke verlangen einen klaren und ruhigen Kopf."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "the greatest wits, on the contrary, will ever be found to be the sanest writers",
+          "zh": "恰恰相反，最伟大的才智之士，总会被发现是最清醒的作家",
+          "de": "die größten Geister erweisen sich im Gegenteil stets als die gesündesten Schriftsteller"
+        },
+        "source": {
+          "work": "Last Essays of Elia: Sanity of True Genius",
+          "creator": "Charles Lamb",
+          "year": 1833
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "genius",
+    "madness"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "masks"
+  }
+}

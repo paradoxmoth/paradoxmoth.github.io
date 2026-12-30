@@ -1,0 +1,68 @@
+{
+  "date": "2027-03-24",
+  "question": {
+    "en": "Is politeness a kind of lie?",
+    "zh": "礼貌是一种谎言吗？",
+    "de": "Ist Höflichkeit eine Art Lüge?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Polite words often hide what we really think.",
+      "zh": "客气话常常掩盖真实的想法。",
+      "de": "Höfliche Worte verbergen oft, was wir wirklich denken."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "In German, one lies when one is polite.",
+          "zh": "在德语里，人一客气就是在撒谎。",
+          "de": "Im Deutschen lügt man, wenn man höflich ist."
+        },
+        "source": {
+          "work": "Faust. Der Tragödie zweiter Teil",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1832,
+          "locator": "V. 6771"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Good manners are how we make room for each other.",
+      "zh": "礼貌是我们为彼此留出的空间。",
+      "de": "Gute Manieren schaffen Raum füreinander."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "In practising the rules of propriety, a natural ease is to be prized.",
+          "zh": "礼之用，和为贵。",
+          "de": "Beim Üben der Sitte ist die Harmonie das Wertvollste."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "有子 Youzi",
+          "locator": "学而 1.12",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "politeness",
+    "honesty"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "masks"
+  }
+}

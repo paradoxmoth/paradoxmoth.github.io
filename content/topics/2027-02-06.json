@@ -1,0 +1,63 @@
+{
+  "date": "2027-02-06",
+  "question": {
+    "en": "Is there no place like home?",
+    "zh": "世上没有比家更好的地方吗？",
+    "de": "Ist es zu Hause am schönsten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "However far we go, one place keeps calling us back.",
+      "zh": "走得再远，总有一个地方在召唤我们回去。",
+      "de": "So weit wir auch gehen, ein Ort ruft uns immer zurück."
+    },
+    "quotes": [
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "There's no place like home.",
+          "zh": "没有任何地方比得上家。",
+          "de": "Zu Hause ist es doch am schönsten."
+        },
+        "source": {
+          "work": "The Wizard of Oz",
+          "creator": "Victor Fleming",
+          "year": 1939
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Home is not a place; it is wherever the heart is at ease.",
+      "zh": "家不是一个地方；心安的地方就是家。",
+      "de": "Heimat ist kein Ort, sondern dort, wo das Herz Ruhe findet."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Wherever this heart finds peace, there is my home.",
+          "zh": "此心安处是吾乡。",
+          "de": "Wo dieses Herz Frieden findet, da ist meine Heimat."
+        },
+        "source": {
+          "work": "定风波·南海归赠王定国侍人寓娘",
+          "creator": "苏轼 Su Shi"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "home",
+    "belonging"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

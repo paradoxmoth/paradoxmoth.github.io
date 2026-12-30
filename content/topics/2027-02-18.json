@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-18",
+  "question": {
+    "en": "Does failure teach us more than success?",
+    "zh": "失败教给我们的，比成功更多吗？",
+    "de": "Lehrt uns das Scheitern mehr als der Erfolg?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We only take apart what went wrong.",
+      "zh": "只有出了错，我们才会认真拆开来看。",
+      "de": "Nur was schiefging, nehmen wir auseinander."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "We learn wisdom from failure much more than from success.",
+          "zh": "我们从失败中学到的智慧，远比从成功中学到的多。",
+          "de": "Aus dem Scheitern lernen wir weit mehr Weisheit als aus dem Erfolg."
+        },
+        "source": {
+          "work": "Self-Help",
+          "creator": "Samuel Smiles",
+          "year": 1859,
+          "locator": "Chapter XI"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "One success opens the door to the next.",
+      "zh": "一次成功会打开下一扇门。",
+      "de": "Ein Erfolg öffnet die Tür zum nächsten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Rien ne réussit comme le succès.",
+        "text": {
+          "en": "Nothing succeeds like success.",
+          "zh": "没有什么比成功更能带来成功。",
+          "de": "Nichts ist so erfolgreich wie der Erfolg."
+        },
+        "source": {
+          "work": "Ange Pitou",
+          "creator": "Alexandre Dumas",
+          "year": 1851
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "failure",
+    "learning"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "oak"
+  }
+}

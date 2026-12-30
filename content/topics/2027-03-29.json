@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-29",
+  "question": {
+    "en": "Does happiness depend more on us than on our circumstances?",
+    "zh": "幸福更取决于自己，而不是境遇吗？",
+    "de": "Hängt Glück mehr von uns ab als von den Umständen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "The same day can be good or bad, depending on who lives it.",
+      "zh": "同样的一天是好是坏，取决于过它的人。",
+      "de": "Derselbe Tag kann gut oder schlecht sein, je nachdem, wer ihn lebt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The mind is its own place, and in itself / Can make a Heaven of Hell, a Hell of Heaven.",
+          "zh": "心灵自有它的天地，在它自身里面，/ 能把地狱变成天堂，把天堂变成地狱。",
+          "de": "Der Geist ist sein eigener Ort und kann in sich / Aus der Hölle einen Himmel machen, aus dem Himmel eine Hölle."
+        },
+        "source": {
+          "work": "Paradise Lost",
+          "creator": "John Milton",
+          "year": 1667,
+          "locator": "Book I"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "It is easy to praise a calm mind from inside a warm house.",
+      "zh": "住在温暖的屋子里，当然容易赞美平静的心。",
+      "de": "Im warmen Haus lässt sich leicht die Gelassenheit loben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Behind the vermilion gates, wine and meat go to waste; / on the road lie the bones of the frozen dead.",
+          "zh": "朱门酒肉臭，路有冻死骨。",
+          "de": "Hinter roten Toren verderben Wein und Fleisch; / am Weg liegen die Gebeine der Erfrorenen."
+        },
+        "source": {
+          "work": "自京赴奉先县咏怀五百字",
+          "creator": "杜甫 Du Fu",
+          "year": 755
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "happiness",
+    "circumstance"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "dome"
+  }
+}

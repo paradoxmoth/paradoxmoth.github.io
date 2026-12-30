@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-25",
+  "question": {
+    "en": "Is caution better than courage?",
+    "zh": "谨慎比勇敢更好吗？",
+    "de": "Ist Vorsicht besser als Mut?"
+  },
+  "pro": {
+    "claim": {
+      "en": "You can only be brave again tomorrow if you survive today.",
+      "zh": "今天活下来，明天才有机会再勇敢。",
+      "de": "Nur wer heute überlebt, kann morgen wieder mutig sein."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The better part of valour is discretion; in the which better part I have saved my life.",
+          "zh": "勇敢的精华在于谨慎；靠着这点精华，我救了自己一命。",
+          "de": "Der bessere Teil der Tapferkeit ist Vorsicht; und dieser bessere Teil hat mir das Leben gerettet."
+        },
+        "source": {
+          "work": "Henry IV, Part 1",
+          "creator": "William Shakespeare",
+          "year": 1597,
+          "locator": "Act V, Scene 4"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Good fortune goes to those who step forward.",
+      "zh": "好运属于敢于向前的人。",
+      "de": "Das Glück gehört denen, die vortreten."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Audentis Fortuna iuvat.",
+        "text": {
+          "en": "Fortune favours the bold.",
+          "zh": "命运眷顾勇者。",
+          "de": "Den Mutigen hilft das Glück."
+        },
+        "source": {
+          "work": "Aeneid",
+          "creator": "Virgil",
+          "locator": "X.284"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "courage",
+    "prudence"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "lighthouse"
+  }
+}

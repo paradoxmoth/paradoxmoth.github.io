@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-21",
+  "question": {
+    "en": "Is ignorance bliss?",
+    "zh": "无知是福吗？",
+    "de": "Ist Unwissenheit ein Segen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Some knowledge only brings sorrow forward.",
+      "zh": "有些事知道了，只会让痛苦提前到来。",
+      "de": "Manches Wissen lässt den Kummer nur früher beginnen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "where ignorance is bliss, / 'Tis folly to be wise.",
+          "zh": "既然无知便是福，/ 聪明反倒是愚蠢。",
+          "de": "wo Unwissenheit ein Segen ist, / Ist es Torheit, weise zu sein."
+        },
+        "source": {
+          "work": "Ode on a Distant Prospect of Eton College",
+          "creator": "Thomas Gray",
+          "year": 1747
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A life we never question is not fully ours.",
+      "zh": "从不追问的人生，不算真正属于自己。",
+      "de": "Ein Leben, das wir nie befragen, gehört uns nicht ganz."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "The life which is unexamined is not worth living.",
+          "zh": "未经审视的人生不值得过。",
+          "de": "Ein Leben ohne Prüfung ist nicht lebenswert."
+        },
+        "source": {
+          "work": "Apology",
+          "creator": "Plato",
+          "locator": "38a",
+          "translation": {
+            "en": "Benjamin Jowett"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "knowledge",
+    "happiness"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

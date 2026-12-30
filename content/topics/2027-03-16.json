@@ -1,0 +1,68 @@
+{
+  "date": "2027-03-16",
+  "question": {
+    "en": "Should friends tell us when we are wrong?",
+    "zh": "朋友应该指出我们的错误吗？",
+    "de": "Sollen Freunde uns sagen, wenn wir falschliegen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Someone who only agrees with us is not looking after us.",
+      "zh": "只会附和我们的人，并不是真的关心我们。",
+      "de": "Wer uns immer nur zustimmt, sorgt sich nicht um uns."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Opposition is true friendship.",
+          "zh": "反对才是真正的友谊。",
+          "de": "Widerspruch ist wahre Freundschaft."
+        },
+        "source": {
+          "work": "The Marriage of Heaven and Hell",
+          "creator": "William Blake",
+          "year": 1790,
+          "locator": "A Memorable Fancy"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Say it once, kindly, and then let it be.",
+      "zh": "好好说一次，然后就放下。",
+      "de": "Sag es einmal, freundlich, und lass es dann gut sein."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Faithfully admonish your friend, and skillfully lead him on. If you find him impracticable, stop. Do not disgrace yourself.",
+          "zh": "忠告而善道之，不可则止，毋自辱焉。",
+          "de": "Ermahne deinen Freund aufrichtig und leite ihn mit Geschick. Geht es nicht, so hör auf. Mach dir keine Schande."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "颜渊 12.23",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "friendship",
+    "honesty"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "bridge"
+  }
+}

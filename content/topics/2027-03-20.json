@@ -1,0 +1,62 @@
+{
+  "date": "2027-03-20",
+  "question": {
+    "en": "Is spring more beautiful than autumn?",
+    "zh": "春天比秋天更美吗？",
+    "de": "Ist der Frühling schöner als der Herbst?"
+  },
+  "pro": {
+    "claim": {
+      "en": "In spring, everything arrives at once.",
+      "zh": "春天里，一切同时到来。",
+      "de": "Im Frühling kommt alles auf einmal."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Anyone can recognise the face of the east wind: / ten thousand purples, a thousand reds, all of it spring.",
+          "zh": "等闲识得东风面，万紫千红总是春。",
+          "de": "Leicht erkennt man das Gesicht des Ostwinds: / Zehntausend Violett und tausend Rot, und alles ist Frühling."
+        },
+        "source": {
+          "work": "春日 (Spring Day)",
+          "creator": "朱熹 Zhu Xi"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Autumn is clear where spring is only loud.",
+      "zh": "春天只是热闹，秋天却是清朗。",
+      "de": "Der Herbst ist klar, wo der Frühling nur laut ist."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Since ancient times autumn has been mourned as desolate; / I say an autumn day is better than a spring morning.",
+          "zh": "自古逢秋悲寂寥，我言秋日胜春朝。",
+          "de": "Seit alters beklagt man im Herbst die Einsamkeit; / ich sage, ein Herbsttag ist besser als ein Frühlingsmorgen."
+        },
+        "source": {
+          "work": "秋词 (Autumn Song)",
+          "creator": "刘禹锡 Liu Yuxi"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "spring",
+    "autumn"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "dandelion"
+  }
+}

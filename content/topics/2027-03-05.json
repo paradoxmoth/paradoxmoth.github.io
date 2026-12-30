@@ -1,0 +1,64 @@
+{
+  "date": "2027-03-05",
+  "question": {
+    "en": "May we sacrifice one person to save many?",
+    "zh": "可以牺牲一个人去救许多人吗？",
+    "de": "Darf man einen opfern, um viele zu retten?"
+  },
+  "pro": {
+    "claim": {
+      "en": "When every choice costs lives, the smaller loss is right.",
+      "zh": "当每种选择都要付出生命，损失较小的才是对的。",
+      "de": "Wenn jede Wahl Leben kostet, ist der kleinere Verlust richtig."
+    },
+    "quotes": [
+      {
+        "kind": "film",
+        "originalLang": "en",
+        "text": {
+          "en": "Logic clearly dictates that the needs of the many outweigh the needs of the few.",
+          "zh": "逻辑清楚地表明，多数人的需要重于少数人的需要。",
+          "de": "Die Logik gebietet eindeutig, dass das Wohl der vielen schwerer wiegt als das Wohl der wenigen."
+        },
+        "source": {
+          "work": "Star Trek II: The Wrath of Khan",
+          "creator": "Nicholas Meyer",
+          "year": 1982
+        },
+        "publicDomain": false
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Some things we must not do, whatever they would win us.",
+      "zh": "有些事，无论能换来什么都不可以做。",
+      "de": "Manches dürfen wir nicht tun, was immer es einbrächte."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "They would not have committed one unrighteous act, or put to death one innocent person, even to gain the whole world.",
+          "zh": "行一不义，杀一不辜，而得天下，皆不为也。",
+          "de": "Eine einzige Ungerechtigkeit begehen oder einen einzigen Unschuldigen töten, um die Welt zu gewinnen: Das hätte keiner von ihnen getan."
+        },
+        "source": {
+          "work": "孟子 (Mencius)",
+          "creator": "孟子 Mencius",
+          "locator": "公孙丑上"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "sacrifice",
+    "ethics"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

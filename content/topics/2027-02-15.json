@@ -1,0 +1,68 @@
+{
+  "date": "2027-02-15",
+  "question": {
+    "en": "Is love blind?",
+    "zh": "爱情是盲目的吗？",
+    "de": "Macht Liebe blind?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Lovers miss what everyone else can see.",
+      "zh": "恋人看不见旁人都看得见的东西。",
+      "de": "Verliebte übersehen, was alle anderen sehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "But love is blind, and lovers cannot see / The pretty follies that themselves commit",
+          "zh": "可是恋爱是盲目的，/ 恋人们瞧不见他们自己所干的傻事",
+          "de": "Doch Liebe ist blind, und Liebende sehen nicht / Die hübschen Torheiten, die sie selbst begehen"
+        },
+        "source": {
+          "work": "The Merchant of Venice",
+          "creator": "William Shakespeare",
+          "year": 1596,
+          "locator": "Act II, Scene 6",
+          "translation": {
+            "zh": "朱生豪"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Love sees more clearly than indifference does.",
+      "zh": "爱比冷漠看得更清楚。",
+      "de": "Liebe sieht klarer als Gleichgültigkeit."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Les poètes n'ont donc pas raison de nous dépeindre l'amour comme un aveugle ; il faut lui ôter son bandeau, et lui rendre désormais la jouissance de ses yeux.",
+        "text": {
+          "en": "The poets are therefore wrong to paint love for us as blind; we must take off its blindfold and give it back the joy of its eyes.",
+          "zh": "所以诗人把爱神画成盲人是不对的；我们应当取下他的眼罩，让他重新享有自己的眼睛。",
+          "de": "Die Dichter haben also nicht recht, uns die Liebe als blind zu malen; man muss ihr die Binde abnehmen und ihr die Freude ihrer Augen zurückgeben."
+        },
+        "source": {
+          "work": "Discours sur les passions de l'amour",
+          "creator": "Blaise Pascal (attributed)"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "love",
+    "perception"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

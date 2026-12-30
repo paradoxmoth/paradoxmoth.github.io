@@ -1,0 +1,67 @@
+{
+  "date": "2027-03-30",
+  "question": {
+    "en": "Is a short, brilliant life better than a long, quiet one?",
+    "zh": "短暂而辉煌的人生，胜过漫长而平静的人生吗？",
+    "de": "Ist ein kurzes, glanzvolles Leben besser als ein langes, stilles?"
+  },
+  "pro": {
+    "claim": {
+      "en": "One hour fully lived can outweigh years half asleep.",
+      "zh": "充分活过的一小时，胜过半睡半醒的许多年。",
+      "de": "Eine ganz gelebte Stunde wiegt Jahre im Halbschlaf auf."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "One crowded hour of glorious life / Is worth an age without a name.",
+          "zh": "充满光荣的一小时，/ 抵得上默默无闻的一生。",
+          "de": "Eine erfüllte Stunde ruhmreichen Lebens / Ist ein ganzes Zeitalter ohne Namen wert."
+        },
+        "source": {
+          "work": "The Call",
+          "creator": "Thomas Osbert Mordaunt",
+          "year": 1791
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Glory is no use to the dead.",
+      "zh": "荣耀对死者毫无用处。",
+      "de": "Den Toten nützt der Ruhm nichts."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead.",
+          "zh": "我宁愿活在世上，在穷人家里当雇工，也不愿在死人中间做王中之王。",
+          "de": "Lieber wäre ich Knecht im Haus eines armen Mannes und am Leben als König der Könige unter den Toten."
+        },
+        "source": {
+          "work": "Odyssey",
+          "creator": "Homer",
+          "locator": "Book XI",
+          "translation": {
+            "en": "Samuel Butler"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "life",
+    "fame"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

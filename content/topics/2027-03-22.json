@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-22",
+  "question": {
+    "en": "Is it noble to die for one's country?",
+    "zh": "为国捐躯是高尚的吗？",
+    "de": "Ist es ehrenvoll, für sein Land zu sterben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Some things are worth more than one's own life.",
+      "zh": "有些东西比自己的生命更有价值。",
+      "de": "Manches ist mehr wert als das eigene Leben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Dulce et decorum est pro patria mori.",
+        "text": {
+          "en": "It is sweet and fitting to die for one's country.",
+          "zh": "为祖国而死，甜美而光荣。",
+          "de": "Süß und ehrenvoll ist es, für das Vaterland zu sterben."
+        },
+        "source": {
+          "work": "Odes",
+          "creator": "Horace",
+          "locator": "III.2.13"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who praise such deaths have rarely seen one.",
+      "zh": "赞美这种死亡的人，很少亲眼见过。",
+      "de": "Wer solche Tode preist, hat selten einen gesehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "My friend, you would not tell with such high zest / To children ardent for some desperate glory, / The old Lie: Dulce et decorum est / Pro patria mori.",
+          "zh": "我的朋友，你就不会那样兴致勃勃地 / 向渴望壮烈荣光的孩子们讲述 / 那个古老的谎言：为祖国而死，/ 甜美而光荣。",
+          "de": "Mein Freund, du würdest nicht mit solchem Eifer / Kindern, die nach verzweifeltem Ruhm brennen, / Die alte Lüge erzählen: Dulce et decorum est / Pro patria mori."
+        },
+        "source": {
+          "work": "Dulce et Decorum Est",
+          "creator": "Wilfred Owen",
+          "year": 1920
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "war",
+    "duty"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "arch"
+  }
+}

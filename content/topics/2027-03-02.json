@@ -1,0 +1,63 @@
+{
+  "date": "2027-03-02",
+  "question": {
+    "en": "Can books be true friends?",
+    "zh": "书能成为真正的朋友吗？",
+    "de": "Können Bücher wahre Freunde sein?"
+  },
+  "pro": {
+    "claim": {
+      "en": "A book is there on every day, good or bad.",
+      "zh": "无论好日子坏日子，书都在身边。",
+      "de": "Ein Buch ist da, an guten wie an schlechten Tagen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Books are full of feeling, like old friends; / morning and evening, in sorrow and joy, they are close to me.",
+          "zh": "书卷多情似故人，晨昏忧乐每相亲。",
+          "de": "Bücher sind voller Gefühl wie alte Freunde; / morgens und abends, in Leid und Freude sind sie mir nah."
+        },
+        "source": {
+          "work": "观书 (Reading)",
+          "creator": "于谦 Yu Qian"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A page cannot look back at us.",
+      "zh": "书页不会回望我们。",
+      "de": "Eine Buchseite schaut nicht zurück."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Books are good enough in their own way, but they are a mighty bloodless substitute for life.",
+          "zh": "书自有书的好处，但用来代替生活，实在太没有血色。",
+          "de": "Bücher sind auf ihre Weise ganz gut, aber sie sind ein mächtig blutleerer Ersatz für das Leben."
+        },
+        "source": {
+          "work": "An Apology for Idlers",
+          "creator": "Robert Louis Stevenson",
+          "year": 1877
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "books",
+    "friendship"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "book"
+  }
+}

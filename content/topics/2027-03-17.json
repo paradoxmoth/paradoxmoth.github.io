@@ -1,0 +1,64 @@
+{
+  "date": "2027-03-17",
+  "question": {
+    "en": "Do the small things matter most?",
+    "zh": "小事最重要吗？",
+    "de": "Kommt es vor allem auf die kleinen Dinge an?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Every large thing was once a small one done well.",
+      "zh": "每件大事，都曾是一件做好了的小事。",
+      "de": "Alles Große war einmal etwas Kleines, das gut gemacht wurde."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The difficult things of the world must begin in what is easy; the great things of the world must begin in what is small.",
+          "zh": "天下难事，必作于易，天下大事，必作于细。",
+          "de": "Das Schwere der Welt muss im Leichten beginnen; das Große der Welt muss im Kleinen beginnen."
+        },
+        "source": {
+          "work": "道德经 (Tao Te Ching)",
+          "creator": "老子 Laozi",
+          "locator": "第六十三章"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who fuss over details miss the moment.",
+      "zh": "纠缠细节的人，会错过时机。",
+      "de": "Wer sich in Einzelheiten verliert, verpasst den Augenblick."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Great deeds do not dwell on small cautions; great courtesy does not shrink from small offences.",
+          "zh": "大行不顾细谨，大礼不辞小让。",
+          "de": "Große Taten achten nicht auf kleine Bedenken; große Höflichkeit scheut nicht den kleinen Verstoß."
+        },
+        "source": {
+          "work": "史记 (Records of the Grand Historian)",
+          "creator": "司马迁 Sima Qian",
+          "locator": "项羽本纪"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "detail",
+    "ambition"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "honeybee"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-12",
+  "question": {
+    "en": "Can curiosity go too far?",
+    "zh": "好奇心会过头吗？",
+    "de": "Kann Neugier zu weit gehen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Life is short, and there is no end to what we could find out.",
+      "zh": "生命有限，而可以探究的事没有尽头。",
+      "de": "Das Leben ist kurz, und was wir erforschen könnten, hat kein Ende."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "My life has a limit, but knowledge has none. To chase the limitless with what is limited is perilous!",
+          "zh": "吾生也有涯，而知也无涯。以有涯随无涯，殆已！",
+          "de": "Mein Leben hat eine Grenze, das Wissen aber hat keine. Mit dem Begrenzten dem Grenzenlosen nachzujagen, ist gefährlich!"
+        },
+        "source": {
+          "work": "庄子 (Zhuangzi)",
+          "creator": "庄周 Zhuangzi",
+          "locator": "养生主"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A mind that stops asking has started to fade.",
+      "zh": "不再发问的头脑，已经开始衰退。",
+      "de": "Ein Geist, der nicht mehr fragt, beginnt zu verblassen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Curiosity is one of the permanent and certain characteristicks of a vigorous intellect.",
+          "zh": "好奇心是旺盛智力永久而确凿的特征之一。",
+          "de": "Neugier ist eines der dauerhaften und sicheren Kennzeichen eines kräftigen Verstandes."
+        },
+        "source": {
+          "work": "The Rambler",
+          "creator": "Samuel Johnson",
+          "year": 1751,
+          "locator": "No. 103"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "curiosity",
+    "limits"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "labyrinth"
+  }
+}
