@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-29",
+  "question": {
+    "en": "Does time heal all wounds?",
+    "zh": "时间能治愈一切创伤吗？",
+    "de": "Heilt die Zeit alle Wunden?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Pain that seems endless today grows quiet with the years.",
+      "zh": "今天看似无尽的痛苦，会随岁月慢慢平息。",
+      "de": "Schmerz, der heute endlos scheint, wird mit den Jahren still."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Time is the great physician.",
+          "zh": "时间是伟大的医生。",
+          "de": "Die Zeit ist der große Arzt."
+        },
+        "source": {
+          "work": "Henrietta Temple",
+          "creator": "Benjamin Disraeli",
+          "year": 1837,
+          "locator": "Book VI, Chapter 9"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Real grief does not fade; it grows up with us.",
+      "zh": "真正的悲痛不会消退，只会和我们一起长大。",
+      "de": "Echter Kummer vergeht nicht; er wächst mit uns."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "They say that 'time assuages,'— / Time never did assuage; / An actual suffering strengthens, / As sinews do, with age.",
+          "zh": "人们说“时间会抚平”—— / 时间从未抚平过什么；/ 真正的痛苦随年岁变强，/ 就像筋骨一样。",
+          "de": "Man sagt, „die Zeit lindert“ – / Die Zeit hat nie gelindert; / Ein wahres Leiden wird stärker, / Wie Sehnen, mit dem Alter."
+        },
+        "source": {
+          "work": "Poems, Third Series",
+          "creator": "Emily Dickinson",
+          "year": 1896
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "time",
+    "grief"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "hourglass"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2027-03-11",
+  "question": {
+    "en": "Is consistency a virtue?",
+    "zh": "始终如一是美德吗？",
+    "de": "Ist Beständigkeit eine Tugend?"
+  },
+  "pro": {
+    "claim": {
+      "en": "No one can rely on a person who changes every day.",
+      "zh": "每天都在变的人，没有人能依靠。",
+      "de": "Auf einen Menschen, der sich täglich ändert, kann niemand bauen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "A man without constancy cannot be either a wizard or a doctor.",
+          "zh": "人而无恒，不可以作巫医。",
+          "de": "Ein Mensch ohne Beständigkeit taugt weder zum Schamanen noch zum Arzt."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "子路 13.22",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Changing your mind is often what thinking looks like.",
+      "zh": "改变看法，往往正是思考的样子。",
+      "de": "Seine Meinung zu ändern ist oft das, was Denken ausmacht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines.",
+          "zh": "愚蠢的一致是小心灵里的妖怪，受小政客、小哲学家和小牧师的崇拜。",
+          "de": "Törichte Konsequenz ist der Kobold kleiner Geister, angebetet von kleinen Staatsmännern, Philosophen und Theologen."
+        },
+        "source": {
+          "work": "Essays: Self-Reliance",
+          "creator": "Ralph Waldo Emerson",
+          "year": 1841
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "consistency",
+    "character"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "knot"
+  }
+}

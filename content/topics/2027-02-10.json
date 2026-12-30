@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-10",
+  "question": {
+    "en": "Is anger ever useful?",
+    "zh": "愤怒有用吗？",
+    "de": "Ist Zorn jemals nützlich?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Anger can see what patience has learned to overlook.",
+      "zh": "忍耐已学会视而不见的事，愤怒看得见。",
+      "de": "Zorn sieht, was die Geduld zu übersehen gelernt hat."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The tygers of wrath are wiser than the horses of instruction.",
+          "zh": "愤怒的老虎比受教的马更有智慧。",
+          "de": "Die Tiger des Zorns sind weiser als die Pferde der Belehrung."
+        },
+        "source": {
+          "work": "The Marriage of Heaven and Hell",
+          "creator": "William Blake",
+          "year": 1790,
+          "locator": "Proverbs of Hell"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "While we are angry, we are not ourselves.",
+      "zh": "愤怒的时候，我们已经不是自己。",
+      "de": "Solange wir zornig sind, sind wir nicht wir selbst."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Ira furor brevis est: animum rege, qui nisi paret, / imperat.",
+        "text": {
+          "en": "Anger is a brief madness: rule your spirit, for unless it obeys, it commands.",
+          "zh": "愤怒是短暂的疯狂：管住你的心，它若不服从，就会发号施令。",
+          "de": "Zorn ist ein kurzer Wahnsinn: Beherrsche dein Gemüt, denn gehorcht es nicht, so befiehlt es."
+        },
+        "source": {
+          "work": "Epistles",
+          "creator": "Horace",
+          "locator": "I.2.62–63"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "anger",
+    "reason"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

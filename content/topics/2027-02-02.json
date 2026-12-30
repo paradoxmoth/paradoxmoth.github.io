@@ -1,0 +1,70 @@
+{
+  "date": "2027-02-02",
+  "question": {
+    "en": "Does the end justify the means?",
+    "zh": "目的能证明手段正当吗？",
+    "de": "Heiligt der Zweck die Mittel?"
+  },
+  "pro": {
+    "claim": {
+      "en": "In the end, people are judged by what they achieved.",
+      "zh": "到头来，人们评判的是结果。",
+      "de": "Am Ende wird man nach dem beurteilt, was man erreicht hat."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Nelle azioni di tutti gli uomini, e massime de' Principi, dove non è giudizio a chi reclamare, si guarda al fine.",
+        "text": {
+          "en": "In the actions of all men, and especially of princes, which it is not prudent to challenge, one judges by the result.",
+          "zh": "对于所有人的行为，尤其是无法向法庭申诉的君主的行为，人们看的是结果。",
+          "de": "Bei den Handlungen aller Menschen, besonders der Fürsten, über die es kein Gericht gibt, sieht man auf das Ergebnis."
+        },
+        "source": {
+          "work": "Il Principe (The Prince)",
+          "creator": "Niccolò Machiavelli",
+          "year": 1532,
+          "locator": "Chapter XVIII",
+          "translation": {
+            "en": "W. K. Marriott"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The moment we use people as tools, the goal is already spoiled.",
+      "zh": "一旦把人当作工具，目的就已经变质了。",
+      "de": "Sobald wir Menschen als Werkzeug benutzen, ist das Ziel schon verdorben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "Act so that you treat humanity, both in your own person and in the person of everyone else, always at the same time as an end, never merely as a means.",
+          "zh": "你要这样行动：无论是对你自己，还是对任何他人，都始终同时把人当作目的，而绝不仅仅当作手段。",
+          "de": "Handle so, daß du die Menschheit, sowohl in deiner Person, als in der Person eines jeden andern, jederzeit zugleich als Zweck, niemals bloß als Mittel brauchest."
+        },
+        "source": {
+          "work": "Grundlegung zur Metaphysik der Sitten",
+          "creator": "Immanuel Kant",
+          "year": 1785,
+          "locator": "Zweiter Abschnitt"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "means",
+    "ethics"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "compasses"
+  }
+}

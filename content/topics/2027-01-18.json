@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-18",
+  "question": {
+    "en": "Can money buy happiness?",
+    "zh": "钱能买来幸福吗？",
+    "de": "Kann man Glück mit Geld kaufen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Comfort and security are a large part of being happy, and they cost money.",
+      "zh": "安稳和舒适是幸福的一大部分，而它们都要花钱。",
+      "de": "Sicherheit und Behagen machen viel vom Glück aus, und sie kosten Geld."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "'Grandeur has but little,' said Elinor, 'but wealth has much to do with it.'",
+          "zh": "“显赫与幸福关系不大，”埃莉诺说，“但财富和它大有关系。”",
+          "de": "„Glanz hat wenig damit zu tun“, sagte Elinor, „Reichtum aber sehr viel.“"
+        },
+        "source": {
+          "work": "Sense and Sensibility",
+          "creator": "Jane Austen",
+          "year": 1811,
+          "locator": "Chapter 17"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The more we have, the more we want.",
+      "zh": "拥有得越多，想要的也越多。",
+      "de": "Je mehr wir haben, desto mehr wollen wir."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this is also vanity.",
+          "zh": "贪爱银子的，不因得银子知足；贪爱丰富的，也不因得利益知足。这也是虚空。",
+          "de": "Wer Geld liebt, wird Geldes nimmer satt; und wer Reichtum liebt, wird keinen Nutzen davon haben. Das ist auch eitel."
+        },
+        "source": {
+          "work": "Ecclesiastes",
+          "creator": "Bible",
+          "locator": "5:10 (Luther 5:9)",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "money",
+    "happiness"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

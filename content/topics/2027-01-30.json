@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-30",
+  "question": {
+    "en": "Can we trust our senses?",
+    "zh": "我们能相信自己的感官吗？",
+    "de": "Können wir unseren Sinnen trauen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Everything we know came in through the senses first.",
+      "zh": "我们知道的一切，最初都来自感官。",
+      "de": "Alles, was wir wissen, kam zuerst durch die Sinne."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Invenies primis ab sensibus esse creatam / notitiem veri neque sensus posse refelli.",
+        "text": {
+          "en": "You will find that the idea of truth was first created by the senses, and that the senses cannot be refuted.",
+          "zh": "你会发现，真理的概念最初由感官产生，而感官是无法被驳倒的。",
+          "de": "Du wirst finden, dass der Begriff des Wahren zuerst von den Sinnen geschaffen wurde und dass die Sinne nicht zu widerlegen sind."
+        },
+        "source": {
+          "work": "De rerum natura",
+          "creator": "Lucretius",
+          "locator": "IV.478–479"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We may be looking at shadows and calling them the world.",
+      "zh": "我们看到的也许只是影子，却把它叫作世界。",
+      "de": "Vielleicht sehen wir nur Schatten und nennen sie die Welt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "they see only their own shadows, or the shadows of one another, which the fire throws on the opposite wall of the cave",
+          "zh": "他们只看见自己的影子，或彼此的影子，由火光投在洞穴对面的墙上。",
+          "de": "sie sehen nur ihre eigenen Schatten oder die der anderen, die das Feuer auf die gegenüberliegende Wand der Höhle wirft"
+        },
+        "source": {
+          "work": "The Republic",
+          "creator": "Plato",
+          "locator": "VII, 515a",
+          "translation": {
+            "en": "Benjamin Jowett"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "perception",
+    "knowledge"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "candle"
+  }
+}

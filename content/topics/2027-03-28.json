@@ -1,0 +1,63 @@
+{
+  "date": "2027-03-28",
+  "question": {
+    "en": "Is it sometimes wise to give up?",
+    "zh": "有时候，放弃是明智的吗？",
+    "de": "Ist Aufgeben manchmal klug?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Turning back early is better than going on wrong.",
+      "zh": "早点回头，胜过一错到底。",
+      "de": "Früh umkehren ist besser, als falsch weiterzugehen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "I have not yet strayed far on the wrong road; I see that today I am right and yesterday I was wrong.",
+          "zh": "实迷途其未远，觉今是而昨非。",
+          "de": "Noch bin ich auf dem Irrweg nicht weit gegangen; ich erkenne, dass ich heute recht habe und gestern irrte."
+        },
+        "source": {
+          "work": "归去来兮辞 (The Return)",
+          "creator": "陶渊明 Tao Yuanming",
+          "year": 405
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What we truly love is worth any price.",
+      "zh": "真正热爱的事，值得付出任何代价。",
+      "de": "Was wir wirklich lieben, ist jeden Preis wert."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "This is what my heart holds dear; though I die nine times for it, I shall not regret it.",
+          "zh": "亦余心之所善兮，虽九死其犹未悔。",
+          "de": "Dies ist es, was mein Herz für gut hält; und stürbe ich neunmal dafür, ich bereute es nicht."
+        },
+        "source": {
+          "work": "离骚 (Encountering Sorrow)",
+          "creator": "屈原 Qu Yuan"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "giving up",
+    "perseverance"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "staircase"
+  }
+}

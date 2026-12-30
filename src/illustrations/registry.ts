@@ -2,17 +2,29 @@ import type { ComponentType } from "react";
 import type { Motif, Topic } from "../data/schema";
 import { Arch } from "./Arch";
 import { Astrolabe } from "./Astrolabe";
-import { MOTIF_CATALOG, type MotifId } from "./catalog";
+import { Book } from "./Book";
+import { Bridge } from "./Bridge";
+import { Candle } from "./Candle";
+import { Compasses } from "./Compasses";
+import { Dandelion } from "./Dandelion";
 import { Dome } from "./Dome";
 import { Fern } from "./Fern";
 import { GoldenSpiral } from "./GoldenSpiral";
+import { Honeybee } from "./Honeybee";
 import { Hourglass } from "./Hourglass";
 import { Icosahedron } from "./Icosahedron";
 import { IonicColumn } from "./IonicColumn";
+import { Knot } from "./Knot";
 import { Labyrinth } from "./Labyrinth";
+import { Lighthouse } from "./Lighthouse";
 import { LunaMoth } from "./LunaMoth";
+import { Masks } from "./Masks";
 import { Nautilus } from "./Nautilus";
+import { Oak } from "./Oak";
+import { Orrery } from "./Orrery";
 import { Scales } from "./Scales";
+import { Staircase } from "./Staircase";
+import { MOTIF_CATALOG, type MotifId } from "./catalog";
 
 export interface IllustrationProps {
   className?: string;
@@ -26,15 +38,27 @@ const COMPONENTS: Record<MotifId, ComponentType<IllustrationProps>> = {
   "ionic-column": IonicColumn,
   arch: Arch,
   dome: Dome,
+  staircase: Staircase,
+  bridge: Bridge,
+  lighthouse: Lighthouse,
   scales: Scales,
   hourglass: Hourglass,
   labyrinth: Labyrinth,
+  candle: Candle,
+  book: Book,
+  masks: Masks,
   nautilus: Nautilus,
   "luna-moth": LunaMoth,
   fern: Fern,
+  oak: Oak,
+  honeybee: Honeybee,
+  dandelion: Dandelion,
   astrolabe: Astrolabe,
   "golden-spiral": GoldenSpiral,
   icosahedron: Icosahedron,
+  compasses: Compasses,
+  orrery: Orrery,
+  knot: Knot,
 };
 
 /** motif.id → illustration. One illustration can serve many topics. */

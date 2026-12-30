@@ -1,0 +1,66 @@
+{
+  "date": "2027-03-09",
+  "question": {
+    "en": "Do we need to forget in order to move on?",
+    "zh": "要向前走，就必须学会遗忘吗？",
+    "de": "Müssen wir vergessen, um weiterzugehen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Someone who remembered everything could never act.",
+      "zh": "什么都记得的人，永远无法行动。",
+      "de": "Wer alles behielte, könnte nie handeln."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "All action requires forgetting.",
+          "zh": "一切行动都需要遗忘。",
+          "de": "Zu allem Handeln gehört Vergessen."
+        },
+        "source": {
+          "work": "Vom Nutzen und Nachtheil der Historie für das Leben",
+          "creator": "Friedrich Nietzsche",
+          "year": 1874,
+          "locator": "1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What we forget, we are likely to do again.",
+      "zh": "忘记的事，我们很可能会再做一遍。",
+      "de": "Was wir vergessen, tun wir wahrscheinlich noch einmal."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Those who cannot remember the past are condemned to repeat it.",
+          "zh": "不能记住过去的人，注定要重蹈覆辙。",
+          "de": "Wer sich nicht an die Vergangenheit erinnern kann, ist dazu verdammt, sie zu wiederholen."
+        },
+        "source": {
+          "work": "The Life of Reason",
+          "creator": "George Santayana",
+          "year": 1905,
+          "locator": "Vol. I, Chapter XII"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "memory",
+    "the past"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "staircase"
+  }
+}

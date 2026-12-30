@@ -1,0 +1,68 @@
+{
+  "date": "2027-02-27",
+  "question": {
+    "en": "Is moderation always best?",
+    "zh": "凡事适度总是最好的吗？",
+    "de": "Ist das rechte Maß immer das Beste?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Too much spoils a thing as surely as too little.",
+      "zh": "过多和过少一样会把事情弄糟。",
+      "de": "Zu viel verdirbt eine Sache ebenso wie zu wenig."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "To go beyond is as wrong as to fall short.",
+          "zh": "过犹不及。",
+          "de": "Über das Ziel hinauszugehen ist ebenso falsch, wie es nicht zu erreichen."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "先进 11.16",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Nothing memorable was ever done by halves.",
+      "zh": "值得铭记的事，从来不是半心半意做成的。",
+      "de": "Nichts Denkwürdiges wurde je halbherzig getan."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Moderation is a fatal thing, Lady Hunstanton. Nothing succeeds like excess.",
+          "zh": "适度是致命的，亨斯坦顿夫人。没有什么比过度更成功。",
+          "de": "Mäßigung ist etwas Verhängnisvolles, Lady Hunstanton. Nichts ist so erfolgreich wie das Übermaß."
+        },
+        "source": {
+          "work": "A Woman of No Importance",
+          "creator": "Oscar Wilde",
+          "year": 1893,
+          "locator": "Act III"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "moderation",
+    "excess"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "compasses"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2027-03-08",
+  "question": {
+    "en": "Does a free mind need a room of its own?",
+    "zh": "自由的心灵需要一间自己的房间吗？",
+    "de": "Braucht ein freier Geist ein eigenes Zimmer?"
+  },
+  "pro": {
+    "claim": {
+      "en": "No one thinks freely while depending on someone else for everything.",
+      "zh": "事事依赖别人，就无法自由思考。",
+      "de": "Niemand denkt frei, der in allem von anderen abhängt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "a woman must have money and a room of her own if she is to write fiction",
+          "zh": "一个女人要写小说，就必须有钱，还要有一间自己的房间",
+          "de": "eine Frau muss Geld und ein eigenes Zimmer haben, wenn sie Romane schreiben will"
+        },
+        "source": {
+          "work": "A Room of One's Own",
+          "creator": "Virginia Woolf",
+          "year": 1929,
+          "locator": "Chapter 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A free mind stays free even behind a locked door.",
+      "zh": "自由的心灵，就算锁在门后也依然自由。",
+      "de": "Ein freier Geist bleibt frei, selbst hinter verschlossener Tür."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Stone walls do not a prison make, / Nor iron bars a cage",
+          "zh": "石墙围不成监狱，/ 铁栏也做不成牢笼",
+          "de": "Aus Mauern wird noch kein Gefängnis, / Aus Eisenstäben kein Käfig"
+        },
+        "source": {
+          "work": "To Althea, from Prison",
+          "creator": "Richard Lovelace",
+          "year": 1649
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "freedom",
+    "independence"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "dome"
+  }
+}

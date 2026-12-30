@@ -1,0 +1,67 @@
+{
+  "date": "2027-02-25",
+  "question": {
+    "en": "Is it right to own land and things as private property?",
+    "zh": "私有财产是正当的吗？",
+    "de": "Ist Privateigentum gerecht?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What we make with our own hands should be ours.",
+      "zh": "亲手做出来的东西，理应属于自己。",
+      "de": "Was wir mit eigenen Händen schaffen, soll uns gehören."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The labour of his body, and the work of his hands, we may say, are properly his.",
+          "zh": "他身体的劳动和他双手的工作，我们可以说，正当地属于他。",
+          "de": "Die Arbeit seines Körpers und das Werk seiner Hände, so können wir sagen, gehören rechtmäßig ihm."
+        },
+        "source": {
+          "work": "Second Treatise of Government",
+          "creator": "John Locke",
+          "year": 1689,
+          "locator": "§ 27"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The earth was here before anyone put up a fence.",
+      "zh": "早在有人竖起篱笆之前，大地就在那里。",
+      "de": "Die Erde war da, bevor jemand einen Zaun zog."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Vous êtes perdus, si vous oubliez que les fruits sont à tous, et que la terre n'est à personne.",
+        "text": {
+          "en": "You are lost if you forget that the fruits belong to all and the earth to no one!",
+          "zh": "你们若忘记果实属于所有人，而土地不属于任何人，你们就完了！",
+          "de": "Ihr seid verloren, wenn ihr vergesst, dass die Früchte allen gehören und die Erde niemandem!"
+        },
+        "source": {
+          "work": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+          "creator": "Jean-Jacques Rousseau",
+          "year": 1755,
+          "locator": "Seconde partie"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "property",
+    "equality"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "arch"
+  }
+}

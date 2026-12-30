@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-16",
+  "question": {
+    "en": "Are we born good?",
+    "zh": "人性本善吗？",
+    "de": "Sind wir von Natur aus gut?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Goodness is the direction we take when nothing blocks us.",
+      "zh": "只要没有阻碍，人自然会向善。",
+      "de": "Zum Guten neigen wir, solange uns nichts daran hindert."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The tendency of man's nature to good is like the tendency of water to flow downwards.",
+          "zh": "人性之善也，犹水之就下也。",
+          "de": "Die Natur des Menschen neigt zum Guten, so wie das Wasser abwärts fließt."
+        },
+        "source": {
+          "work": "孟子 (Mencius)",
+          "creator": "孟子 Mencius",
+          "locator": "告子上",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Goodness is something we have to make, not something we are given.",
+      "zh": "善是后天做出来的，不是天生就有的。",
+      "de": "Das Gute müssen wir erst schaffen; geschenkt wird es uns nicht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Human nature is bad; what is good in it is the work of deliberate effort.",
+          "zh": "人之性恶，其善者伪也。",
+          "de": "Die Natur des Menschen ist schlecht; was an ihm gut ist, ist Menschenwerk."
+        },
+        "source": {
+          "work": "荀子 (Xunzi)",
+          "creator": "荀况 Xunzi",
+          "locator": "性恶"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "human nature",
+    "virtue"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "fern"
+  }
+}

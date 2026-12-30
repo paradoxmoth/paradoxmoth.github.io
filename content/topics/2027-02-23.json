@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-23",
+  "question": {
+    "en": "Could a machine ever think?",
+    "zh": "机器有一天能思考吗？",
+    "de": "Könnte eine Maschine jemals denken?"
+  },
+  "pro": {
+    "claim": {
+      "en": "That something has no mind yet is no proof it never will.",
+      "zh": "现在没有心智，不能证明将来也不会有。",
+      "de": "Dass etwas noch keinen Geist hat, beweist nicht, dass es nie einen haben wird."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "There is no security … against the ultimate development of mechanical consciousness, in the fact of machines possessing little consciousness now.",
+          "zh": "机器现在几乎没有意识，这并不能保证机械意识最终不会发展出来。",
+          "de": "Dass Maschinen heute wenig Bewusstsein besitzen, bietet keine Sicherheit gegen die endgültige Entwicklung eines mechanischen Bewusstseins."
+        },
+        "source": {
+          "work": "Erewhon",
+          "creator": "Samuel Butler",
+          "year": 1872,
+          "locator": "Chapter XXIII"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A machine only gives back what we put into it.",
+      "zh": "机器给出的，只是我们放进去的。",
+      "de": "Eine Maschine gibt nur zurück, was wir hineingelegt haben."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.",
+          "zh": "分析机丝毫不自称能创造任何东西。凡是我们知道如何命令它去做的，它都能做。",
+          "de": "Die Analytische Maschine erhebt keinerlei Anspruch, etwas Neues hervorzubringen. Sie kann alles tun, was wir ihr zu befehlen wissen."
+        },
+        "source": {
+          "work": "Notes on the Analytical Engine",
+          "creator": "Ada Lovelace",
+          "year": 1843,
+          "locator": "Note G"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "machines",
+    "mind"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "icosahedron"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-23",
+  "question": {
+    "en": "Will we get there if we just keep going?",
+    "zh": "只要坚持下去，就一定能到达吗？",
+    "de": "Kommen wir ans Ziel, wenn wir nur weitermachen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Steady work gets through what strength alone cannot.",
+      "zh": "持续不断地做，能做到光靠力气做不到的事。",
+      "de": "Stetige Arbeit schafft, was Kraft allein nicht vermag."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "Carve and never stop, and even metal and stone can be engraved.",
+          "zh": "锲而不舍，金石可镂。",
+          "de": "Wer schnitzt und nicht ablässt, kann selbst Metall und Stein gravieren."
+        },
+        "source": {
+          "work": "荀子 (Xunzi)",
+          "creator": "荀况 Xunzi",
+          "locator": "劝学"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Having a goal does not mean there is a road to it.",
+      "zh": "有目标，不等于有路可走。",
+      "de": "Dass es ein Ziel gibt, heißt nicht, dass ein Weg dorthin führt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "There is a goal, but no way; what we call the way is hesitation.",
+          "zh": "目标是有的，道路却没有；我们所谓的道路，不过是犹豫。",
+          "de": "Es gibt ein Ziel, aber keinen Weg; was wir Weg nennen, ist Zögern."
+        },
+        "source": {
+          "work": "Zürauer Aphorismen",
+          "creator": "Franz Kafka",
+          "year": 1931,
+          "locator": "26"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "perseverance",
+    "goals"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "labyrinth"
+  }
+}

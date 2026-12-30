@@ -1,0 +1,70 @@
+{
+  "date": "2027-03-25",
+  "question": {
+    "en": "Should we trust strangers?",
+    "zh": "我们应该信任陌生人吗？",
+    "de": "Sollen wir Fremden vertrauen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Some of the best people in our lives were strangers first.",
+      "zh": "生命中最好的一些人，起初也是陌生人。",
+      "de": "Manche der besten Menschen in unserem Leben waren zuerst Fremde."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.",
+          "zh": "不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。",
+          "de": "Gastfrei zu sein vergesset nicht; denn dadurch haben etliche ohne ihr Wissen Engel beherbergt."
+        },
+        "source": {
+          "work": "Epistle to the Hebrews",
+          "creator": "Bible",
+          "locator": "13:2",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Until we know someone, caution is only sensible.",
+      "zh": "在了解一个人之前，谨慎才是明智的。",
+      "de": "Solange wir jemanden nicht kennen, ist Vorsicht nur vernünftig."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Lupus est homo homini, non homo, quom qualis sit non novit.",
+        "text": {
+          "en": "A man is a wolf to a man, not a man, when he does not know what he is like.",
+          "zh": "当一个人不了解另一个人时，人对人就是狼，而不是人。",
+          "de": "Ein Wolf ist der Mensch dem Menschen, kein Mensch, wenn er nicht weiß, wie der andere ist."
+        },
+        "source": {
+          "work": "Asinaria",
+          "creator": "Plautus",
+          "locator": "l. 495"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "trust",
+    "strangers"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "lighthouse"
+  }
+}

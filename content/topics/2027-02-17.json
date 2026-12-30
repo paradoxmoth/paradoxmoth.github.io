@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-17",
+  "question": {
+    "en": "Is it better to marry than to stay single?",
+    "zh": "结婚比单身更好吗？",
+    "de": "Ist es besser zu heiraten, als allein zu bleiben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Whatever we have, we end up wanting someone to share it with.",
+      "zh": "无论拥有什么，我们终究想找个人分享。",
+      "de": "Was wir auch haben, am Ende wollen wir es mit jemandem teilen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+          "zh": "有一条真理人人都承认：一个家产丰厚的单身男子，必定需要一位妻子。",
+          "de": "Es ist eine allgemein anerkannte Wahrheit, dass ein Junggeselle im Besitz eines schönen Vermögens eine Frau braucht."
+        },
+        "source": {
+          "work": "Pride and Prejudice",
+          "creator": "Jane Austen",
+          "year": 1813,
+          "locator": "Chapter 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Those who tie themselves down give up their boldest plans.",
+      "zh": "把自己拴住的人，也放弃了最大胆的计划。",
+      "de": "Wer sich bindet, gibt seine kühnsten Pläne auf."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "He that hath wife and children hath given hostages to fortune; for they are impediments to great enterprises, either of virtue or mischief.",
+          "zh": "有妻有子的人，已经向命运交出了人质；因为他们是大事业的障碍，无论这事业是善是恶。",
+          "de": "Wer Frau und Kinder hat, hat dem Schicksal Geiseln gegeben; denn sie hindern an großen Unternehmungen, guten wie bösen."
+        },
+        "source": {
+          "work": "Essays: Of Marriage and Single Life",
+          "creator": "Francis Bacon",
+          "year": 1612
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "marriage",
+    "freedom"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "arch"
+  }
+}

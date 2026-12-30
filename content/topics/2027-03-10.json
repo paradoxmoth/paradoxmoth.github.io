@@ -1,0 +1,63 @@
+{
+  "date": "2027-03-10",
+  "question": {
+    "en": "Does great art come from suffering?",
+    "zh": "伟大的艺术来自苦难吗？",
+    "de": "Entsteht große Kunst aus Leid?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Hard times give a voice something to say.",
+      "zh": "艰难的岁月，让声音有话可说。",
+      "de": "Schwere Zeiten geben einer Stimme etwas zu sagen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "A nation's misfortune is the poet's fortune: / once he sings of ruin, every line rings true.",
+          "zh": "国家不幸诗家幸，赋到沧桑句便工。",
+          "de": "Das Unglück des Landes ist das Glück des Dichters: / Besingt er den Wandel der Welt, gelingt ihm jeder Vers."
+        },
+        "source": {
+          "work": "题遗山诗 (On the Poems of Yuan Haowen)",
+          "creator": "赵翼 Zhao Yi"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The best art comes as easily as birdsong.",
+      "zh": "最好的艺术，像鸟鸣一样自然而来。",
+      "de": "Die beste Kunst kommt so leicht wie Vogelgesang."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "de",
+        "text": {
+          "en": "I sing as the bird sings / that lives among the branches",
+          "zh": "我歌唱，就像枝头的 / 鸟儿歌唱",
+          "de": "Ich singe, wie der Vogel singt, / Der in den Zweigen wohnet"
+        },
+        "source": {
+          "work": "Der Sänger",
+          "creator": "Johann Wolfgang von Goethe",
+          "year": 1783
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "art",
+    "suffering"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "luna-moth"
+  }
+}

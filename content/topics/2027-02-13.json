@@ -1,0 +1,68 @@
+{
+  "date": "2027-02-13",
+  "question": {
+    "en": "Is fiction truer than fact?",
+    "zh": "虚构比事实更真实吗？",
+    "de": "Ist Dichtung wahrer als Tatsachen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Facts tell us what happened once; stories tell us what always happens.",
+      "zh": "事实讲的是发生过一次的事，故事讲的是总在发生的事。",
+      "de": "Tatsachen sagen, was einmal geschah; Geschichten sagen, was immer geschieht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Poetry, therefore, is a more philosophical and a higher thing than history: for poetry tends to express the universal, history the particular.",
+          "zh": "因此，诗比历史更富哲理、也更崇高：因为诗倾向于表达普遍的东西，历史则表达个别的东西。",
+          "de": "Daher ist die Dichtung philosophischer und erhabener als die Geschichtsschreibung: Denn die Dichtung drückt eher das Allgemeine aus, die Geschichte das Einzelne."
+        },
+        "source": {
+          "work": "Poetics",
+          "creator": "Aristotle",
+          "locator": "IX, 1451b",
+          "translation": {
+            "en": "S. H. Butcher"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Nothing we invent can match what really happens.",
+      "zh": "我们编出来的，都比不上真实发生的。",
+      "de": "Nichts Erfundenes kommt an das heran, was wirklich geschieht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "'Tis strange,—but true; for truth is always strange; / Stranger than fiction",
+          "zh": "这很奇怪，却是真的；因为真相总是奇怪，/ 比虚构更奇怪",
+          "de": "'s ist seltsam, aber wahr; denn die Wahrheit ist immer seltsam, / Seltsamer als die Dichtung"
+        },
+        "source": {
+          "work": "Don Juan",
+          "creator": "Lord Byron",
+          "year": 1823,
+          "locator": "Canto XIV, stanza 101"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "poetry",
+    "truth"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "book"
+  }
+}

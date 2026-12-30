@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-26",
+  "question": {
+    "en": "Should mercy come before justice?",
+    "zh": "仁慈应该先于公正吗？",
+    "de": "Soll Gnade vor Recht ergehen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Power is at its best when it chooses to forgive.",
+      "zh": "权力选择宽恕时，才最为高贵。",
+      "de": "Macht ist am größten, wenn sie vergibt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "And earthly power doth then show likest God's / When mercy seasons justice.",
+          "zh": "当仁慈调和了公正，/ 人间的权力就最接近上帝的权力。",
+          "de": "Und ird'sche Macht gleicht dann am meisten Gottes, / Wenn Gnade das Recht mildert."
+        },
+        "source": {
+          "work": "The Merchant of Venice",
+          "creator": "William Shakespeare",
+          "year": 1596,
+          "locator": "Act IV, Scene 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A law that bends for some is fair to no one.",
+      "zh": "对某些人弯曲的法律，对谁都不公平。",
+      "de": "Ein Gesetz, das sich für manche biegt, ist gegen niemanden gerecht."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The law does not flatter the noble, as the plumb line does not yield to what is crooked.",
+          "zh": "法不阿贵，绳不挠曲。",
+          "de": "Das Gesetz schmeichelt den Vornehmen nicht, so wie die Richtschnur dem Krummen nicht nachgibt."
+        },
+        "source": {
+          "work": "韩非子 (Han Feizi)",
+          "creator": "韩非 Han Fei",
+          "locator": "有度"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "mercy",
+    "justice"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "scales"
+  }
+}

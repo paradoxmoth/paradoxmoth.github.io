@@ -1,0 +1,70 @@
+{
+  "date": "2027-02-12",
+  "question": {
+    "en": "Should we care what others think of us?",
+    "zh": "我们应该在意别人怎么看自己吗？",
+    "de": "Soll uns kümmern, was andere von uns denken?"
+  },
+  "pro": {
+    "claim": {
+      "en": "A good name is what remains of us.",
+      "zh": "好名声是我们最后留下的东西。",
+      "de": "Ein guter Name ist das, was von uns bleibt."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "The superior man dislikes the thought of his name not being mentioned after his death.",
+          "zh": "君子疾没世而名不称焉。",
+          "de": "Der Edle leidet unter dem Gedanken, dass nach seinem Tod sein Name nicht genannt wird."
+        },
+        "source": {
+          "work": "论语 (Analects)",
+          "creator": "孔子 Confucius",
+          "locator": "卫灵公 15.20",
+          "translation": {
+            "en": "James Legge"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "We know ourselves better than any onlooker does.",
+      "zh": "我们比任何旁观者都更了解自己。",
+      "de": "Wir kennen uns selbst besser als jeder Zuschauer."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+          "zh": "我常常觉得奇怪：每个人爱自己都胜过爱其他人，却把自己对自己的看法看得比别人的看法更轻。",
+          "de": "Ich habe mich oft gewundert, dass jeder sich selbst mehr liebt als alle anderen und doch sein eigenes Urteil über sich geringer achtet als das der anderen."
+        },
+        "source": {
+          "work": "Meditations",
+          "creator": "Marcus Aurelius",
+          "locator": "XII.4",
+          "translation": {
+            "en": "George Long"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "reputation",
+    "self"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "masks"
+  }
+}

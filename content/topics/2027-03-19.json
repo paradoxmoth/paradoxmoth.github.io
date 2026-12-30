@@ -1,0 +1,68 @@
+{
+  "date": "2027-03-19",
+  "question": {
+    "en": "Can music say more than words?",
+    "zh": "音乐能比语言说得更多吗？",
+    "de": "Kann Musik mehr sagen als Worte?"
+  },
+  "pro": {
+    "claim": {
+      "en": "When words run out, we begin to sing.",
+      "zh": "言语说尽的时候，我们就开始歌唱。",
+      "de": "Wenn die Worte ausgehen, fangen wir an zu singen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "When words are not enough, we sigh; when sighing is not enough, we sing it out.",
+          "zh": "言之不足，故嗟叹之；嗟叹之不足，故永歌之。",
+          "de": "Reichen die Worte nicht, so seufzen wir; reicht das Seufzen nicht, so singen wir es hinaus."
+        },
+        "source": {
+          "work": "毛诗序 (Great Preface to the Book of Songs)",
+          "creator": "佚名 Anonymous"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Only words can say exactly what we mean.",
+      "zh": "只有语言能准确说出我们的意思。",
+      "de": "Nur Worte sagen genau, was wir meinen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+          "zh": "太初有道，道与神同在，道就是神。",
+          "de": "Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort."
+        },
+        "source": {
+          "work": "Gospel of John",
+          "creator": "Bible",
+          "locator": "1:1",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "music",
+    "language"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "orrery"
+  }
+}

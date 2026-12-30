@@ -1,0 +1,65 @@
+{
+  "date": "2027-02-20",
+  "question": {
+    "en": "Is perfection worth chasing?",
+    "zh": "完美值得追求吗？",
+    "de": "Lohnt es sich, nach Vollkommenheit zu streben?"
+  },
+  "pro": {
+    "claim": {
+      "en": "We grow by reaching for what we cannot quite hold.",
+      "zh": "去够那些够不着的东西，我们才会成长。",
+      "de": "Wir wachsen, indem wir nach dem greifen, was wir nicht ganz fassen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Ah, but a man's reach should exceed his grasp, / Or what's a heaven for?",
+          "zh": "啊，人所企及的，应当超过他所能抓住的，/ 不然要天堂何用？",
+          "de": "Ach, des Menschen Streben soll weiter reichen als sein Griff, / Wozu sonst ein Himmel?"
+        },
+        "source": {
+          "work": "Andrea del Sarto",
+          "creator": "Robert Browning",
+          "year": 1855
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Waiting for perfect means losing what was good enough.",
+      "zh": "一味等待完美，就会失去已经够好的东西。",
+      "de": "Wer auf das Vollkommene wartet, verliert das Gute."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Le mieux est l'ennemi du bien.",
+        "text": {
+          "en": "The best is the enemy of the good.",
+          "zh": "更好是好的敌人。",
+          "de": "Das Bessere ist der Feind des Guten."
+        },
+        "source": {
+          "work": "La Bégueule",
+          "creator": "Voltaire",
+          "year": 1772
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "perfection",
+    "ambition"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "dome"
+  }
+}

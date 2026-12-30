@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-28",
+  "question": {
+    "en": "Do clothes make the person?",
+    "zh": "人靠衣装吗？",
+    "de": "Machen Kleider Leute?"
+  },
+  "pro": {
+    "claim": {
+      "en": "What we wear changes how others treat us, and then how we act.",
+      "zh": "穿着改变别人待我们的方式，也就改变了我们的举止。",
+      "de": "Kleidung ändert, wie andere uns behandeln, und bald auch, wie wir handeln."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Vestis virum facit.",
+        "text": {
+          "en": "Clothes make the man.",
+          "zh": "衣装成就人。",
+          "de": "Kleider machen Leute."
+        },
+        "source": {
+          "work": "Adagia",
+          "creator": "Erasmus of Rotterdam",
+          "year": 1508,
+          "locator": "III.i.60"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "New clothes on the same person change nothing.",
+      "zh": "人还是那个人，换身新衣服什么也改变不了。",
+      "de": "Neue Kleider am selben Menschen ändern nichts."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "I say, beware of all enterprises that require new clothes, and not rather a new wearer of clothes.",
+          "zh": "我说，凡是需要新衣服、而不是需要穿衣服的新人的事业，都要当心。",
+          "de": "Ich sage: Hütet euch vor allen Unternehmungen, die neue Kleider verlangen und nicht vielmehr einen neuen Träger der Kleider."
+        },
+        "source": {
+          "work": "Walden",
+          "creator": "Henry David Thoreau",
+          "year": 1854,
+          "locator": "Economy"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "appearance",
+    "identity"
+  ],
+  "motif": {
+    "category": "philosophy",
+    "id": "masks"
+  }
+}

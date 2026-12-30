@@ -1,0 +1,66 @@
+{
+  "date": "2027-02-14",
+  "question": {
+    "en": "Is there such a thing as love at first sight?",
+    "zh": "世上有一见钟情吗？",
+    "de": "Gibt es Liebe auf den ersten Blick?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Love is either there at once, or it is something else.",
+      "zh": "爱要么当下就在，要么就是别的东西。",
+      "de": "Liebe ist entweder sofort da, oder sie ist etwas anderes."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Who ever loved, that loved not at first sight?",
+          "zh": "谁曾爱过，而不是一见钟情？",
+          "de": "Wer liebte je und nicht beim ersten Blick?"
+        },
+        "source": {
+          "work": "Hero and Leander",
+          "creator": "Christopher Marlowe",
+          "year": 1598,
+          "locator": "First Sestiad"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "Love grows quietly, and we notice it late.",
+      "zh": "爱悄悄生长，等我们发觉时已经很晚。",
+      "de": "Liebe wächst leise, und wir merken es spät."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "I cannot fix on the hour, or the spot, or the look, or the words, which laid the foundation. It is too long ago. I was in the middle before I knew that I had begun.",
+          "zh": "我指不出是哪个时刻、哪个地方、哪个眼神或哪句话奠定了这份感情。太久了。等我知道它已经开始，我早已身在其中。",
+          "de": "Ich kann weder die Stunde noch den Ort noch den Blick noch die Worte nennen, die den Grund legten. Es ist zu lange her. Ich war mittendrin, ehe ich wusste, dass ich begonnen hatte."
+        },
+        "source": {
+          "work": "Pride and Prejudice",
+          "creator": "Jane Austen",
+          "year": 1813,
+          "locator": "Chapter 60"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "love",
+    "time"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "luna-moth"
+  }
+}

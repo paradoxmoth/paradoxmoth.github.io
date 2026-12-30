@@ -1,0 +1,68 @@
+{
+  "date": "2027-02-07",
+  "question": {
+    "en": "Should we eat to live, rather than live to eat?",
+    "zh": "我们应该为活着而吃，而不是为吃而活吗？",
+    "de": "Sollen wir essen, um zu leben, statt zu leben, um zu essen?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Food is there to serve life, not to run it.",
+      "zh": "食物是为生活服务的，不该反过来支配生活。",
+      "de": "Essen soll dem Leben dienen und es nicht beherrschen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "Il faut manger pour vivre, et non pas vivre pour manger.",
+        "text": {
+          "en": "One must eat to live, and not live to eat.",
+          "zh": "人应当为活着而吃，而不是为吃而活。",
+          "de": "Man muss essen, um zu leben, und nicht leben, um zu essen."
+        },
+        "source": {
+          "work": "L'Avare (The Miser)",
+          "creator": "Molière",
+          "year": 1668,
+          "locator": "Act III, Scene 1"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "A good meal does more for us than most great ideas.",
+      "zh": "一顿好饭带给我们的，胜过大多数伟大的想法。",
+      "de": "Ein gutes Essen gibt uns mehr als die meisten großen Ideen."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "original": "La découverte d'un mets nouveau fait plus pour le bonheur du genre humain que la découverte d'une étoile.",
+        "text": {
+          "en": "The discovery of a new dish does more for the happiness of mankind than the discovery of a star.",
+          "zh": "发现一道新菜，比发现一颗星星更能增进人类的幸福。",
+          "de": "Die Entdeckung eines neuen Gerichts trägt mehr zum Glück der Menschheit bei als die Entdeckung eines Sterns."
+        },
+        "source": {
+          "work": "Physiologie du goût",
+          "creator": "Jean Anthelme Brillat-Savarin",
+          "year": 1825,
+          "locator": "Aphorisme IX"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "pleasure",
+    "moderation"
+  ],
+  "motif": {
+    "category": "geometry",
+    "id": "orrery"
+  }
+}

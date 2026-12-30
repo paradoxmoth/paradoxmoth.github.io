@@ -1,0 +1,64 @@
+{
+  "date": "2027-03-31",
+  "question": {
+    "en": "Does the journey matter more than the arrival?",
+    "zh": "旅程比到达更重要吗？",
+    "de": "Ist der Weg wichtiger als das Ziel?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Most of life happens on the way.",
+      "zh": "人生的大部分，都发生在路上。",
+      "de": "Das meiste im Leben geschieht unterwegs."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "to travel hopefully is a better thing than to arrive, and the true success is to labour",
+          "zh": "满怀希望地旅行，胜过到达；真正的成功在于劳作",
+          "de": "hoffnungsvoll zu reisen ist besser als anzukommen, und der wahre Erfolg liegt in der Mühe"
+        },
+        "source": {
+          "work": "El Dorado (Virginibus Puerisque)",
+          "creator": "Robert Louis Stevenson",
+          "year": 1881
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "The last stretch is what decides whether the rest counted.",
+      "zh": "最后一段路，决定前面的路算不算数。",
+      "de": "Erst das letzte Stück entscheidet, ob der Rest gezählt hat."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "zh",
+        "text": {
+          "en": "For one who travels a hundred li, ninety is only half the way.",
+          "zh": "行百里者半于九十。",
+          "de": "Wer hundert Li zu gehen hat, für den sind neunzig erst die Hälfte."
+        },
+        "source": {
+          "work": "战国策 (Strategies of the Warring States)",
+          "creator": "刘向 Liu Xiang (ed.)",
+          "locator": "秦策五"
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "journey",
+    "goals"
+  ],
+  "motif": {
+    "category": "architecture",
+    "id": "bridge"
+  }
+}

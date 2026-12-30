@@ -1,0 +1,69 @@
+{
+  "date": "2027-02-01",
+  "question": {
+    "en": "Is idleness good for us?",
+    "zh": "闲着对我们有好处吗？",
+    "de": "Tut uns Müßiggang gut?"
+  },
+  "pro": {
+    "claim": {
+      "en": "Being always busy is a sign that something is missing.",
+      "zh": "总是忙个不停，说明生活里缺了什么。",
+      "de": "Wer immer beschäftigt ist, dem fehlt etwas."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "en",
+        "text": {
+          "en": "Extreme busyness, whether at school or college, kirk or market, is a symptom of deficient vitality.",
+          "zh": "过度忙碌，无论在学校、教堂还是市场，都是生命力不足的症状。",
+          "de": "Übermäßige Geschäftigkeit, ob in Schule oder Universität, Kirche oder Markt, ist ein Zeichen mangelnder Lebenskraft."
+        },
+        "source": {
+          "work": "An Apology for Idlers",
+          "creator": "Robert Louis Stevenson",
+          "year": 1877
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "con": {
+    "claim": {
+      "en": "What we need tomorrow has to be gathered today.",
+      "zh": "明天需要的东西，今天就得准备。",
+      "de": "Was wir morgen brauchen, muss heute gesammelt werden."
+    },
+    "quotes": [
+      {
+        "kind": "literature",
+        "originalLang": "other",
+        "text": {
+          "en": "Go to the ant, thou sluggard; consider her ways, and be wise:",
+          "zh": "懒惰人哪，你去察看蚂蚁的动作，就可得智慧。",
+          "de": "Gehe hin zur Ameise, du Fauler; siehe ihre Weise an und lerne!"
+        },
+        "source": {
+          "work": "Proverbs",
+          "creator": "Bible",
+          "locator": "6:6",
+          "translation": {
+            "en": "KJV",
+            "zh": "和合本",
+            "de": "Luther 1912"
+          }
+        },
+        "publicDomain": true
+      }
+    ]
+  },
+  "tags": [
+    "work",
+    "rest"
+  ],
+  "motif": {
+    "category": "biology",
+    "id": "honeybee"
+  }
+}
