@@ -341,9 +341,9 @@
 - [ ] **2027-01-14** pro — Aristotle — 中 · DE
 - [ ] **2027-01-14** con — John Stuart Mill — 中 · DE
 
-## 三、2027-01-15 至 2027-03-31：出处与署名译本（106 条已核对，46 条还有待确认的地方）
+## 三、2027-01-15 至 2027-03-31：出处与署名译本（148 条已核对，4 条还有待确认的地方）
 
-2026-12-30 由 Claude 用 Gutenberg、维基文库、getbible.net 等做了第一轮比对。✓ 表示已对上（忽略标点和大小写），☐ 是还需要你确认的。章节号和年份没有逐条核对。
+2026-12-30 由 Claude 用 Gutenberg、维基文库、getbible.net 、The Latin Library、biblestudytools（Luther 1912）等做了两轮比对。✓ 表示已对上（忽略标点和大小写），☐ 是还需要你确认的。章节号和年份没有逐条核对。
 
 - [x] **2027-01-15** pro — Lord Acton, *Letter to Mandell Creighton* (5 April 1887)
   - ✓ EN 原文
@@ -353,18 +353,17 @@
   - ✓ 中文原文 (中文维基文库)；EN James Legge
 - [x] **2027-01-16** con — 荀况 Xunzi, *荀子 (Xunzi)* (性恶)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-01-17** pro — Aristotle, *Politics* (III.11)
-  - ☐ EN Benjamin Jowett
-- [ ] **2027-01-17** con — Henrik Ibsen, *En folkefiende (An Enemy of the People)* (Act V)
-  - ☐ 原文（外语原句）
+- [x] **2027-01-17** pro — Aristotle, *Politics* (III.11)
+  - ✓ EN Benjamin Jowett
+- [x] **2027-01-17** con — Henrik Ibsen, *En folkefiende (An Enemy of the People)* (Act V)
+  - ✓ 原文（外语原句）
+  - ✎ 已改：挪威文拼写改为「stærkeste」
 - [x] **2027-01-18** pro — Jane Austen, *Sense and Sensibility* (Chapter 17)
   - ✓ EN 原文
-- [ ] **2027-01-18** con — Bible, *Ecclesiastes* (5:10 (Luther 5:9))
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
-- [ ] **2027-01-19** pro — Phaedrus, *Fabulae* (IV.2)
-  - ☐ 原文（外语原句）
+- [x] **2027-01-18** con — Bible, *Ecclesiastes* (5:10 (Luther 5:9))
+  - ✓ EN KJV；中 和合本；DE Luther 1912
+- [x] **2027-01-19** pro — Phaedrus, *Fabulae* (IV.2)
+  - ✓ 原文（外语原句）
 - [x] **2027-01-19** con — Oscar Wilde, *The Picture of Dorian Gray* (Chapter 2)
   - ✓ EN 原文
 - [ ] **2027-01-20** pro — William Shakespeare, *The Merchant of Venice* (Act III, Scene 1)
@@ -398,8 +397,8 @@
   - ✓ EN 原文
 - [x] **2027-01-27** pro — Cicero, *De officiis* (I.35)
   - ✓ 原文（外语原句）
-- [ ] **2027-01-27** con — Benjamin Franklin, *Letter to Josiah Quincy* (11 September 1783)
-  - ☐ EN 原文
+- [x] **2027-01-27** con — Benjamin Franklin, *Letter to Josiah Quincy* (11 September 1783)
+  - ✓ EN 原文
 - [ ] **2027-01-28** pro — Erasmus of Rotterdam, *Adagia* (III.i.60)
   - ☐ 原文（外语原句）
 - [x] **2027-01-28** con — Henry David Thoreau, *Walden* (Economy)
@@ -408,8 +407,8 @@
   - ✓ EN 原文
 - [x] **2027-01-29** con — Emily Dickinson, *Poems, Third Series*
   - ✓ EN 原文
-- [ ] **2027-01-30** pro — Lucretius, *De rerum natura* (IV.478–479)
-  - ☐ 原文（外语原句）
+- [x] **2027-01-30** pro — Lucretius, *De rerum natura* (IV.478–479)
+  - ✓ 原文（外语原句）
 - [x] **2027-01-30** con — Plato, *The Republic* (VII, 515a)
   - ✓ EN Benjamin Jowett
 - [x] **2027-01-31** pro — 王勃 Wang Bo, *送杜少府之任蜀州 (Farewell to Prefect Du)*
@@ -418,49 +417,44 @@
   - ✓ EN W. D. Ross
 - [x] **2027-02-01** pro — Robert Louis Stevenson, *An Apology for Idlers*
   - ✓ EN 原文
-- [ ] **2027-02-01** con — Bible, *Proverbs* (6:6)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
-- [ ] **2027-02-02** pro — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVIII)
-  - ✓ EN W. K. Marriott
-  - ☐ 原文（外语原句）
-- [ ] **2027-02-02** con — Immanuel Kant, *Grundlegung zur Metaphysik der Sitten* (Zweiter Abschnitt)
-  - ☐ DE 原文
+- [x] **2027-02-01** con — Bible, *Proverbs* (6:6)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
+- [x] **2027-02-02** pro — Niccolò Machiavelli, *Il Principe (The Prince)* (Chapter XVIII)
+  - ✓ 原文（外语原句）；EN W. K. Marriott
+- [x] **2027-02-02** con — Immanuel Kant, *Grundlegung zur Metaphysik der Sitten* (Zweiter Abschnitt)
+  - ✓ DE 原文
 - [x] **2027-02-03** pro — Johann Wolfgang von Goethe, *Wilhelm Meisters Lehrjahre* (Fünftes Buch, Zweites Kapitel)
   - ✓ DE 原文
-- [ ] **2027-02-03** con — Horace, *Epistles* (I.11.27)
-  - ☐ 原文（外语原句）
-- [ ] **2027-02-04** pro — William Wordsworth, *Ode: Intimations of Immortality* (X)
-  - ☐ EN 原文
+- [x] **2027-02-03** con — Horace, *Epistles* (I.11.27)
+  - ✓ 原文（外语原句）
+- [x] **2027-02-04** pro — William Wordsworth, *Ode: Intimations of Immortality* (X)
+  - ✓ EN 原文
 - [x] **2027-02-04** con — Robert Browning, *Rabbi Ben Ezra*
   - ✓ EN 原文
 - [x] **2027-02-05** pro — 孔子 Confucius, *论语 (Analects)* (里仁 4.17)
   - ✓ 中文原文 (中文维基文库)；EN James Legge
 - [x] **2027-02-05** con — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (骈拇)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-02-06** pro — Victor Fleming, *The Wizard of Oz*
-  - ☐ 电影台词：确认英文原句
+- [x] **2027-02-06** pro — Victor Fleming, *The Wizard of Oz*
+  - ✓ 电影台词（引语网站，未对照影片本身）
 - [x] **2027-02-06** con — 苏轼 Su Shi, *定风波·南海归赠王定国侍人寓娘*
   - ✓ 中文原文 (中文维基文库)
 - [x] **2027-02-07** pro — Molière, *L'Avare (The Miser)* (Act III, Scene 1)
   - ✓ 原文（外语原句）
 - [x] **2027-02-07** con — Jean Anthelme Brillat-Savarin, *Physiologie du goût* (Aphorisme IX)
   - ✓ 原文（外语原句）
-- [ ] **2027-02-08** pro — Jorge Manrique, *Coplas por la muerte de su padre* (I)
-  - ☐ 原文（外语原句）
-- [ ] **2027-02-08** con — Ovid, *Ars amatoria* (III.121–122)
-  - ☐ 原文（外语原句）
-- [ ] **2027-02-09** pro — Bible, *Epistle to the Ephesians* (6:1)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
+- [x] **2027-02-08** pro — Jorge Manrique, *Coplas por la muerte de su padre* (I)
+  - ✓ 原文（外语原句）
+- [x] **2027-02-08** con — Ovid, *Ars amatoria* (III.121–122)
+  - ✓ 原文（外语原句）
+- [x] **2027-02-09** pro — Bible, *Epistle to the Ephesians* (6:1)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
 - [x] **2027-02-09** con — Kahlil Gibran, *The Prophet* (On Children)
   - ✓ EN 原文
 - [x] **2027-02-10** pro — William Blake, *The Marriage of Heaven and Hell* (Proverbs of Hell)
   - ✓ EN 原文
-- [ ] **2027-02-10** con — Horace, *Epistles* (I.2.62–63)
-  - ☐ 原文（外语原句）
+- [x] **2027-02-10** con — Horace, *Epistles* (I.2.62–63)
+  - ✓ 原文（外语原句）
 - [x] **2027-02-11** pro — John Keats, *Lamia* (Part II)
   - ✓ EN 原文
 - [x] **2027-02-11** con — Charles Darwin, *On the Origin of Species* (Chapter XIV)
@@ -480,38 +474,37 @@
 - [ ] **2027-02-15** pro — William Shakespeare, *The Merchant of Venice* (Act II, Scene 6)
   - ✓ EN 原文
   - ☐ 中 朱生豪
-- [ ] **2027-02-15** con — Blaise Pascal (attributed), *Discours sur les passions de l'amour*
-  - ☐ 原文（外语原句）
+- [x] **2027-02-15** con — Blaise Pascal (attributed), *Discours sur les passions de l'amour*
+  - ✓ 原文（外语原句）
+  - ✎ 已改：法文原句按 Hachette 版补上「eu」；各版本此处字句略有不同
 - [x] **2027-02-16** pro — 汉乐府 Han Music Bureau, *上邪 (By Heaven)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-02-16** con — 纳兰性德 Nalan Xingde, *木兰花·拟古决绝词柬友*
-  - ☐ 中文原文 (中文维基文库)
+- [x] **2027-02-16** con — 纳兰性德 Nalan Xingde, *木兰花·拟古决绝词柬友*
+  - ✓ 中文原文 (中文维基文库)
 - [x] **2027-02-17** pro — Jane Austen, *Pride and Prejudice* (Chapter 1)
   - ✓ EN 原文
 - [x] **2027-02-17** con — Francis Bacon, *Essays: Of Marriage and Single Life*
   - ✓ EN 原文
 - [x] **2027-02-18** pro — Samuel Smiles, *Self-Help* (Chapter XI)
   - ✓ EN 原文
-- [ ] **2027-02-18** con — Alexandre Dumas, *Ange Pitou*
-  - ☐ 原文（外语原句）
-- [ ] **2027-02-19** pro — Bible, *Ecclesiastes* (1:9)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
+- [x] **2027-02-18** con — Alexandre Dumas, *Ange Pitou* (Chapitre VII)
+  - ✓ 原文（外语原句）
+- [x] **2027-02-19** pro — Bible, *Ecclesiastes* (1:9)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
 - [x] **2027-02-19** con — 韩非 Han Fei, *韩非子 (Han Feizi)* (五蠹)
   - ✓ 中文原文 (中文维基文库)
 - [x] **2027-02-20** pro — Robert Browning, *Andrea del Sarto*
   - ✓ EN 原文
-- [ ] **2027-02-20** con — Voltaire, *La Bégueule*
-  - ☐ 原文（外语原句）
+- [x] **2027-02-20** con — Voltaire, *La Bégueule*
+  - ✓ 原文（外语原句）
 - [x] **2027-02-21** pro — Francis Bacon, *The Advancement of Learning* (Book I)
   - ✓ EN 原文
 - [x] **2027-02-21** con — William Shakespeare, *Measure for Measure* (Act I, Scene 4)
   - ✓ EN 原文
 - [x] **2027-02-22** pro — 罗隐 Luo Yin, *筹笔驿 (Choubi Post)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-02-22** con — Louis Pasteur, *Discours, Faculté des sciences de Lille* (7 décembre 1854)
-  - ☐ 原文（外语原句）
+- [x] **2027-02-22** con — Louis Pasteur, *Discours, Faculté des sciences de Lille* (7 décembre 1854)
+  - ✓ 原文（外语原句）
 - [x] **2027-02-23** pro — Samuel Butler, *Erewhon* (The Book of the Machines)
   - ✓ EN 原文
 - [x] **2027-02-23** con — Ada Lovelace, *Notes on the Analytical Engine* (Note G)
@@ -523,8 +516,8 @@
   - ☐ 原文（外语原句）
 - [x] **2027-02-25** pro — John Locke, *Second Treatise of Government* (§ 27)
   - ✓ EN 原文
-- [ ] **2027-02-25** con — Jean-Jacques Rousseau, *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (Seconde partie)
-  - ☐ 原文（外语原句）
+- [x] **2027-02-25** con — Jean-Jacques Rousseau, *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (Seconde partie)
+  - ✓ 原文（外语原句）
 - [x] **2027-02-26** pro — William Shakespeare, *The Merchant of Venice* (Act IV, Scene 1)
   - ✓ EN 原文
 - [x] **2027-02-26** con — 韩非 Han Fei, *韩非子 (Han Feizi)* (有度)
@@ -533,72 +526,68 @@
   - ✓ 中文原文 (中文维基文库)；EN James Legge
 - [x] **2027-02-27** con — Oscar Wilde, *A Woman of No Importance* (Act III)
   - ✓ EN 原文
-- [ ] **2027-02-28** pro — Seneca, *Epistulae morales ad Lucilium* (107.11)
-  - ☐ 原文（外语原句）
+- [x] **2027-02-28** pro — Seneca, *Epistulae morales ad Lucilium* (107.11)
+  - ✓ 原文（外语原句）
 - [x] **2027-02-28** con — 列御寇 Lie Yukou, *列子 (Liezi)* (汤问)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-01** pro — Horace, *Epistles* (I.2.40–41)
-  - ☐ 原文（外语原句）
+- [x] **2027-03-01** pro — Horace, *Epistles* (I.2.40–41)
+  - ✓ 原文（外语原句）
 - [x] **2027-03-01** con — 佚名 Anonymous, *诗经 (Book of Songs)* (大雅·荡)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-02** pro — 于谦 Yu Qian, *观书 (Reading)*
-  - ☐ 中文原文 (中文维基文库)
+- [x] **2027-03-02** pro — 于谦 Yu Qian, *观书 (Reading)*
+  - ✓ 中文原文 (网页转引，未见原书)
 - [x] **2027-03-02** con — Robert Louis Stevenson, *An Apology for Idlers*
   - ✓ EN 原文
-- [ ] **2027-03-03** pro — Bible, *Ecclesiastes* (3:1)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
+- [x] **2027-03-03** pro — Bible, *Ecclesiastes* (3:1)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
 - [x] **2027-03-03** con — Robert Herrick, *To the Virgins, to Make Much of Time*
   - ✓ EN 原文
 - [x] **2027-03-04** pro — Plutarch, *Parallel Lives: Caesar* (11)
   - ✓ EN John Dryden (ed.), rev. A. H. Clough
 - [x] **2027-03-04** con — 老子 Laozi, *道德经 (Tao Te Ching)* (第六十七章)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-05** pro — Nicholas Meyer, *Star Trek II: The Wrath of Khan*
-  - ☐ 电影台词：确认英文原句
+- [x] **2027-03-05** pro — Nicholas Meyer, *Star Trek II: The Wrath of Khan*
+  - ✓ 电影台词（引语网站，未对照影片本身）
 - [x] **2027-03-05** con — 孟子 Mencius, *孟子 (Mencius)* (公孙丑上)
   - ✓ 中文原文 (中文维基文库)
 - [x] **2027-03-06** pro — George Eliot, *Middlemarch* (Finale)
   - ✓ EN 原文
 - [x] **2027-03-06** con — 苏轼 Su Shi, *赤壁赋 (Red Cliff Rhapsody)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-07** pro — Blaise Pascal, *Pensées* (Brunschvicg 347)
-  - ☐ 原文（外语原句）
+- [x] **2027-03-07** pro — Blaise Pascal, *Pensées* (Brunschvicg 347)
+  - ✓ 原文（外语原句）
 - [x] **2027-03-07** con — Walt Whitman, *Song of Myself (Leaves of Grass)* (32)
   - ✓ EN 原文
-- [ ] **2027-03-08** pro — Virginia Woolf, *A Room of One's Own* (Chapter 1)
-  - ☐ EN 原文
-- [ ] **2027-03-08** con — Richard Lovelace, *To Althea, from Prison*
-  - ☐ EN 原文
+- [x] **2027-03-08** pro — Virginia Woolf, *A Room of One's Own* (Chapter 1)
+  - ✓ EN 原文
+- [x] **2027-03-08** con — Richard Lovelace, *To Althea, from Prison*
+  - ✓ EN 原文
 - [x] **2027-03-09** pro — Friedrich Nietzsche, *Vom Nutzen und Nachtheil der Historie für das Leben* (1)
   - ✓ DE 原文
 - [x] **2027-03-09** con — George Santayana, *The Life of Reason* (Vol. I, Chapter XII)
   - ✓ EN 原文
 - [x] **2027-03-10** pro — 赵翼 Zhao Yi, *题元遗山集 (On the Works of Yuan Haowen)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-10** con — Johann Wolfgang von Goethe, *Der Sänger*
-  - ☐ DE 原文
+- [x] **2027-03-10** con — Johann Wolfgang von Goethe, *Der Sänger*
+  - ✓ DE 原文
 - [x] **2027-03-11** pro — 孔子 Confucius, *论语 (Analects)* (子路 13.22)
   - ✓ 中文原文 (中文维基文库)；EN James Legge
 - [x] **2027-03-11** con — Ralph Waldo Emerson, *Essays: Self-Reliance*
   - ✓ EN 原文
 - [x] **2027-03-12** pro — 庄周 Zhuangzi, *庄子 (Zhuangzi)* (养生主)
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-12** con — Samuel Johnson, *The Rambler* (No. 103)
-  - ☐ EN 原文
-- [ ] **2027-03-13** pro — Seneca, *De tranquillitate animi* (17.10)
-  - ☐ 原文（外语原句）
+- [x] **2027-03-12** con — Samuel Johnson, *The Rambler* (No. 103)
+  - ✓ EN 原文
+- [x] **2027-03-13** pro — Seneca, *De tranquillitate animi* (17.10)
+  - ✓ 原文（外语原句）
 - [x] **2027-03-13** con — Charles Lamb, *Last Essays of Elia: Sanity of True Genius*
   - ✓ EN 原文
-- [ ] **2027-03-14** pro — Galileo Galilei, *Il Saggiatore (The Assayer)* (Chapter 6)
-  - ☐ 原文（外语原句）
-- [ ] **2027-03-14** con — Novalis, *Heinrich von Ofterdingen* (Zweiter Teil (Paralipomena))
-  - ☐ DE 原文
-- [ ] **2027-03-15** pro — Bible, *Proverbs* (22:3)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
+- [x] **2027-03-14** pro — Galileo Galilei, *Il Saggiatore (The Assayer)* (Chapter 6)
+  - ✓ 原文（外语原句）
+- [x] **2027-03-14** con — Novalis, *Heinrich von Ofterdingen* (Zweiter Teil (Paralipomena))
+  - ✓ DE 原文
+- [x] **2027-03-15** pro — Bible, *Proverbs* (22:3)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
 - [x] **2027-03-15** con — William Shakespeare, *Julius Caesar* (Act II, Scene 2)
   - ✓ EN 原文
 - [x] **2027-03-16** pro — William Blake, *The Marriage of Heaven and Hell* (A Memorable Fancy)
@@ -611,20 +600,18 @@
   - ✓ 中文原文 (中文维基文库)
 - [x] **2027-03-18** pro — Thucydides, *History of the Peloponnesian War* (V.89)
   - ✓ EN Richard Crawley
-- [ ] **2027-03-18** con — Abraham Lincoln, *Cooper Union Address* (27 February 1860)
-  - ☐ EN 原文
+- [x] **2027-03-18** con — Abraham Lincoln, *Cooper Union Address* (27 February 1860)
+  - ✓ EN 原文
 - [x] **2027-03-19** pro — 佚名 Anonymous, *毛诗序 (Great Preface to the Book of Songs)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-19** con — Bible, *Gospel of John* (1:1)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
+- [x] **2027-03-19** con — Bible, *Gospel of John* (1:1)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
 - [x] **2027-03-20** pro — 朱熹 Zhu Xi, *春日 (Spring Day)*
   - ✓ 中文原文 (中文维基文库)
 - [x] **2027-03-20** con — 刘禹锡 Liu Yuxi, *秋词 (Autumn Song)*
   - ✓ 中文原文 (中文维基文库)
-- [ ] **2027-03-21** pro — David Hume, *Of the Standard of Taste*
-  - ☐ EN 原文
+- [x] **2027-03-21** pro — David Hume, *Of the Standard of Taste*
+  - ✓ EN 原文
 - [x] **2027-03-21** con — John Keats, *Endymion* (Book I)
   - ✓ EN 原文
 - [x] **2027-03-22** pro — Horace, *Odes* (III.2.13)
@@ -639,12 +626,10 @@
   - ✓ DE 原文
 - [x] **2027-03-24** con — 有子 Youzi, *论语 (Analects)* (学而 1.12)
   - ✓ 中文原文 (中文维基文库)；EN James Legge
-- [ ] **2027-03-25** pro — Bible, *Epistle to the Hebrews* (13:2)
-  - ✓ EN KJV；中 和合本
-  - ☐ DE Luther 1912
-  - ✎ 德文只和 Luther 1545 比对过，1912 版的字句还要核对
-- [ ] **2027-03-25** con — Plautus, *Asinaria* (l. 495)
-  - ☐ 原文（外语原句）
+- [x] **2027-03-25** pro — Bible, *Epistle to the Hebrews* (13:2)
+  - ✓ EN KJV；中 和合本；DE Luther 1912
+- [x] **2027-03-25** con — Plautus, *Asinaria* (l. 495)
+  - ✓ 原文（外语原句）
 - [x] **2027-03-26** pro — Voltaire, *Candide, ou l'Optimisme* (Chapter XXX)
   - ✓ 原文（外语原句）
 - [x] **2027-03-26** con — 陶渊明 Tao Yuanming, *饮酒 其五 (Drinking Wine, No. 5)*

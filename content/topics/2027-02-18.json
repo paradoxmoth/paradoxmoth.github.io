@@ -49,7 +49,8 @@
         "source": {
           "work": "Ange Pitou",
           "creator": "Alexandre Dumas",
-          "year": 1851
+          "year": 1851,
+          "locator": "Chapitre VII"
         },
         "publicDomain": true
       }
